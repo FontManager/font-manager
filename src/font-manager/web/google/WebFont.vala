@@ -1,6 +1,6 @@
 /* WebFont.vala
  *
- * Copyright (C) 2020-2025 Jerry Casiano
+ * Copyright (C) 2020-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -339,15 +339,17 @@ namespace FontManager.GoogleFonts {
                     stream.write_bytes(bytes);
                     stream.close();
                 } catch (Error e) {
-                    task.return_boolean(false);
                     warning("Failed to write data to file : %s : %s", filepath, e.message);
+                    task.return_boolean(false);
+                    return;
                 }
             } catch (Error e) {
-                task.return_boolean(false);
                 warning("Failed to read data for : %s :: %i :: %s",
                         filename,
                         (int) message.status_code,
                         e.message);
+                task.return_boolean(false);
+                return;
             }
             task.return_boolean(true);
             return;
