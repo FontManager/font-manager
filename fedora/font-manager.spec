@@ -17,10 +17,11 @@ Name:       font-manager
 Version:    %{MajorVersion}.%{MinorVersion}.%{PatchVersion}.%{build_timestamp}
 Release:    6
 Summary:    A simple font management application for Gtk+ Desktop Environments
-License:    GPLv3+
+License:    GPL-3.0-or-later
 Url:        http://fontmanager.github.io/
 Source0:    %{git_archive}
 
+BuildRequires: gcc
 BuildRequires: gettext
 BuildRequires: meson
 BuildRequires: fontconfig-devel >= 2.12
@@ -70,16 +71,11 @@ Requires: gtk4 >= 4.12
 Requires: sqlite
 Requires: yelp
 
-%if %{with adwaita}
-Requires: libadwaita
-%endif
-
 %if %{with libarchive}
 Requires: libarchive >= 3.7
 %endif
 
 %if %{with webkit}
-Requires: libsoup3
 Requires: webkitgtk6.0
 %endif
 
