@@ -1,6 +1,6 @@
 /* GoogleFonts.vala
  *
- * Copyright (C) 2020-2025 Jerry Casiano
+ * Copyright (C) 2020-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -192,7 +192,7 @@ namespace FontManager.GoogleFonts {
                     uint64 ctime = file_info.get_attribute_uint64(FileAttribute.TIME_CREATED);
                     DateTime now = new DateTime.now_local();
                     DateTime created = new DateTime.from_unix_local((int64) ctime);
-                    return (now.difference(created) <= (TimeSpan.DAY * 2));
+                    return (now.difference(created) <= (TimeSpan.DAY * 7));
                 } catch (Error e) {
                     warning("Failed to query file information : %s : %s", cache, e.message);
                     return false;
