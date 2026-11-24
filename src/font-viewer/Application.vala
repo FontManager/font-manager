@@ -1,6 +1,6 @@
 /* Application.vala
  *
- * Copyright (C) 2009-2025 Jerry Casiano
+ * Copyright (C) 2009-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -66,7 +66,7 @@ namespace FontManager {
 
             protected override void activate () {
                 if (main_window == null) {
-                    settings = get_gsettings(BUS_ID);
+                    settings = get_gsettings(application_id);
                     main_window = new MainWindow(settings);
                     add_window(main_window);
                     ((Gtk.Widget) main_window).realize.connect_after(() => { main_window.restore_state(); });

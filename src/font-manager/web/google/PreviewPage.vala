@@ -1,6 +1,6 @@
 /* PreviewPage.vala
  *
- * Copyright (C) 2020-2025 Jerry Casiano
+ * Copyright (C) 2020-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -367,7 +367,7 @@ namespace FontManager.GoogleFonts {
             }
             sample_button.sensitive = (preview_mode != PreviewPageMode.LOREM_IPSUM);
             controls_revealer.set_reveal_child(preview_mode == PreviewPageMode.PREVIEW);
-            preview_controls.undo_available = active_preview_text != DEFAULT_ACTIVE_TEXT;
+            preview_controls.undo_available = (active_preview_text != DEFAULT_ACTIVE_TEXT);
             fontscale_revealer.set_reveal_child(preview_mode != PreviewPageMode.WATERFALL);
             entry.visible = (preview_mode == PreviewPageMode.WATERFALL);
             webview.load_html(html, null);

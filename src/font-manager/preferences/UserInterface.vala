@@ -1,6 +1,6 @@
 /* UserInterface.vala
  *
- * Copyright (C) 2009-2025 Jerry Casiano
+ * Copyright (C) 2009-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -53,7 +53,7 @@ namespace FontManager {
 
     public class UserInterfacePreferences : PreferenceList {
 
-        public GLib.Settings? settings { get; set; default = null; }
+        public GLib.Settings? settings { get; protected set; default = null; }
         public WaterfallSettings? waterfall_settings { get; set; default = null; }
 
         bool initialized = false;
@@ -68,7 +68,7 @@ namespace FontManager {
         Gtk.DropDown button_style;
 
         public UserInterfacePreferences (GLib.Settings? settings) {
-            this.settings = settings;
+            Object(settings: settings);
             widget_set_name(this, "FontManagerUserInterfacePreferences");
             list.set_selection_mode(Gtk.SelectionMode.NONE);
         }
@@ -134,7 +134,7 @@ namespace FontManager {
 
         void bind_settings () {
             if (settings == null)
-                settings = get_gsettings(BUS_ID);
+                warning("NULL settings instance in use : Interface Settings will not work as expected");
             return_if_fail(settings != null);
             SettingsBindFlags flags = SettingsBindFlags.DEFAULT;
             settings.bind("wide-layout", wide_layout, "active", flags);

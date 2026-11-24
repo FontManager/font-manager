@@ -1,6 +1,6 @@
 /* WaterfallSettings.vala
  *
- * Copyright (C) 2022-2025 Jerry Casiano
+ * Copyright (C) 2022-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -130,7 +130,7 @@ namespace FontManager {
 
     public class WaterfallSettings : Object {
 
-        public GLib.Settings? settings { get; set; default = null; }
+        public GLib.Settings? settings { get; protected set; default = null; }
 
         public int predefined_size { get; set; }
         public double minimum { get; set; }
@@ -164,13 +164,13 @@ namespace FontManager {
         PreferenceRow? row = null;
 
         public WaterfallSettings (GLib.Settings? settings) {
-            this.settings = settings;
+            Object(settings: settings);
             bind_settings();
         }
 
         void bind_settings () {
             if (settings == null)
-                settings = get_gsettings(BUS_ID);
+                warning("NULL settings instance in use : Waterfall Settings will not work as expected");
             return_if_fail(settings != null);
             SettingsBindFlags flags = SettingsBindFlags.DEFAULT;
             settings.bind("waterfall-show-line-size", this, "show-line-size", flags);
