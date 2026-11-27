@@ -101,7 +101,7 @@ decoration, window, window.background, dialog.message {
 }
 
 .pill-button {
-    padding: 0px 18px 0px 18px;
+    padding: 4px 18px 4px 18px;
     border-radius: 1em;
 }
 
