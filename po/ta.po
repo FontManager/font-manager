@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.9.1\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
-"POT-Creation-Date: 2025-03-07 19:41-0500\n"
+"POT-Creation-Date: 2026-11-03 16:44-0500\n"
 "PO-Revision-Date: 2026-08-12 18:55+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/font-manager/font-"
@@ -21,8 +21,8 @@ msgstr ""
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontManager.desktop.in.in:4
 #: data/com.github.FontManager.FontManager.desktop.in.in:5
-#: data/com.github.FontManager.FontManager.desktop.in.in:6
 #: lib/gtk/font-manager-application-window.c:281
 #: src/font-manager/Application.vala:2
 msgid "Font Manager"
@@ -47,29 +47,29 @@ msgid ""
 "While designed primarily with the Gnome Desktop Environment in mind, it "
 "should work well with other Gtk+ desktop environments."
 msgstr ""
-"முதன்மையாக க்னோம் டெச்க்டாப் சூழலை மனதில் கொண்டு வடிவமைக்கப்பட்டிருந்தாலும், இது மற்ற சி."
-"டி.கே+ டெச்க்டாப் சூழல்களுடன் நன்றாக வேலை செய்ய வேண்டும்."
+"முதன்மையாக க்னோம் டெச்க்டாப் சூழலை மனதில் கொண்டு வடிவமைக்கப்பட்டிருந்தாலும், இது மற்ற "
+"சி.டி.கே+ டெச்க்டாப் சூழல்களுடன் நன்றாக வேலை செய்ய வேண்டும்."
 
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:27
 msgid "Font Manager is NOT a professional-grade font management solution."
 msgstr "எழுத்துரு மேலாளர் ஒரு தொழில்முறை தர எழுத்துரு மேலாண்மை தீர்வு அல்ல."
 
-#: data/com.github.FontManager.FontManager.desktop.in.in:7
+#: data/com.github.FontManager.FontManager.desktop.in.in:6
 msgid "Preview, Compare and Manage Fonts"
 msgstr "எழுத்துருக்களை முன்னோட்டமிடுங்கள், ஒப்பிடுதல் மற்றும் நிர்வகிக்கவும்"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.FontManager.FontManager.desktop.in.in:16
-#: data/com.github.FontManager.FontViewer.desktop.in.in:16
+#: data/com.github.FontManager.FontManager.desktop.in.in:15
+#: data/com.github.FontManager.FontViewer.desktop.in.in:15
 msgid "Graphics;Viewer;GNOME;GTK;Publishing;"
 msgstr "கிராபிக்ச்; பார்வையாளர்; க்னோம்; சி.டி.கே; வெளியீடு;"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontViewer.desktop.in.in:4
 #: data/com.github.FontManager.FontViewer.desktop.in.in:5
-#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 #: src/font-viewer/Application.vala:87 src/font-viewer/Application.vala:107
-#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:156
-#: src/font-viewer/MainWindow.vala:236
+#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:158
+#: src/font-viewer/MainWindow.vala:238
 #: src/font-viewer/font-viewer-main-window.ui:30
 #: src/font-viewer/font-viewer-main-window.ui:73
 #: src/font-viewer/font-viewer-main-window.ui:82
@@ -90,7 +90,7 @@ msgstr ""
 "எழுத்துரு வரைபடத்துடன் எழுத்துரு கோப்புகளை முன்னோட்டமிட இது பல வழிகளைக் கொண்டுள்ளது "
 "மற்றும் எழுத்துரு பண்புகள் மற்றும் உரிம விவரங்களைக் காண்பிக்கும்."
 
-#: data/com.github.FontManager.FontViewer.desktop.in.in:7
+#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 msgid "Full featured font file preview application"
 msgstr "முழு சிறப்பு எழுத்துரு கோப்பு முன்னோட்டம் பயன்பாடு"
 
@@ -117,7 +117,7 @@ msgstr "தேர்ந்தெடுக்கப்பட்ட எழுத�
 msgid "Font Properties"
 msgstr "எழுத்துரு பண்புகள்"
 
-#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:147
+#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
 msgid "Updating Database…"
 msgstr "தரவுத்தளத்தைப் புதுப்பித்தல்…"
 
@@ -126,159 +126,159 @@ msgstr "தரவுத்தளத்தைப் புதுப்பித�
 msgid "Unknown Vendor"
 msgstr "தெரியாத விற்பனையாளர்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:566
+#: lib/fontconfig/font-manager-fontconfig.c:597
 #: src/font-manager/web/google/WebFont.vala:172
 msgid "Thin"
 msgstr "மெல்லிய"
 
-#: lib/fontconfig/font-manager-fontconfig.c:568
+#: lib/fontconfig/font-manager-fontconfig.c:599
 msgid "Ultra-Light"
 msgstr "அல்ட்ரா-லைட்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:570
-#: lib/fontconfig/font-manager-fontconfig.c:923
+#: lib/fontconfig/font-manager-fontconfig.c:601
+#: lib/fontconfig/font-manager-fontconfig.c:954
 #: src/font-manager/web/google/WebFont.vala:176
 msgid "Light"
 msgstr "ஒளி"
 
-#: lib/fontconfig/font-manager-fontconfig.c:572
+#: lib/fontconfig/font-manager-fontconfig.c:603
 msgid "Semi-Light"
 msgstr "அரை ஒளி"
 
-#: lib/fontconfig/font-manager-fontconfig.c:574
+#: lib/fontconfig/font-manager-fontconfig.c:605
 msgid "Book"
 msgstr "நூல்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:576
-#: lib/fontconfig/font-manager-fontconfig.c:880
+#: lib/fontconfig/font-manager-fontconfig.c:607
+#: lib/fontconfig/font-manager-fontconfig.c:911
 #: src/font-manager/preferences/Desktop.vala:236
 #: src/font-manager/web/google/WebFont.vala:180
 msgid "Medium"
 msgstr "சராசரி"
 
-#: lib/fontconfig/font-manager-fontconfig.c:578
+#: lib/fontconfig/font-manager-fontconfig.c:609
 msgid "Semi-Bold"
 msgstr "அரை-பிணைப்பு"
 
-#: lib/fontconfig/font-manager-fontconfig.c:580
+#: lib/fontconfig/font-manager-fontconfig.c:611
 #: src/font-manager/web/google/WebFont.vala:184
 msgid "Bold"
 msgstr "தடிமான"
 
-#: lib/fontconfig/font-manager-fontconfig.c:582
+#: lib/fontconfig/font-manager-fontconfig.c:613
 msgid "Ultra-Bold"
 msgstr "அல்ட்ரா-போல்ட்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:584
+#: lib/fontconfig/font-manager-fontconfig.c:615
 msgid "Heavy"
 msgstr "கனமான"
 
-#: lib/fontconfig/font-manager-fontconfig.c:586
+#: lib/fontconfig/font-manager-fontconfig.c:617
 msgid "Ultra-Heavy"
 msgstr "அல்ட்ரா-எவி"
 
-#: lib/fontconfig/font-manager-fontconfig.c:661
+#: lib/fontconfig/font-manager-fontconfig.c:692
 #: src/font-manager/web/google/WebFont.vala:234
 msgid "Italic"
 msgstr "சாய்வு"
 
-#: lib/fontconfig/font-manager-fontconfig.c:663
+#: lib/fontconfig/font-manager-fontconfig.c:694
 msgid "Oblique"
 msgstr "சாய்வான"
 
-#: lib/fontconfig/font-manager-fontconfig.c:701
+#: lib/fontconfig/font-manager-fontconfig.c:732
 msgid "Ultra-Condensed"
 msgstr "அல்ட்ரா-கான்டென்ச்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:703
+#: lib/fontconfig/font-manager-fontconfig.c:734
 msgid "Extra-Condensed"
 msgstr "கூடுதல் மறுக்கப்பட்ட"
 
-#: lib/fontconfig/font-manager-fontconfig.c:705
+#: lib/fontconfig/font-manager-fontconfig.c:736
 msgid "Condensed"
 msgstr "ஒடுக்கப்பட்ட"
 
-#: lib/fontconfig/font-manager-fontconfig.c:707
+#: lib/fontconfig/font-manager-fontconfig.c:738
 msgid "Semi-Condensed"
 msgstr "அரை நியமனம்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:709
+#: lib/fontconfig/font-manager-fontconfig.c:740
 msgid "Semi-Expanded"
 msgstr "அரை விரிவாக்கப்பட்டது"
 
-#: lib/fontconfig/font-manager-fontconfig.c:711
+#: lib/fontconfig/font-manager-fontconfig.c:742
 msgid "Expanded"
 msgstr "விரிவாக்கப்பட்டது"
 
-#: lib/fontconfig/font-manager-fontconfig.c:713
+#: lib/fontconfig/font-manager-fontconfig.c:744
 msgid "Extra-Expanded"
 msgstr "கூடுதல் விரிவாக்கப்பட்டது"
 
-#: lib/fontconfig/font-manager-fontconfig.c:715
+#: lib/fontconfig/font-manager-fontconfig.c:746
 msgid "Ultra-Expanded"
 msgstr "அல்ட்ரா விரிவாக்கப்பட்டது"
 
-#: lib/fontconfig/font-manager-fontconfig.c:784
+#: lib/fontconfig/font-manager-fontconfig.c:815
 msgid "Proportional"
 msgstr "விகிதாசார"
 
-#: lib/fontconfig/font-manager-fontconfig.c:786
+#: lib/fontconfig/font-manager-fontconfig.c:817
 msgid "Dual Width"
 msgstr "இரட்டை அகலம்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:788
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:184
+#: lib/fontconfig/font-manager-fontconfig.c:819
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:185
 msgid "Monospace"
 msgstr "மினிவேன்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:790
+#: lib/fontconfig/font-manager-fontconfig.c:821
 msgid "Charcell"
 msgstr "சார்செல்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:829
+#: lib/fontconfig/font-manager-fontconfig.c:860
 msgid "Unknown"
 msgstr "தெரியவில்லை"
 
-#: lib/fontconfig/font-manager-fontconfig.c:831
+#: lib/fontconfig/font-manager-fontconfig.c:862
 msgid "RGB"
 msgstr "ஆர்சிபி"
 
-#: lib/fontconfig/font-manager-fontconfig.c:833
+#: lib/fontconfig/font-manager-fontconfig.c:864
 msgid "BGR"
 msgstr "பி.சி.ஆர்"
 
-#: lib/fontconfig/font-manager-fontconfig.c:835
+#: lib/fontconfig/font-manager-fontconfig.c:866
 msgid "VRGB"
 msgstr "Vrgb"
 
-#: lib/fontconfig/font-manager-fontconfig.c:837
+#: lib/fontconfig/font-manager-fontconfig.c:868
 msgid "VBGR"
 msgstr "Vbgr"
 
-#: lib/fontconfig/font-manager-fontconfig.c:839
-#: lib/fontconfig/font-manager-fontconfig.c:884
-#: lib/fontconfig/font-manager-fontconfig.c:927
+#: lib/fontconfig/font-manager-fontconfig.c:870
+#: lib/fontconfig/font-manager-fontconfig.c:915
+#: lib/fontconfig/font-manager-fontconfig.c:958
 #: src/font-manager/Controls.vala:133
 #: src/font-manager/preferences/Desktop.vala:234
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "None"
 msgstr "எதுவுமில்லை"
 
-#: lib/fontconfig/font-manager-fontconfig.c:878
+#: lib/fontconfig/font-manager-fontconfig.c:909
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Slight"
 msgstr "லேசான"
 
-#: lib/fontconfig/font-manager-fontconfig.c:882
+#: lib/fontconfig/font-manager-fontconfig.c:913
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Full"
 msgstr "முழு"
 
-#: lib/fontconfig/font-manager-fontconfig.c:921
+#: lib/fontconfig/font-manager-fontconfig.c:952
 msgid "Default"
 msgstr "இயல்புநிலை"
 
-#: lib/fontconfig/font-manager-fontconfig.c:925
+#: lib/fontconfig/font-manager-fontconfig.c:956
 msgid "Legacy"
 msgstr "மரபு"
 
@@ -359,7 +359,7 @@ msgid "Right Aligned"
 msgstr "சரியான சீரமைக்கப்பட்ட"
 
 #: lib/gtk/font-manager-preview-controls.c:349
-#: src/font-manager/ui/font-manager-browse-pane.ui:168
+#: src/font-manager/ui/font-manager-browse-pane.ui:177
 msgid "Edit preview text"
 msgstr "முன்னோட்ட உரையைத் திருத்து"
 
@@ -388,16 +388,16 @@ msgid "Properties"
 msgstr "பண்புகள்"
 
 #: lib/gtk/font-manager-preview-pane.c:51
-#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:266
+#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:267
 msgid "License"
 msgstr "உரிமம்"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:331
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:332
 #: src/font-manager/web/google/WebFont.vala:178
 msgid "Regular"
 msgstr "வழக்கமான"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:326
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:327
 msgid "Normal"
 msgstr "சாதாரண"
 
@@ -414,26 +414,27 @@ msgid "Family"
 msgstr "குடும்பம்"
 
 #: lib/gtk/font-manager-properties-page.c:57
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Style"
 msgstr "சூல் தண்டு"
 
 #: lib/gtk/font-manager-properties-page.c:58
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Width"
 msgstr "அகலம்"
 
 #: lib/gtk/font-manager-properties-page.c:59
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Slant"
 msgstr "சாய்ந்த"
 
 #: lib/gtk/font-manager-properties-page.c:60
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Weight"
 msgstr "எடை"
 
 #: lib/gtk/font-manager-properties-page.c:61
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Spacing"
 msgstr "இடைவெளி"
 
@@ -443,7 +444,7 @@ msgstr "பதிப்பு"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/gtk/font-manager-properties-page.c:64
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Vendor"
 msgstr "விற்பனையாளர்"
 
@@ -456,7 +457,7 @@ msgstr "கோப்புவகை"
 msgid "Filesize"
 msgstr "கோப்புஅளவு"
 
-#: lib/gtk/unicode/unicode-character-map.c:850
+#: lib/gtk/unicode/unicode-character-map.c:829
 msgid "Copy"
 msgstr "நகலெடு"
 
@@ -715,84 +716,84 @@ msgstr "செயலற்றது"
 msgid "Designed by"
 msgstr "வடிவமைத்தவர்"
 
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Grouped by font width"
 msgstr "எழுத்துரு அகலத்தால் தொகுக்கப்பட்டது"
 
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Grouped by font weight"
 msgstr "எழுத்துரு எடையால் தொகுக்கப்பட்டுள்ளது"
 
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Grouped by font angle"
 msgstr "எழுத்துரு கோணத்தால் தொகுக்கப்பட்டது"
 
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Grouped by font spacing"
 msgstr "எழுத்துரு இடைவெளியால் தொகுக்கப்பட்டது"
 
-#: src/font-manager/Categories.vala:266
+#: src/font-manager/Categories.vala:267
 msgid "Grouped by license type"
 msgstr "உரிம வகை மூலம் தொகுக்கப்பட்டுள்ளது"
 
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Grouped by vendor"
 msgstr "விற்பனையாளரால் தொகுக்கப்பட்டது"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Filetype"
 msgstr "கோப்புவகை"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Grouped by filetype"
 msgstr "கோப்புவகை மூலம் தொகுக்கப்பட்டது"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All"
 msgstr "அனைத்தும்"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All Fonts"
 msgstr "அனைத்து எழுத்துருக்களும்"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "System"
 msgstr "முறைமை"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "Fonts available to all users"
 msgstr "எல்லா பயனர்களுக்கும் எழுத்துருக்கள் கிடைக்கின்றன"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Family Kind"
 msgstr "குடும்ப வகை"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Only fonts which include Panose information will be grouped here."
 msgstr "பானோச் தகவல்களை உள்ளடக்கிய எழுத்துருக்கள் மட்டுமே இங்கே தொகுக்கப்படும்."
 
-#: src/font-manager/Categories.vala:299
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:262
+#: src/font-manager/Categories.vala:300
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
 msgid "Any"
 msgstr "ஏதேனும்"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "No Fit"
 msgstr "பொருத்தம் இல்லை"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Text and Display"
 msgstr "உரை மற்றும் காட்சி"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Script"
 msgstr "ச்கிரிப்ட்"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Decorative"
 msgstr "அலங்கார"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Pictorial"
 msgstr "சித்திர"
 
@@ -800,50 +801,49 @@ msgstr "சித்திர"
 msgid "Enter Collection Name"
 msgstr "சேகரிப்பு பெயரை உள்ளிடவும்"
 
-#: src/font-manager/Collections.vala:346
+#: src/font-manager/Collections.vala:341
 msgid "Copy to…"
 msgstr "நகலெடு…"
 
-#: src/font-manager/Collections.vala:347
+#: src/font-manager/Collections.vala:342
 msgid "Compress…"
 msgstr "சுருக்க…"
 
-#: src/font-manager/Collections.vala:348
+#: src/font-manager/Collections.vala:343
 msgid "Rename…"
 msgstr "மறுபெயரிடுங்கள்…"
 
-#: src/font-manager/Collections.vala:405
+#: src/font-manager/Collections.vala:388
 msgid "Archive created successfully."
 msgstr "காப்பகம் வெற்றிகரமாக உருவாக்கப்பட்டது."
 
-#: src/font-manager/Collections.vala:406
+#: src/font-manager/Collections.vala:389
 msgid "The resulting file can be found in your home directory."
 msgstr "இதன் விளைவாக கோப்பை உங்கள் வீட்டு கோப்பகத்தில் காணலாம்."
 
-#: src/font-manager/Collections.vala:408
+#: src/font-manager/Collections.vala:391
 msgid "Error exporting collection"
 msgstr "சேகரிப்பு பிழை"
 
-#: src/font-manager/Collections.vala:409
+#: src/font-manager/Collections.vala:392
 msgid ""
 "Start the application from a terminal and try again for more information"
-msgstr ""
-"ஒரு முனையத்திலிருந்து விண்ணப்பத்தைத் தொடங்கி மேலும் தகவலுக்கு மீண்டும் முயற்சிக்கவும்"
+msgstr "ஒரு முனையத்திலிருந்து விண்ணப்பத்தைத் தொடங்கி மேலும் தகவலுக்கு மீண்டும் முயற்சிக்கவும்"
 
-#: src/font-manager/Collections.vala:430
+#: src/font-manager/Collections.vala:412
 msgid "Creating archive from selected collection."
 msgstr "தேர்ந்தெடுக்கப்பட்ட சேகரிப்பிலிருந்து காப்பகத்தை உருவாக்குதல்."
 
-#: src/font-manager/Collections.vala:431
+#: src/font-manager/Collections.vala:413
 msgid "This may take some time for large collections…"
 msgstr "பெரிய சேகரிப்புகளுக்கு இது சிறிது நேரம் ஆகலாம்…"
 
-#: src/font-manager/Compare.vala:336
+#: src/font-manager/Compare.vala:338
 msgid "Saved Comparison"
 msgstr "ஒப்பீடு சேமிக்கப்பட்டது"
 
 #. Translators : Please preserve the newline character somewhere in the middle of the string
-#: src/font-manager/Compare.vala:372
+#: src/font-manager/Compare.vala:374
 msgid ""
 "Save the current comparison\n"
 "by clicking the + button"
@@ -929,49 +929,61 @@ msgid "TrueType"
 msgstr "உண்மைவகை"
 
 #: src/font-manager/Dialogs.vala:70
+#, fuzzy
+#| msgid "New Collection"
+msgid "TrueType Collection"
+msgstr "புதிய சேகரிப்பு"
+
+#: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "திறவகை"
 
-#: src/font-manager/Dialogs.vala:73
+#: src/font-manager/Dialogs.vala:74
+#, fuzzy
+#| msgid "OpenType"
+msgid "OpenType Bitmap"
+msgstr "திறவகை"
+
+#: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
 msgstr "காப்பக கோப்புகள்"
 
-#: src/font-manager/Dialogs.vala:81
+#: src/font-manager/Dialogs.vala:85
 msgid "Select Files to Install"
 msgstr "நிறுவ கோப்புகளைத் தேர்ந்தெடுக்கவும்"
 
-#: src/font-manager/Dialogs.vala:91
+#: src/font-manager/Dialogs.vala:95
 msgid "Select Source Directories"
 msgstr "மூல கோப்பகங்களைத் தேர்ந்தெடுக்கவும்"
 
-#: src/font-manager/Dialogs.vala:125
+#: src/font-manager/Dialogs.vala:129
 msgid "Font Configuration"
 msgstr "எழுத்துரு உள்ளமைவு"
 
-#: src/font-manager/Dialogs.vala:126
+#: src/font-manager/Dialogs.vala:130
 msgid "Font Collections"
 msgstr "எழுத்துரு சேகரிப்புகள்"
 
-#: src/font-manager/Dialogs.vala:127
+#: src/font-manager/Dialogs.vala:131
 #: src/font-manager/preferences/UserSources.vala:156
 msgid "Font Sources"
 msgstr "எழுத்துரு ஆதாரங்கள்"
 
-#: src/font-manager/Dialogs.vala:128
+#: src/font-manager/Dialogs.vala:132
 msgid "Installed Fonts"
 msgstr "நிறுவப்பட்ட எழுத்துருக்கள்"
 
-#: src/font-manager/Dialogs.vala:129
+#: src/font-manager/Dialogs.vala:133
 msgid "Custom Actions"
 msgstr "தனிப்பயன் செயல்கள்"
 
-#: src/font-manager/Dialogs.vala:385
+#: src/font-manager/Dialogs.vala:389
 msgid "Fonts installed in your home directory will appear here."
 msgstr "உங்கள் வீட்டு கோப்பகத்தில் நிறுவப்பட்ட எழுத்துருக்கள் இங்கே தோன்றும்."
 
 #. FontList.vala
 #. *
-#. * Copyright (C) 2020-2025 Jerry Casiano
+#. * Copyright (C) 2020-2026 Jerry Casiano
 #. *
 #. * This program is free software: you can redistribute it and/or modify
 #. * it under the terms of the GNU General Public License as published by
@@ -1666,7 +1678,7 @@ msgstr "பாதுகாப்பு"
 
 #: src/font-manager/OrthographyList.vala:137
 #: src/font-manager/filters/LanguageFilter.vala:55
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:362
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
 msgid "Supported Orthographies"
 msgstr "ஆதரிக்கப்பட்ட ஆர்த்தோகிராஃபிகள்"
 
@@ -1697,7 +1709,7 @@ msgstr "தேர்ந்தெடுக்கப்பட்ட உருப�
 msgid "Edit selected item"
 msgstr "தேர்ந்தெடுக்கப்பட்ட உருப்படியைத் திருத்தவும்"
 
-#: src/font-manager/Utils.vala:295
+#: src/font-manager/Utils.vala:325
 msgid "Copying files…"
 msgstr "கோப்புகளை நகலெடுக்கும்…"
 
@@ -1889,7 +1901,7 @@ msgid "Substitutions"
 msgstr "மாற்றீடுகள்"
 
 #: src/font-manager/preferences/Preferences.vala:50
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:150
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:151
 msgid "Display"
 msgstr "காட்சி"
 
@@ -1931,15 +1943,15 @@ msgstr "குறிப்பு பாணி"
 msgid "Use Embedded Bitmaps"
 msgstr "உட்பொதிக்கப்பட்ட பிட்மாப்களைப் பயன்படுத்தவும்"
 
-#: src/font-manager/preferences/Substitutions.vala:153
+#: src/font-manager/preferences/Substitutions.vala:151
 msgid "Font Substitutions"
 msgstr "எழுத்துரு மாற்றீடுகள்"
 
-#: src/font-manager/preferences/Substitutions.vala:154
+#: src/font-manager/preferences/Substitutions.vala:152
 msgid "Easily substitute one font family for another."
 msgstr "ஒரு எழுத்துரு குடும்பத்தை இன்னொருவருக்கு எளிதாக மாற்றவும்."
 
-#: src/font-manager/preferences/Substitutions.vala:155
+#: src/font-manager/preferences/Substitutions.vala:153
 msgid "To add a new substitute click the add button in the toolbar."
 msgstr "புதிய மாற்றீட்டைச் சேர்க்க கருவிப்பட்டியில் சேர் பொத்தானைக் சொடுக்கு செய்க."
 
@@ -1969,12 +1981,12 @@ msgid "Custom context menu entries"
 msgstr "தனிப்பயன் சூழல் பட்டியல் உள்ளீடுகள்"
 
 #: src/font-manager/preferences/UserInterface.vala:78
-#: src/font-viewer/MainWindow.vala:337
+#: src/font-viewer/MainWindow.vala:339
 msgid "Selected setting requires restart to apply"
 msgstr "தேர்ந்தெடுக்கப்பட்ட அமைப்பிற்கு விண்ணப்பிக்க மறுதொடக்கம் தேவை"
 
 #: src/font-manager/preferences/UserInterface.vala:79
-#: src/font-viewer/MainWindow.vala:338
+#: src/font-viewer/MainWindow.vala:340
 msgid "Changes will take effect next time the application is started"
 msgstr "அடுத்த முறை விண்ணப்பம் தொடங்கும்போது மாற்றங்கள் நடைமுறைக்கு வரும்"
 
@@ -1996,12 +2008,12 @@ msgstr "அனிமேசன்களை இயக்கவும்"
 
 #. The added margins here are due to PreviewColors widget alignment issues
 #: src/font-manager/preferences/UserInterface.vala:98
-#: src/font-viewer/MainWindow.vala:353
+#: src/font-viewer/MainWindow.vala:355
 msgid "Prefer Dark Theme"
 msgstr "இருண்ட கருப்பொருளை விரும்புங்கள்"
 
 #: src/font-manager/preferences/UserInterface.vala:100
-#: src/font-viewer/MainWindow.vala:358
+#: src/font-viewer/MainWindow.vala:360
 msgid "Use Adwaita Stylesheet"
 msgstr "அட்வைட்டா ச்டைல்சீட் பயன்படுத்தவும்"
 
@@ -2018,17 +2030,17 @@ msgid "Titlebar Button Style"
 msgstr "Titlebar பொத்தான் பாணி"
 
 #: src/font-manager/preferences/UserInterface.vala:107
-#: src/font-viewer/MainWindow.vala:376
+#: src/font-viewer/MainWindow.vala:378
 msgid "Display line size in Waterfall Preview"
 msgstr "நீர்வீழ்ச்சி முன்னோட்டத்தில் வரி அளவைக் காண்பி"
 
 #: src/font-manager/preferences/UserInterface.vala:112
-#: src/font-viewer/MainWindow.vala:371
+#: src/font-viewer/MainWindow.vala:373
 msgid "Waterfall Line Spacing"
 msgstr "நீர்வீழ்ச்சி வரி இடைவெளி"
 
 #: src/font-manager/preferences/UserInterface.vala:114
-#: src/font-viewer/MainWindow.vala:372
+#: src/font-viewer/MainWindow.vala:374
 msgid "Padding in pixels to insert above and below rows"
 msgstr "வரிசைகளுக்கு மேலேயும் கீழேயும் செருக பிக்சல்களில் திணிப்பு"
 
@@ -2055,36 +2067,36 @@ msgstr ""
 "புதிய மூலத்தைச் சேர்க்க, ஒரு கோப்புறையை இந்த பகுதியில் இழுக்கவும் அல்லது கருவிப்பட்டியில் "
 "உள்ள சேர் பொத்தானைக் சொடுக்கு செய்யவும்."
 
-#: src/font-manager/web/google/GoogleFonts.vala:156
+#: src/font-manager/web/google/GoogleFonts.vala:159
 msgid "Network Access Disabled"
 msgstr "பிணைய அணுகல் முடக்கப்பட்டுள்ளது"
 
-#: src/font-manager/web/google/GoogleFonts.vala:157
+#: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Contact your system administrator to request access."
 msgstr "அணுகலைக் கோர உங்கள் கணினி நிர்வாகியைத் தொடர்பு கொள்ளுங்கள்."
 
-#: src/font-manager/web/google/GoogleFonts.vala:160
+#: src/font-manager/web/google/GoogleFonts.vala:163
 msgid "Network Offline"
 msgstr "பிணையம் ஆஃப்லைனில்"
 
 #. Translators : Avoid translating "Google Fonts" in this message, if possible
-#: src/font-manager/web/google/GoogleFonts.vala:162
+#: src/font-manager/web/google/GoogleFonts.vala:165
 msgid ""
 "An active internet connection is required to access the Google Fonts catalog"
 msgstr "Google எழுத்துருக்கள் பட்டியலை அணுக செயலில் உள்ள இணைய இணைப்பு தேவை"
 
-#: src/font-manager/web/google/GoogleFonts.vala:172
+#: src/font-manager/web/google/GoogleFonts.vala:175
 msgid "Client Error"
 msgstr "கிளையன்ட் பிழை"
 
-#: src/font-manager/web/google/GoogleFonts.vala:173
+#: src/font-manager/web/google/GoogleFonts.vala:176
 msgid ""
 "Try restarting the application. If the issue persists, please file a bug."
 msgstr ""
 "பயன்பாட்டை மறுதொடக்கம் செய்ய முயற்சிக்கவும். சிக்கல் தொடர்ந்தால், தயவுசெய்து ஒரு பிழையைத் "
 "தாக்கல் செய்யுங்கள்."
 
-#: src/font-manager/web/google/GoogleFonts.vala:176
+#: src/font-manager/web/google/GoogleFonts.vala:179
 msgid "Server Error"
 msgstr "சேவையக பிழை"
 
@@ -2472,11 +2484,11 @@ msgstr "Exterold"
 msgid "Black"
 msgstr "கருப்பு"
 
-#: src/font-viewer/MainWindow.vala:279
+#: src/font-viewer/MainWindow.vala:281
 msgid "System Font"
 msgstr "கணினி எழுத்துரு"
 
-#: src/font-viewer/MainWindow.vala:281
+#: src/font-viewer/MainWindow.vala:283
 msgid ""
 "Selected font file is either installed in a system directory or is not "
 "writable by the current user.\n"
@@ -2494,28 +2506,28 @@ msgstr ""
 "கணினி நிர்வாகியிடம் அதை அகற்றும்படி கேளுங்கள் அல்லது அதை முடக்க எழுத்துரு மேலாண்மை "
 "பயன்பாட்டைப் பயன்படுத்தவும்."
 
-#: src/font-viewer/MainWindow.vala:284
+#: src/font-viewer/MainWindow.vala:286
 msgid "Newer version already installed"
 msgstr "புதிய பதிப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது"
 
-#: src/font-viewer/MainWindow.vala:286 src/font-viewer/MainWindow.vala:291
+#: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
 msgid "Click to overwrite"
 msgstr "மேலெழுத சொடுக்கு"
 
-#: src/font-viewer/MainWindow.vala:289
+#: src/font-viewer/MainWindow.vala:291
 msgid "Update Font"
 msgstr "எழுத்துருவைப் புதுப்பிக்கவும்"
 
-#: src/font-viewer/MainWindow.vala:294
+#: src/font-viewer/MainWindow.vala:296
 msgid "Remove Font"
 msgstr "எழுத்துருவை அகற்று"
 
-#: src/font-viewer/MainWindow.vala:298
+#: src/font-viewer/MainWindow.vala:300
 #: src/font-viewer/font-viewer-main-window.ui:109
 msgid "Install Font"
 msgstr "எழுத்துருவை நிறுவவும்"
 
-#: src/font-viewer/MainWindow.vala:365
+#: src/font-viewer/MainWindow.vala:367
 msgid "Preview Area Colors"
 msgstr "பகுதி வண்ணங்களை முன்னோட்டமிடுங்கள்"
 
@@ -2607,6 +2619,10 @@ msgid "Toggle search entry"
 msgstr "தேடல் உள்ளீட்டை மாற்றவும்"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
+msgid "Filter font families"
+msgstr ""
+
+#: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
 msgstr "முன்னோட்டக் குழுவை நிலைநிறுத்துங்கள்"
 
@@ -2702,7 +2718,7 @@ msgid "Smart Collections"
 msgstr "அறிவுள்ள சேகரிப்புகள்"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:50
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
 msgid "Sort Order"
 msgstr "வரிசைப்படுத்தும் முறை"
 
@@ -2758,39 +2774,39 @@ msgstr "புதியது"
 msgid "Most Popular"
 msgstr "மிகவும் பிரபலமானது"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:42
 msgid "Trending"
 msgstr "டிரெண்டிங்"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:116
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:117
 msgid "Serif"
 msgstr "செரிஃப்"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:133
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:134
 msgid "Sans Serif"
 msgstr "செரிஃப் இல்லாமல்"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:167
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:168
 msgid "Handwriting"
 msgstr "கையெழுத்து"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:198
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:199
 msgid "Category"
 msgstr "வகை"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:272
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
 msgid "4+"
 msgstr "4+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:282
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
 msgid "8+"
 msgstr "8+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:292
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
 msgid "12+"
 msgstr "12+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:305
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
 msgid "Variations"
 msgstr "மாறுபாடுகள்"
 

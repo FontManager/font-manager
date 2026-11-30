@@ -7,7 +7,7 @@ msgstr ""
 "Last-Translator: Szia Tomi <sziatomi01@gmail.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/hu/>\n"
-"Language: hu\n"
+"Language: hu/hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -31,7 +31,9 @@ msgstr "Kategóriák"
 
 #. (itstool) path: page/p
 #: C/font-manager-categories.page:12
-msgid "<app>Font Manager</app> automatically categorizes your fonts based on various properties."
+msgid ""
+"<app>Font Manager</app> automatically categorizes your fonts based on "
+"various properties."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> automatikusan kategórizálja a betűtípusokat "
 "különféle tulajdonságok alapján."
@@ -73,7 +75,9 @@ msgstr "Családtípus"
 
 #. (itstool) path: item/p
 #: C/font-manager-categories.page:38
-msgid "Sorted by Family Kind — Requires Panose information to be present in font metadata."
+msgid ""
+"Sorted by Family Kind — Requires Panose information to be present in font "
+"metadata."
 msgstr ""
 "Családtípus szerint rendezve – A Panose információnak szerepelnie kell a "
 "betűtípus metaadataiban."
@@ -125,7 +129,9 @@ msgstr "Licenc"
 
 #. (itstool) path: item/p
 #: C/font-manager-categories.page:68
-msgid "Sorted by font license — Requires license information to be present in font metadata."
+msgid ""
+"Sorted by font license — Requires license information to be present in font "
+"metadata."
 msgstr ""
 "A betűtípus licence szerint rendezve — A licencinformációnak szerepelnie "
 "kell a betűtípus metaadataiban."
@@ -137,7 +143,9 @@ msgstr "Forgalmazó"
 
 #. (itstool) path: item/p
 #: C/font-manager-categories.page:74
-msgid "Sorted by font vendor — Requires vendor information to be present in font metadata."
+msgid ""
+"Sorted by font vendor — Requires vendor information to be present in font "
+"metadata."
 msgstr ""
 "A betűtípus forgalmazója szerint rendezve — A forgalmazói információnak "
 "szerepelnie kell a betűtípus metaadataiban."
@@ -184,13 +192,17 @@ msgstr "Karaktertérkép"
 
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
-msgid "While in \"Manage\" mode the preview pane contains a tab labeled \"Characters\"."
+msgid ""
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
 msgstr ""
 "Kezelési módban az előnézeti ablak tartalmaz egy karakterek feliratú fület."
 
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:17
-msgid "Selecting this tab allows viewing all glyphs contained in the currently selected font."
+msgid ""
+"Selecting this tab allows viewing all glyphs contained in the currently "
+"selected font."
 msgstr ""
 "Ezt a lapot választva megtekintheti az aktuálisan kiválasztott betűtípusban "
 "található összes jelképet."
@@ -207,7 +219,8 @@ msgstr "<app>Karaktertérkép lap</app>"
 #. whatever you like once you have updated your copy of the file.
 #: C/font-manager-character-map.page:24
 msgctxt "_"
-msgid "external ref='media/character-map.png' md5='a1ada8b4b96568f37c86137fe1fc6565'"
+msgid ""
+"external ref='media/character-map.png' md5='a1ada8b4b96568f37c86137fe1fc6565'"
 msgstr ""
 "external ref='media/character-map.png' md5='a1ada8b4b96568f37c86137fe1fc6565'"
 
@@ -235,7 +248,9 @@ msgstr ""
 
 #. (itstool) path: page/p
 #: C/font-manager-collections.page:17
-msgid "Collections allow you to organize your fonts in a way that makes sense to you and also make it easier to enable or disable many families at once."
+msgid ""
+"Collections allow you to organize your fonts in a way that makes sense to "
+"you and also make it easier to enable or disable many families at once."
 msgstr ""
 "A gyűjtemények lehetővé teszik, hogy a betűtípusokat rendszerezze és "
 "megkönnyítse több család egyidejű engedélyezését vagy letiltását."
@@ -260,23 +275,25 @@ msgstr "Új gyűjtemény létrehozása:"
 #. the file changes, the md5 hash will change to let you know you need to
 #. update your localized copy. The msgstr is not used at all. Set it to
 #. whatever you like once you have updated your copy of the file.
-#: C/font-manager-collections.page:40
-#: C/font-manager-font-installation.page:25
-#: C/font-manager-font-sources.page:46
-#: C/font-manager-substitutions.page:37
+#: C/font-manager-collections.page:40 C/font-manager-font-installation.page:25
+#: C/font-manager-font-sources.page:46 C/font-manager-substitutions.page:37
 #: C/font-manager-substitutions.page:51
 msgctxt "_"
-msgid "external ref='media/list-add-symbolic.svg' md5='6fdfd8f68e525f86d3eb943ee14fed32'"
+msgid ""
+"external ref='media/list-add-symbolic.svg' "
+"md5='6fdfd8f68e525f86d3eb943ee14fed32'"
 msgstr ""
 "external ref='media/list-add-symbolic.svg' "
 "md5='6fdfd8f68e525f86d3eb943ee14fed32'"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:37
-msgid "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </gui> at the bottom of the Collection view."
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
+"gui> at the bottom of the Collection view."
 msgstr ""
-"A gyűjtemény nézetben kattintson a <gui> <media type=\"image\" src=\"media"
-"/list-add-symbolic.svg\"/> </gui> elemre."
+"A gyűjtemény nézetben kattintson a <gui> <media type=\"image\" src=\"media/"
+"list-add-symbolic.svg\"/> </gui> elemre."
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:46
@@ -295,10 +312,8 @@ msgid "To delete a collection:"
 msgstr "Gyűjtemény törlése:"
 
 #. (itstool) path: item/p
-#: C/font-manager-collections.page:62
-#: C/font-manager-collections.page:81
-#: C/font-manager-collections.page:99
-#: C/font-manager-collections.page:117
+#: C/font-manager-collections.page:62 C/font-manager-collections.page:81
+#: C/font-manager-collections.page:99 C/font-manager-collections.page:117
 msgid "Select the collection"
 msgstr "Gyűjtemény kiválasztása"
 
@@ -307,23 +322,25 @@ msgstr "Gyűjtemény kiválasztása"
 #. the file changes, the md5 hash will change to let you know you need to
 #. update your localized copy. The msgstr is not used at all. Set it to
 #. whatever you like once you have updated your copy of the file.
-#: C/font-manager-collections.page:70
-#: C/font-manager-collections.page:130
-#: C/font-manager-font-removal.page:38
-#: C/font-manager-font-sources.page:84
+#: C/font-manager-collections.page:70 C/font-manager-collections.page:130
+#: C/font-manager-font-removal.page:38 C/font-manager-font-sources.page:84
 #: C/font-manager-substitutions.page:99
 msgctxt "_"
-msgid "external ref='media/list-remove-symbolic.svg' md5='19b0f1ea55aaa9af1cc99e749fef2a25'"
+msgid ""
+"external ref='media/list-remove-symbolic.svg' "
+"md5='19b0f1ea55aaa9af1cc99e749fef2a25'"
 msgstr ""
 "external ref='media/list-remove-symbolic.svg' "
 "md5='19b0f1ea55aaa9af1cc99e749fef2a25'"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:67
-msgid "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </gui> at the bottom of the Collection view."
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
+"gui> at the bottom of the Collection view."
 msgstr ""
-"A gyűjtemény nézetben kattintson a <gui> <media type=\"image\" src=\"media"
-"/list-remove-symbolic.svg\"/> </gui> elemre."
+"A gyűjtemény nézetben kattintson a <gui> <media type=\"image\" src=\"media/"
+"list-remove-symbolic.svg\"/> </gui> elemre."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:78
@@ -331,8 +348,7 @@ msgid "To enable a collection:"
 msgstr "Gyűjtemény engedélyezése:"
 
 #. (itstool) path: item/p
-#: C/font-manager-collections.page:86
-#: C/font-manager-collections.page:104
+#: C/font-manager-collections.page:86 C/font-manager-collections.page:104
 #: C/font-manager-font-activation.page:35
 msgid "Click the <gui style=\"checkbox\"> checkbox </gui>"
 msgstr "Kattintson a <gui style=\"checkbox\"> jelölőnégyzetre </gui>"
@@ -354,10 +370,12 @@ msgstr "Válassza ki az eltávolítani kívánt betűtípuscsaládot, vagy csal�
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:127
-msgid "Click the <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </gui> at the top of the font list."
+msgid ""
+"Click the <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/"
+"> </gui> at the top of the font list."
 msgstr ""
-"Kattintson a <gui> <media type=\"image\" src=\"media/list-remove-symbolic."
-"svg\"/> </gui> elemre a betűtípuslista tetején."
+"Kattintson a <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> elemre a betűtípuslista tetején."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:138
@@ -391,14 +409,19 @@ msgstr "Aktiválás"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-activation.page:13
-msgid "<app>Font Manager</app> allows you to activate and de-activate font families."
+msgid ""
+"<app>Font Manager</app> allows you to activate and de-activate font families."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> lehetővé teszi a betűtípuscsaládok "
 "aktiválását és deaktiválását."
 
 #. (itstool) path: page/p
 #: C/font-manager-font-activation.page:18
-msgid "If you have a large number of fonts installed, font selection dialogs and lists in many applications can get very long and become uncomfortable to use, disabling fonts you do not use very often or do not need at the moment helps keep these at a reasonable size."
+msgid ""
+"If you have a large number of fonts installed, font selection dialogs and "
+"lists in many applications can get very long and become uncomfortable to "
+"use, disabling fonts you do not use very often or do not need at the moment "
+"helps keep these at a reasonable size."
 msgstr ""
 "Ha sok betűtípus van telepítve, a betűtípus-kiválasztó párbeszédpanelek és "
 "listák sok alkalmazásban nagyon hosszúak lehetnek és kényelmetlenné válhat a "
@@ -418,21 +441,28 @@ msgstr ""
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:47
-msgid "You can also double-click, press <gui style=\"button\">Space</gui> or press <gui style=\"button\">Enter</gui> to toggle the selected font."
+msgid ""
+"You can also double-click, press <gui style=\"button\">Space</gui> or press "
+"<gui style=\"button\">Enter</gui> to toggle the selected font."
 msgstr ""
 "A kiválasztott betűtípus dupla kattintással, a <gui style=\"button\">Szóköz</"
 "gui> , vagy az <gui style=\"button\">Enter</gui> billentyűvel váltható."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:51
-msgid "<link xref=\"organize#user-collections\">Collections</link> make it easy to enable or disable multiple families at once."
+msgid ""
+"<link xref=\"organize#user-collections\">Collections</link> make it easy to "
+"enable or disable multiple families at once."
 msgstr ""
 "A <link xref=\"organize#user-collections\">Gyűjtemények</link> megkönnyítik "
 "több család egyidejű engedélyezését, vagy letiltását."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:58
-msgid "While any changes made using <app>Font Manager</app> are applied immediately, open applications may need to be restarted in order to reflect those changes."
+msgid ""
+"While any changes made using <app>Font Manager</app> are applied "
+"immediately, open applications may need to be restarted in order to reflect "
+"those changes."
 msgstr ""
 "Bár a <app>Betűkészlet-kezelő</app> segítségével végrehajtott módosítások "
 "azonnal alkalmazásra kerülnek, előfordulhat, hogy a megnyitott "
@@ -450,27 +480,32 @@ msgstr "Telepítés"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-installation.page:12
-msgid "<app>Font Manager</app> supports the most common <link xref=\"supported-formats\">font formats</link>."
+msgid ""
+"<app>Font Manager</app> supports the most common <link xref=\"supported-"
+"formats\">font formats</link>."
 msgstr ""
-"A <app>Betűkészlet-kezelő</app> támogatja a leggyakoribb <link xref"
-"=\"supported-formats\">betűformátumokat</link>."
+"A <app>Betűkészlet-kezelő</app> támogatja a leggyakoribb <link "
+"xref=\"supported-formats\">betűformátumokat</link>."
 
 #. (itstool) path: item/p
-#: C/font-manager-font-installation.page:19
-#: C/font-manager-font-removal.page:32
+#: C/font-manager-font-installation.page:19 C/font-manager-font-removal.page:32
 msgid "While in <gui style=\"button\">Manage</gui> mode"
 msgstr "<gui style=\"button\">Kezelési</gui> módban"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:22
-msgid "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </gui> at the top of the window"
+msgid ""
+"Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
+"symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
 "Kattintson a <gui style=\"button\"> <media type=\"image\" src=\"media/list-"
 "add-symbolic.svg\"/> </gui> elemre az ablak tetején"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:31
-msgid "Select the files you wish to install from the file selector dialog that is displayed and click <gui style=\"button\">Open</gui>"
+msgid ""
+"Select the files you wish to install from the file selector dialog that is "
+"displayed and click <gui style=\"button\">Open</gui>"
 msgstr ""
 "Válassza ki a telepíteni kívánt fájlokat a megjelenő fájlválasztó "
 "párbeszédpanelen, majd kattintson a <gui style=\"button\">Megnyitás</gui> "
@@ -478,31 +513,39 @@ msgstr ""
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:40
-msgid "Drag and drop is also supported. Simply drag files onto the font list to install them."
+msgid ""
+"Drag and drop is also supported. Simply drag files onto the font list to "
+"install them."
 msgstr ""
 "A húzás és elengedés támogatott. A telepítéshez egyszerűen húzza rá a "
 "fájlokat a betűtípuslistára."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:44
-msgid "You can drag any supported filetype onto the font list. This includes font files, directories and archives."
+msgid ""
+"You can drag any supported filetype onto the font list. This includes font "
+"files, directories and archives."
 msgstr ""
 "Bármilyen támogatott fájltípust áthúzhat a betűtípuslistára. Beleértve a "
 "betűtípusfájlokat, a könyvtárakat és az archívumokat."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:51
-msgid "Install <link action=\"install:file-roller\" href=\"https://wiki.gnome.org/Apps/FileRoller\">Archive Manager</link>. to enable support for compressed files."
+msgid ""
+"Install <link action=\"install:file-roller\" href=\"https://wiki.gnome.org/"
+"Apps/FileRoller\">Archive Manager</link>. to enable support for compressed "
+"files."
 msgstr ""
-"Telepítse az <link action=\"install:file-roller\" href=\"https://wiki.gnome."
-"org/Apps/FileRoller\">Archívumkezelőt</link>, hogy engedélyezze a tömörített "
-"fájlok támogatását."
+"Telepítse az <link action=\"install:file-roller\" href=\"https://"
+"wiki.gnome.org/Apps/FileRoller\">Archívumkezelőt</link>, hogy engedélyezze a "
+"tömörített fájlok támogatását."
 
 #. (itstool) path: note/p
-#: C/font-manager-font-installation.page:59
-#: C/font-manager-font-removal.page:76
+#: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
 #: C/font-manager-font-sources.page:138
-msgid "<app>Font Manager</app> will reload anytime changes require it. This may take a moment depending on number of changes."
+msgid ""
+"<app>Font Manager</app> will reload anytime changes require it. This may "
+"take a moment depending on number of changes."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> bármikor újra betöltődik, amikor a "
 "változtatások szükségessé teszik. Ez a változtatások számától függően "
@@ -520,14 +563,19 @@ msgstr "Eltávolítás"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:14
-msgid "The only fonts listed in the removal dialog will be those installed in your default font directory."
+msgid ""
+"The only fonts listed in the removal dialog will be those installed in your "
+"default font directory."
 msgstr ""
 "Csak az alapértelmezett betűtípuskönyvtárba telepített betűtípusok "
 "szerepelnek az eltávolítási párbeszédpanelen."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:18
-msgid "Font files installed system wide are typically installed as part of the operating system, as packages or by the system administrator. <app>Font Manager</app> does not provide for removal of such files at this time."
+msgid ""
+"Font files installed system wide are typically installed as part of the "
+"operating system, as packages or by the system administrator. <app>Font "
+"Manager</app> does not provide for removal of such files at this time."
 msgstr ""
 "A rendszer betűtípusfájlait az operációs rendszer részeként, vagy csomagként "
 "a rendszergazda telepíti. Jelenleg a <app> Betűkészlet-kezelő </app> nem "
@@ -540,14 +588,18 @@ msgstr "A már nem szükséges betűtípusok eltávolításához:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:35
-msgid "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </gui> at the top of the window"
+msgid ""
+"Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
 "Kattintson a <gui style=\"button\"> <media type=\"image\" src=\"media/list-"
 "remove-symbolic.svg\"/> </gui> elemre az ablak tetején"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:44
-msgid "Select the families or individual styles you wish to remove from the list that is displayed"
+msgid ""
+"Select the families or individual styles you wish to remove from the list "
+"that is displayed"
 msgstr ""
 "Válassza ki az eltávolítani kívánt családokat, vagy egyedi stílusokat a "
 "megjelenő listából"
@@ -559,21 +611,27 @@ msgstr "Kattintson a <gui style=\"button\">Törlés</gui> gombra"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:60
-msgid "<app>Font Manager</app> organizes and stores installed fonts in the default user font directory."
+msgid ""
+"<app>Font Manager</app> organizes and stores installed fonts in the default "
+"user font directory."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> a telepített betűtípusokat a felhasználó "
 "alapértelmezett betűtípuskönyvtárában rendezi és tárolja."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:63
-msgid "Current default user font directory is located at <code><file>~/.local/share/fonts</file></code>"
+msgid ""
+"Current default user font directory is located at <code><file>~/.local/share/"
+"fonts</file></code>"
 msgstr ""
-"Az aktuális alapértelmezett felhasználói betűtípuskönyvtár a <code><file> ~/."
-"local/share/fonts </file></code>"
+"Az aktuális alapértelmezett felhasználói betűtípuskönyvtár a <code><file> "
+"~/.local/share/fonts </file></code>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:69
-msgid "Files are permanently deleted. Before removing any fonts ensure you have backups if there is a chance you may need them again."
+msgid ""
+"Files are permanently deleted. Before removing any fonts ensure you have "
+"backups if there is a chance you may need them again."
 msgstr ""
 "A fájlok véglegesen törlődnek. A betűtípusok eltávolítása előtt győződjön "
 "meg arról, hogy van-e biztonsági másolata. Lehet hogy újra szüksége lesz "
@@ -591,7 +649,9 @@ msgstr "Források"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:12
-msgid "<app>Font Manager</app> allows you to add or remove directories to scan for font files. Added directories are scanned recursively."
+msgid ""
+"<app>Font Manager</app> allows you to add or remove directories to scan for "
+"font files. Added directories are scanned recursively."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> lehetővé teszi könyvtárak hozzáadását vagy "
 "eltávolítását a betűtípusfájlok kereséséhez. A hozzáadott könyvtárakat "
@@ -599,7 +659,9 @@ msgstr ""
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:17
-msgid "This allows keeping font files somewhere other than your home directory or temporarily \"installing\" a directory of fonts."
+msgid ""
+"This allows keeping font files somewhere other than your home directory or "
+"temporarily \"installing\" a directory of fonts."
 msgstr ""
 "Ez lehetővé teszi, hogy a betűtípusfájlokat ne a „/home” könyvtárban "
 "tárolja, vagy ideiglenesen telepítsen egy betűtípuskönyvtárat."
@@ -620,47 +682,49 @@ msgstr "Forrás hozzáadása:"
 #. the file changes, the md5 hash will change to let you know you need to
 #. update your localized copy. The msgstr is not used at all. Set it to
 #. whatever you like once you have updated your copy of the file.
-#: C/font-manager-font-sources.page:34
-#: C/font-manager-font-sources.page:66
-#: C/font-manager-font-sources.page:98
-#: C/font-manager-substitutions.page:25
-#: C/font-manager-substitutions.page:82
-#: C/font-manager-substitutions.page:120
+#: C/font-manager-font-sources.page:34 C/font-manager-font-sources.page:66
+#: C/font-manager-font-sources.page:98 C/font-manager-substitutions.page:25
+#: C/font-manager-substitutions.page:82 C/font-manager-substitutions.page:120
 msgctxt "_"
-msgid "external ref='media/preferences-system-symbolic.svg' md5='63ed081f78639fc6ec234a9351cf52e6'"
+msgid ""
+"external ref='media/preferences-system-symbolic.svg' "
+"md5='63ed081f78639fc6ec234a9351cf52e6'"
 msgstr ""
 "external ref='media/preferences-system-symbolic.svg' "
 "md5='63ed081f78639fc6ec234a9351cf52e6'"
 
 #. (itstool) path: item/p
-#: C/font-manager-font-sources.page:30
-#: C/font-manager-font-sources.page:62
-#: C/font-manager-substitutions.page:21
-#: C/font-manager-substitutions.page:78
+#: C/font-manager-font-sources.page:30 C/font-manager-font-sources.page:62
+#: C/font-manager-substitutions.page:21 C/font-manager-substitutions.page:78
 #: C/font-manager-substitutions.page:116
-msgid "Open the <app>Font Manager</app> preferences dialog by clicking <gui> <media type=\"image\" src=\"media/preferences-system-symbolic.svg\"/> </gui> at the top of the window."
+msgid ""
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui> <media "
+"type=\"image\" src=\"media/preferences-system-symbolic.svg\"/> </gui> at the "
+"top of the window."
 msgstr ""
 "Nyissa meg a <app>Betűkészlet-kezelő</app> beállítási párbeszédpanelt az "
 "ablak tetején található <gui> <media type=\"image\" src=\"media/preferences-"
 "system-symbolic.svg\"/> </gui> elemre kattintva."
 
 #. (itstool) path: item/p
-#: C/font-manager-font-sources.page:40
-#: C/font-manager-font-sources.page:72
+#: C/font-manager-font-sources.page:40 C/font-manager-font-sources.page:72
 #: C/font-manager-font-sources.page:104
 msgid "Select \"Sources\" from the sidebar"
 msgstr "Válassza a források lehetőséget az oldalsávon"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:43
-msgid "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </gui>"
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
+"gui>"
 msgstr ""
 "Kattintson a <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/"
 "> </gui> elemre"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:51
-msgid "Select the directory you wish to add from the file selector that is displayed"
+msgid ""
+"Select the directory you wish to add from the file selector that is displayed"
 msgstr "Válassza ki a hozzáadni kívánt könyvtárat a megjelenő fájlválasztóból"
 
 #. (itstool) path: item/title
@@ -675,10 +739,12 @@ msgstr "Válassza ki az eltávolítani kívánt könyvtárat a megjelenő listá
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:81
-msgid "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </gui>"
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
+"gui>"
 msgstr ""
-"Kattintson a <gui> <media type=\"image\" src="
-"\"media/list-remove-symbolic.svg\"/> </gui> elemre"
+"Kattintson a <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> elemre"
 
 #. (itstool) path: item/title
 #: C/font-manager-font-sources.page:91
@@ -687,7 +753,10 @@ msgstr "Forrás engedélyezése vagy letiltása:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
-msgid "Open the <app>Font Manager</app> preferences dialog by clicking <gui style=\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg\"/> </gui> at the top of the window."
+msgid ""
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 "Nyissa meg a <app>Betűkészlet-kezelő</app> beállítások párbeszédpanelt a "
 "<gui style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
@@ -705,14 +774,18 @@ msgstr "Kattintson a következőre: <gui> Átkapcsoló </gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-sources.page:124
-msgid "While sources are always available within the application they are not available to other applications until they are enabled."
+msgid ""
+"While sources are always available within the application they are not "
+"available to other applications until they are enabled."
 msgstr ""
 "Míg a források mindig elérhetők az alkalmazáson belül, addig más "
 "alkalmazások számára nem érhetők el, amíg nem engedélyezik őket."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-sources.page:131
-msgid "You can avoid having multiple copies of the same files by adding directories from other filesystems."
+msgid ""
+"You can avoid having multiple copies of the same files by adding directories "
+"from other filesystems."
 msgstr ""
 "Elkerülheti, hogy ugyanabból a fájlból több másolat legyen, ha más "
 "fájlrendszerekből ad hozzá könyvtárakat."
@@ -729,7 +802,9 @@ msgstr "Megjelenítési és renderelési beállítások"
 
 #. (itstool) path: page/p
 #: C/font-manager-fontconfig.page:12
-msgid "The \"Display\" and \"Rendering\" panes in the preferences dialog generate valid fontconfig configuration files for the exposed properties."
+msgid ""
+"The \"Display\" and \"Rendering\" panes in the preferences dialog generate "
+"valid fontconfig configuration files for the exposed properties."
 msgstr ""
 "A beállítások párbeszédpanel megjelenítés és renderelés paneljei érvényes "
 "fontconfig konfigurációs fájlokat hoznak létre a megjelenített "
@@ -737,14 +812,18 @@ msgstr ""
 
 #. (itstool) path: page/p
 #: C/font-manager-fontconfig.page:17
-msgid "See <link href=\"https://www.freedesktop.org/software/fontconfig/fontconfig-user.html\">fonts-conf</link> for more details."
+msgid ""
+"See <link href=\"https://www.freedesktop.org/software/fontconfig/fontconfig-"
+"user.html\">fonts-conf</link> for more details."
 msgstr ""
 "További részleteket találsz itt: <link href=\"https://www.freedesktop.org/"
 "software/fontconfig/fontconfig-user.html\">fonts-conf</link>."
 
 #. (itstool) path: note/p
 #: C/font-manager-fontconfig.page:22
-msgid "Desktop environments and applications may rely on their own configuration mechanism."
+msgid ""
+"Desktop environments and applications may rely on their own configuration "
+"mechanism."
 msgstr ""
 "Az asztali környezetek és az alkalmazások a saját konfigurációs rendszerükre "
 "támaszkodhatnak."
@@ -813,13 +892,16 @@ msgstr "<app>Betűkészlet-kezelő</app>"
 #. whatever you like once you have updated your copy of the file.
 #: C/font-manager-introduction.page:57
 msgctxt "_"
-msgid "external ref='media/main-window.png' md5='f845a783f120d087c8a70a949d0caba0'"
+msgid ""
+"external ref='media/main-window.png' md5='f845a783f120d087c8a70a949d0caba0'"
 msgstr ""
 "external ref='media/main-window.png' md5='f845a783f120d087c8a70a949d0caba0'"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:61
-msgid "For more information about <app>Font Manager</app>, please visit the <link href=\"http://fontmanager.github.io/\"> Homepage </link>"
+msgid ""
+"For more information about <app>Font Manager</app>, please visit the <link "
+"href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
 "További információért a <app>Betűkészlet-kezelő</app> alkalmazásról, "
 "látogasson el a <link href=\"http://fontmanager.github.io/\"> Kezdőlap </"
@@ -827,7 +909,10 @@ msgstr ""
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
-msgid "To report a bug or make a suggestion regarding the <app>Font Manager</app> application or this manual, please use the projects <link href=\"https://github.com/FontManager/master/issues\"> Issue Tracker </link>"
+msgid ""
+"To report a bug or make a suggestion regarding the <app>Font Manager</app> "
+"application or this manual, please use the projects <link href=\"https://"
+"github.com/FontManager/master/issues\"> Issue Tracker </link>"
 msgstr ""
 "Hibajelentéshez, vagy javaslat tételéhez a <app>Betűkészlet-kezelő</app> "
 "alkalmazással vagy ezzel a kézikönyvvel kapcsolatban, használja a projekt "
@@ -846,13 +931,16 @@ msgstr "Licencek"
 
 #. (itstool) path: page/p
 #: C/font-manager-license.page:12
-msgid "While in \"Manage\" mode the preview pane contains a tab labeled \"License\"."
+msgid ""
+"While in \"Manage\" mode the preview pane contains a tab labeled \"License\"."
 msgstr ""
 "Kezelési módban az előnézeti ablaktábla tartalmaz egy licenc feliratú lapot."
 
 #. (itstool) path: page/p
 #: C/font-manager-license.page:16
-msgid "Selecting this tab allows viewing any licensing information contained in the currently selected font."
+msgid ""
+"Selecting this tab allows viewing any licensing information contained in the "
+"currently selected font."
 msgstr ""
 "Ennek a lapnak a kiválasztásával megtekintheti az aktuális betűtípusban "
 "található licenc információkat."
@@ -870,7 +958,8 @@ msgstr "<app>Betűtípuslicenc-lap</app>"
 #: C/font-manager-license.page:23
 msgctxt "_"
 msgid "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
-msgstr "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
+msgstr ""
+"external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
 
 #. (itstool) path: note/p
 #: C/font-manager-license.page:27
@@ -889,14 +978,18 @@ msgstr "Metaadat"
 
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
-msgid "While in \"Manage\" mode the preview pane contains a tab labeled \"Properties\"."
+msgid ""
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr ""
 "Kezelési módban az előnézeti ablaktábla tartalmaz egy tulajdonságok feliratú "
 "lapot."
 
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:16
-msgid "Selecting this tab allows viewing metadata contained in the currently selected font."
+msgid ""
+"Selecting this tab allows viewing metadata contained in the currently "
+"selected font."
 msgstr ""
 "Ezt a lapot kiválasztva, megtekintheti az aktuális betűtípus metaadatait."
 
@@ -912,7 +1005,8 @@ msgstr "<app>Betűtípus tulajdonságai lap</app>"
 #. whatever you like once you have updated your copy of the file.
 #: C/font-manager-metadata.page:23
 msgctxt "_"
-msgid "external ref='media/metadata.png' md5='3de5a0e94b4f9ef74e1de91ef8b92027'"
+msgid ""
+"external ref='media/metadata.png' md5='3de5a0e94b4f9ef74e1de91ef8b92027'"
 msgstr ""
 "external ref='media/metadata.png' md5='3de5a0e94b4f9ef74e1de91ef8b92027'"
 
@@ -935,14 +1029,18 @@ msgstr "Nyelvi támogatás"
 
 #. (itstool) path: page/p
 #: C/font-manager-orthographies.page:13
-msgid "While the character map is in use the sidebar will switch to displaying the orthographies supported by the currently selected font."
+msgid ""
+"While the character map is in use the sidebar will switch to displaying the "
+"orthographies supported by the currently selected font."
 msgstr ""
 "A karaktertáblázat használata közben az oldalsáv átvált a kiválasztott "
 "betűtípus által támogatott helyesírások megjelenítésére."
 
 #. (itstool) path: page/p
 #: C/font-manager-orthographies.page:18
-msgid "Selecting an orthography from the list will filter the character map so that it only displays relevant characters"
+msgid ""
+"Selecting an orthography from the list will filter the character map so that "
+"it only displays relevant characters"
 msgstr ""
 "Ha kiválaszt egy helyesírást a listából, akkor a karaktertérkép kiszűri, "
 "hogy csak a megfelelő karakterek jelenjenek meg"
@@ -959,7 +1057,8 @@ msgstr "<app>Támogatott helyesírások</app>"
 #. whatever you like once you have updated your copy of the file.
 #: C/font-manager-orthographies.page:29
 msgctxt "_"
-msgid "external ref='media/orthographies.png' md5='734d54fac27862dbf32edef0fae4c51c'"
+msgid ""
+"external ref='media/orthographies.png' md5='734d54fac27862dbf32edef0fae4c51c'"
 msgstr ""
 "external ref='media/orthographies.png' md5='734d54fac27862dbf32edef0fae4c51c'"
 
@@ -975,7 +1074,8 @@ msgstr "Helyettesítés"
 
 #. (itstool) path: page/p
 #: C/font-manager-substitutions.page:12
-msgid "<app>Font Manager</app> allows you to substitute one font family for another."
+msgid ""
+"<app>Font Manager</app> allows you to substitute one font family for another."
 msgstr ""
 "A <app>Betűkészlet-kezelő</app> lehetővé teszi az egyik betűtípuscsalád "
 "másikkal való helyettesítését."
@@ -986,15 +1086,16 @@ msgid "To add a substitute:"
 msgstr "Helyettesítő hozzáadása:"
 
 #. (itstool) path: item/p
-#: C/font-manager-substitutions.page:31
-#: C/font-manager-substitutions.page:88
+#: C/font-manager-substitutions.page:31 C/font-manager-substitutions.page:88
 #: C/font-manager-substitutions.page:126
 msgid "Select \"Substitutions\" from the sidebar"
 msgstr "Az oldalsávon válassza a \"Helyettesítések\" lehetőséget"
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:34
-msgid "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </gui> in the substitutions pane."
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
+"gui> in the substitutions pane."
 msgstr ""
 "Kattintson a <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/"
 "> </gui> elemre a helyettesítések panelen."
@@ -1007,7 +1108,9 @@ msgstr ""
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:48
-msgid "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </gui> on the right."
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
+"gui> on the right."
 msgstr ""
 "Kattintson a <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/"
 "> </gui> elemre a jobb oldalon."
@@ -1024,9 +1127,10 @@ msgid "Repeat steps 3 – 6 as needed."
 msgstr "Szükség szerint ismételje meg a 3–6 lépéseket."
 
 #. (itstool) path: item/p
-#: C/font-manager-substitutions.page:67
-#: C/font-manager-substitutions.page:105
-msgid "Click <gui style=\"button\">Save</gui> to write the configuration file when done."
+#: C/font-manager-substitutions.page:67 C/font-manager-substitutions.page:105
+msgid ""
+"Click <gui style=\"button\">Save</gui> to write the configuration file when "
+"done."
 msgstr ""
 "Ha elkészült kattintson a <gui style=\"button\">Mentés</gui> gombra a "
 "konfigurációs fájlba íráshoz."
@@ -1039,14 +1143,17 @@ msgstr "Helyettesítő eltávolítása:"
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:91
 msgid "Select the entry you wish to remove from the list."
-msgstr "Válassza ki a listából azt a bejegyzést, amelyet szeretne eltávolítani."
+msgstr ""
+"Válassza ki a listából azt a bejegyzést, amelyet szeretne eltávolítani."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:96
-msgid "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </gui> in the substitutions pane."
+msgid ""
+"Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
+"gui> in the substitutions pane."
 msgstr ""
-"Kattintson a <gui> <media type=\"image\" src=\"media/list-remove-symbolic."
-"svg\"/> </gui> elemre a helyettesítések panelen."
+"Kattintson a <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> elemre a helyettesítések panelen."
 
 #. (itstool) path: item/title
 #: C/font-manager-substitutions.page:113
@@ -1062,7 +1169,11 @@ msgstr ""
 
 #. (itstool) path: note/p
 #: C/font-manager-substitutions.page:142
-msgid "Fonts matching the target family are edited to prepend the list of preferred families before the matching family, append the acceptable families after the matching family and append the default families to the end of the family list."
+msgid ""
+"Fonts matching the target family are edited to prepend the list of preferred "
+"families before the matching family, append the acceptable families after "
+"the matching family and append the default families to the end of the family "
+"list."
 msgstr ""
 "A célcsaládnak megfelelő betűtípusok szerkesztése úgy történik, hogy az "
 "előnyben részesített családok listája a megfelelő család elé kerüljön, az "
@@ -1071,7 +1182,9 @@ msgstr ""
 
 #. (itstool) path: note/p
 #: C/font-manager-substitutions.page:148
-msgid "While changes are applied immediately open applications may need to be restarted."
+msgid ""
+"While changes are applied immediately open applications may need to be "
+"restarted."
 msgstr ""
 "A változtatások azonnal alkalmazásra kerülnek, de előfordulhat, hogy a "
 "megnyitott alkalmazásokat újra kell indítani."
@@ -1108,7 +1221,9 @@ msgstr "A Betűkészlet-kezelő használatának megkezdése."
 #. whatever you like once you have updated your copy of the file.
 #: C/index.page:8
 msgctxt "_"
-msgid "external ref='media/preferences-desktop-font-16.png' md5='4903102ad113c096aa95ef8a5ccaf0c2'"
+msgid ""
+"external ref='media/preferences-desktop-font-16.png' "
+"md5='4903102ad113c096aa95ef8a5ccaf0c2'"
 msgstr ""
 "external ref='media/preferences-desktop-font-16.png' "
 "md5='4903102ad113c096aa95ef8a5ccaf0c2'"
@@ -1152,17 +1267,21 @@ msgstr "GNU General Public Licenc, Verzió 3"
 #. whatever you like once you have updated your copy of the file.
 #: C/index.page:30
 msgctxt "_"
-msgid "external ref='media/preferences-desktop-font.png' md5='f9108efe15fb60827b402b9a3a936589'"
+msgid ""
+"external ref='media/preferences-desktop-font.png' "
+"md5='f9108efe15fb60827b402b9a3a936589'"
 msgstr ""
 "external ref='media/preferences-desktop-font.png' "
 "md5='f9108efe15fb60827b402b9a3a936589'"
 
 #. (itstool) path: page/title
 #: C/index.page:29
-msgid "<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-font.png\"> Font Manager logo </media> Font Manager"
+msgid ""
+"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
+"font.png\"> Font Manager logo </media> Font Manager"
 msgstr ""
-"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-font"
-".png\"> Betűkészlet-kezelő logó </media> Betűkészlet-kezelő"
+"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
+"font.png\"> Betűkészlet-kezelő logó </media> Betűkészlet-kezelő"
 
 #. (itstool) path: section/title
 #: C/index.page:37

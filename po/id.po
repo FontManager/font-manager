@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.8.5\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
-"POT-Creation-Date: 2025-03-07 19:41-0500\n"
+"POT-Creation-Date: 2026-11-03 16:44-0500\n"
 "PO-Revision-Date: 2026-01-21 10:01+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/font-manager/"
@@ -23,8 +23,8 @@ msgstr ""
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontManager.desktop.in.in:4
 #: data/com.github.FontManager.FontManager.desktop.in.in:5
-#: data/com.github.FontManager.FontManager.desktop.in.in:6
 #: lib/gtk/font-manager-application-window.c:281
 #: src/font-manager/Application.vala:2
 msgid "Font Manager"
@@ -56,22 +56,22 @@ msgstr ""
 msgid "Font Manager is NOT a professional-grade font management solution."
 msgstr "Font Manager BUKAN solusi manajemen font kelas profesional."
 
-#: data/com.github.FontManager.FontManager.desktop.in.in:7
+#: data/com.github.FontManager.FontManager.desktop.in.in:6
 msgid "Preview, Compare and Manage Fonts"
 msgstr "Pratinjau, Bandingkan, dan Kelola Font"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.FontManager.FontManager.desktop.in.in:16
-#: data/com.github.FontManager.FontViewer.desktop.in.in:16
+#: data/com.github.FontManager.FontManager.desktop.in.in:15
+#: data/com.github.FontManager.FontViewer.desktop.in.in:15
 msgid "Graphics;Viewer;GNOME;GTK;Publishing;"
 msgstr "Grafik;Penampil;GNOME;GTK;Publishing;"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontViewer.desktop.in.in:4
 #: data/com.github.FontManager.FontViewer.desktop.in.in:5
-#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 #: src/font-viewer/Application.vala:87 src/font-viewer/Application.vala:107
-#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:156
-#: src/font-viewer/MainWindow.vala:236
+#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:158
+#: src/font-viewer/MainWindow.vala:238
 #: src/font-viewer/font-viewer-main-window.ui:30
 #: src/font-viewer/font-viewer-main-window.ui:73
 #: src/font-viewer/font-viewer-main-window.ui:82
@@ -92,7 +92,7 @@ msgstr ""
 "cara untuk melihat pratinjau file font bersama dengan peta karakter dan "
 "menampilkan properti font dan detail lisensi."
 
-#: data/com.github.FontManager.FontViewer.desktop.in.in:7
+#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 msgid "Full featured font file preview application"
 msgstr "Aplikasi pratinjau file font berfitur lengkap"
 
@@ -119,7 +119,7 @@ msgstr "Pasang berkas-berkas font yang dipilih"
 msgid "Font Properties"
 msgstr "Properti Font"
 
-#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:147
+#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
 msgid "Updating Database…"
 msgstr "Memperbarui Database…"
 
@@ -128,159 +128,159 @@ msgstr "Memperbarui Database…"
 msgid "Unknown Vendor"
 msgstr "Vendor tidak dikenal"
 
-#: lib/fontconfig/font-manager-fontconfig.c:566
+#: lib/fontconfig/font-manager-fontconfig.c:597
 #: src/font-manager/web/google/WebFont.vala:172
 msgid "Thin"
 msgstr "Tipis"
 
-#: lib/fontconfig/font-manager-fontconfig.c:568
+#: lib/fontconfig/font-manager-fontconfig.c:599
 msgid "Ultra-Light"
 msgstr "Ultra-Ringan"
 
-#: lib/fontconfig/font-manager-fontconfig.c:570
-#: lib/fontconfig/font-manager-fontconfig.c:923
+#: lib/fontconfig/font-manager-fontconfig.c:601
+#: lib/fontconfig/font-manager-fontconfig.c:954
 #: src/font-manager/web/google/WebFont.vala:176
 msgid "Light"
 msgstr "Ringan"
 
-#: lib/fontconfig/font-manager-fontconfig.c:572
+#: lib/fontconfig/font-manager-fontconfig.c:603
 msgid "Semi-Light"
 msgstr "Semi-Ringan"
 
-#: lib/fontconfig/font-manager-fontconfig.c:574
+#: lib/fontconfig/font-manager-fontconfig.c:605
 msgid "Book"
 msgstr "Buku"
 
-#: lib/fontconfig/font-manager-fontconfig.c:576
-#: lib/fontconfig/font-manager-fontconfig.c:880
+#: lib/fontconfig/font-manager-fontconfig.c:607
+#: lib/fontconfig/font-manager-fontconfig.c:911
 #: src/font-manager/preferences/Desktop.vala:236
 #: src/font-manager/web/google/WebFont.vala:180
 msgid "Medium"
 msgstr "Medium"
 
-#: lib/fontconfig/font-manager-fontconfig.c:578
+#: lib/fontconfig/font-manager-fontconfig.c:609
 msgid "Semi-Bold"
 msgstr "Semi-tebal"
 
-#: lib/fontconfig/font-manager-fontconfig.c:580
+#: lib/fontconfig/font-manager-fontconfig.c:611
 #: src/font-manager/web/google/WebFont.vala:184
 msgid "Bold"
 msgstr "Tebal"
 
-#: lib/fontconfig/font-manager-fontconfig.c:582
+#: lib/fontconfig/font-manager-fontconfig.c:613
 msgid "Ultra-Bold"
 msgstr "Ultra-Tebal"
 
-#: lib/fontconfig/font-manager-fontconfig.c:584
+#: lib/fontconfig/font-manager-fontconfig.c:615
 msgid "Heavy"
 msgstr "Berat"
 
-#: lib/fontconfig/font-manager-fontconfig.c:586
+#: lib/fontconfig/font-manager-fontconfig.c:617
 msgid "Ultra-Heavy"
 msgstr "Ultra-Berat"
 
-#: lib/fontconfig/font-manager-fontconfig.c:661
+#: lib/fontconfig/font-manager-fontconfig.c:692
 #: src/font-manager/web/google/WebFont.vala:234
 msgid "Italic"
 msgstr "Miring"
 
-#: lib/fontconfig/font-manager-fontconfig.c:663
+#: lib/fontconfig/font-manager-fontconfig.c:694
 msgid "Oblique"
 msgstr "Oblique"
 
-#: lib/fontconfig/font-manager-fontconfig.c:701
+#: lib/fontconfig/font-manager-fontconfig.c:732
 msgid "Ultra-Condensed"
 msgstr "Ultra-Condensed"
 
-#: lib/fontconfig/font-manager-fontconfig.c:703
+#: lib/fontconfig/font-manager-fontconfig.c:734
 msgid "Extra-Condensed"
 msgstr "Extra-Condensed"
 
-#: lib/fontconfig/font-manager-fontconfig.c:705
+#: lib/fontconfig/font-manager-fontconfig.c:736
 msgid "Condensed"
 msgstr "Padat"
 
-#: lib/fontconfig/font-manager-fontconfig.c:707
+#: lib/fontconfig/font-manager-fontconfig.c:738
 msgid "Semi-Condensed"
 msgstr "Semi-Padat"
 
-#: lib/fontconfig/font-manager-fontconfig.c:709
+#: lib/fontconfig/font-manager-fontconfig.c:740
 msgid "Semi-Expanded"
 msgstr "Semi-Longgar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:711
+#: lib/fontconfig/font-manager-fontconfig.c:742
 msgid "Expanded"
 msgstr "Longgar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:713
+#: lib/fontconfig/font-manager-fontconfig.c:744
 msgid "Extra-Expanded"
 msgstr "Ekstra-Longgar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:715
+#: lib/fontconfig/font-manager-fontconfig.c:746
 msgid "Ultra-Expanded"
 msgstr "Ultra-Longgar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:784
+#: lib/fontconfig/font-manager-fontconfig.c:815
 msgid "Proportional"
 msgstr "Proporsional"
 
-#: lib/fontconfig/font-manager-fontconfig.c:786
+#: lib/fontconfig/font-manager-fontconfig.c:817
 msgid "Dual Width"
 msgstr "Lebar Ganda"
 
-#: lib/fontconfig/font-manager-fontconfig.c:788
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:184
+#: lib/fontconfig/font-manager-fontconfig.c:819
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:185
 msgid "Monospace"
 msgstr "Monospace"
 
-#: lib/fontconfig/font-manager-fontconfig.c:790
+#: lib/fontconfig/font-manager-fontconfig.c:821
 msgid "Charcell"
 msgstr "Charcell"
 
-#: lib/fontconfig/font-manager-fontconfig.c:829
+#: lib/fontconfig/font-manager-fontconfig.c:860
 msgid "Unknown"
 msgstr "Tidak diketahui"
 
-#: lib/fontconfig/font-manager-fontconfig.c:831
+#: lib/fontconfig/font-manager-fontconfig.c:862
 msgid "RGB"
 msgstr "RGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:833
+#: lib/fontconfig/font-manager-fontconfig.c:864
 msgid "BGR"
 msgstr "BGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:835
+#: lib/fontconfig/font-manager-fontconfig.c:866
 msgid "VRGB"
 msgstr "VRGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:837
+#: lib/fontconfig/font-manager-fontconfig.c:868
 msgid "VBGR"
 msgstr "VBGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:839
-#: lib/fontconfig/font-manager-fontconfig.c:884
-#: lib/fontconfig/font-manager-fontconfig.c:927
+#: lib/fontconfig/font-manager-fontconfig.c:870
+#: lib/fontconfig/font-manager-fontconfig.c:915
+#: lib/fontconfig/font-manager-fontconfig.c:958
 #: src/font-manager/Controls.vala:133
 #: src/font-manager/preferences/Desktop.vala:234
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "None"
 msgstr "Tidak Ada"
 
-#: lib/fontconfig/font-manager-fontconfig.c:878
+#: lib/fontconfig/font-manager-fontconfig.c:909
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Slight"
 msgstr "Sedikit"
 
-#: lib/fontconfig/font-manager-fontconfig.c:882
+#: lib/fontconfig/font-manager-fontconfig.c:913
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Full"
 msgstr "Penuh"
 
-#: lib/fontconfig/font-manager-fontconfig.c:921
+#: lib/fontconfig/font-manager-fontconfig.c:952
 msgid "Default"
 msgstr "Default"
 
-#: lib/fontconfig/font-manager-fontconfig.c:925
+#: lib/fontconfig/font-manager-fontconfig.c:956
 msgid "Legacy"
 msgstr "Warisan"
 
@@ -362,7 +362,7 @@ msgid "Right Aligned"
 msgstr "Rata Kanan"
 
 #: lib/gtk/font-manager-preview-controls.c:349
-#: src/font-manager/ui/font-manager-browse-pane.ui:168
+#: src/font-manager/ui/font-manager-browse-pane.ui:177
 msgid "Edit preview text"
 msgstr "Edits teks pratinjau"
 
@@ -391,16 +391,16 @@ msgid "Properties"
 msgstr "Properti-properti"
 
 #: lib/gtk/font-manager-preview-pane.c:51
-#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:266
+#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:267
 msgid "License"
 msgstr "Lisensi"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:331
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:332
 #: src/font-manager/web/google/WebFont.vala:178
 msgid "Regular"
 msgstr "Reguler"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:326
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:327
 msgid "Normal"
 msgstr "Normal"
 
@@ -417,26 +417,27 @@ msgid "Family"
 msgstr "Keluarga"
 
 #: lib/gtk/font-manager-properties-page.c:57
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Style"
 msgstr "Gaya"
 
 #: lib/gtk/font-manager-properties-page.c:58
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Width"
 msgstr "Lebar"
 
 #: lib/gtk/font-manager-properties-page.c:59
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Slant"
 msgstr "Kemiringan"
 
 #: lib/gtk/font-manager-properties-page.c:60
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Weight"
 msgstr "Berat"
 
 #: lib/gtk/font-manager-properties-page.c:61
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Spacing"
 msgstr "Jarak"
 
@@ -446,7 +447,7 @@ msgstr "Versi"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/gtk/font-manager-properties-page.c:64
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Vendor"
 msgstr "Vendor"
 
@@ -459,7 +460,7 @@ msgstr "JenisBerkas"
 msgid "Filesize"
 msgstr "Ukuran berkas"
 
-#: lib/gtk/unicode/unicode-character-map.c:850
+#: lib/gtk/unicode/unicode-character-map.c:829
 msgid "Copy"
 msgstr "Salin"
 
@@ -720,85 +721,85 @@ msgstr "Tidak Aktif"
 msgid "Designed by"
 msgstr "Dirancang oleh"
 
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Grouped by font width"
 msgstr "Kelompokan berdasarkan lebar font"
 
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Grouped by font weight"
 msgstr "Kelompokkan berdasarkan berat font"
 
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Grouped by font angle"
 msgstr "Kelompokkan berdasarkan sudut font"
 
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Grouped by font spacing"
 msgstr "Kelompokkan berdasarkan spasi font"
 
-#: src/font-manager/Categories.vala:266
+#: src/font-manager/Categories.vala:267
 msgid "Grouped by license type"
 msgstr "Dikelompokkan berdasarkan jenis lisensi"
 
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Grouped by vendor"
 msgstr "Dikelompokkan berdasarkan vendor"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Filetype"
 msgstr "Tipe file"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Grouped by filetype"
 msgstr "Dikelompokkan berdasarkan jenis file"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All"
 msgstr "Semua"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All Fonts"
 msgstr "Semua Font"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "System"
 msgstr "Sistem"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "Fonts available to all users"
 msgstr "Font yang tersedia untuk semua pengguna"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Family Kind"
 msgstr "Jenis Keluarga"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Only fonts which include Panose information will be grouped here."
 msgstr ""
 "Hanya font yang menyertakan informasi Panose yang akan dikelompokkan di sini."
 
-#: src/font-manager/Categories.vala:299
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:262
+#: src/font-manager/Categories.vala:300
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
 msgid "Any"
 msgstr "Apa pun"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "No Fit"
 msgstr "Tidak Sesuai"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Text and Display"
 msgstr "Teks dan Display"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Script"
 msgstr "Skrip"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Decorative"
 msgstr "Dekoratif"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Pictorial"
 msgstr "Piktorial"
 
@@ -806,49 +807,50 @@ msgstr "Piktorial"
 msgid "Enter Collection Name"
 msgstr "Masukkan Nama Koleksi"
 
-#: src/font-manager/Collections.vala:346
+#: src/font-manager/Collections.vala:341
 msgid "Copy to…"
 msgstr "Salin ke…"
 
-#: src/font-manager/Collections.vala:347
+#: src/font-manager/Collections.vala:342
 msgid "Compress…"
 msgstr "Kompres…"
 
-#: src/font-manager/Collections.vala:348
+#: src/font-manager/Collections.vala:343
 msgid "Rename…"
 msgstr "Ganti nama…"
 
-#: src/font-manager/Collections.vala:405
+#: src/font-manager/Collections.vala:388
 msgid "Archive created successfully."
 msgstr "Arsip berhasil dibuat."
 
-#: src/font-manager/Collections.vala:406
+#: src/font-manager/Collections.vala:389
 msgid "The resulting file can be found in your home directory."
 msgstr "File hasilnya dapat ditemukan di direktori home Anda."
 
-#: src/font-manager/Collections.vala:408
+#: src/font-manager/Collections.vala:391
 msgid "Error exporting collection"
 msgstr "Kesalahan mengekspor koleksi"
 
-#: src/font-manager/Collections.vala:409
+#: src/font-manager/Collections.vala:392
 msgid ""
 "Start the application from a terminal and try again for more information"
-msgstr "Mulai aplikasi dari terminal dan coba lagi untuk informasi lebih lanjut"
+msgstr ""
+"Mulai aplikasi dari terminal dan coba lagi untuk informasi lebih lanjut"
 
-#: src/font-manager/Collections.vala:430
+#: src/font-manager/Collections.vala:412
 msgid "Creating archive from selected collection."
 msgstr "Membuat arsip dari koleksi yang dipilih."
 
-#: src/font-manager/Collections.vala:431
+#: src/font-manager/Collections.vala:413
 msgid "This may take some time for large collections…"
 msgstr "Ini mungkin memerlukan waktu untuk koleksi besar…"
 
-#: src/font-manager/Compare.vala:336
+#: src/font-manager/Compare.vala:338
 msgid "Saved Comparison"
 msgstr "Perbandingan Tersimpan"
 
 #. Translators : Please preserve the newline character somewhere in the middle of the string
-#: src/font-manager/Compare.vala:372
+#: src/font-manager/Compare.vala:374
 msgid ""
 "Save the current comparison\n"
 "by clicking the + button"
@@ -934,49 +936,61 @@ msgid "TrueType"
 msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
+#, fuzzy
+#| msgid "New Collection"
+msgid "TrueType Collection"
+msgstr "Koleksi Baru"
+
+#: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "OpenType"
 
-#: src/font-manager/Dialogs.vala:73
+#: src/font-manager/Dialogs.vala:74
+#, fuzzy
+#| msgid "OpenType"
+msgid "OpenType Bitmap"
+msgstr "OpenType"
+
+#: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
 msgstr "File Arsip"
 
-#: src/font-manager/Dialogs.vala:81
+#: src/font-manager/Dialogs.vala:85
 msgid "Select Files to Install"
 msgstr "Pilih File untuk Diinstal"
 
-#: src/font-manager/Dialogs.vala:91
+#: src/font-manager/Dialogs.vala:95
 msgid "Select Source Directories"
 msgstr "Pilih Direktori Sumber"
 
-#: src/font-manager/Dialogs.vala:125
+#: src/font-manager/Dialogs.vala:129
 msgid "Font Configuration"
 msgstr "Konfigurasi Font"
 
-#: src/font-manager/Dialogs.vala:126
+#: src/font-manager/Dialogs.vala:130
 msgid "Font Collections"
 msgstr "Koleksi Font"
 
-#: src/font-manager/Dialogs.vala:127
+#: src/font-manager/Dialogs.vala:131
 #: src/font-manager/preferences/UserSources.vala:156
 msgid "Font Sources"
 msgstr "Sumber Font"
 
-#: src/font-manager/Dialogs.vala:128
+#: src/font-manager/Dialogs.vala:132
 msgid "Installed Fonts"
 msgstr "Font terpasang"
 
-#: src/font-manager/Dialogs.vala:129
+#: src/font-manager/Dialogs.vala:133
 msgid "Custom Actions"
 msgstr "Aksi kustom"
 
-#: src/font-manager/Dialogs.vala:385
+#: src/font-manager/Dialogs.vala:389
 msgid "Fonts installed in your home directory will appear here."
 msgstr "Font yang diinstal di direktori home Anda akan muncul di sini."
 
 #. FontList.vala
 #. *
-#. * Copyright (C) 2020-2025 Jerry Casiano
+#. * Copyright (C) 2020-2026 Jerry Casiano
 #. *
 #. * This program is free software: you can redistribute it and/or modify
 #. * it under the terms of the GNU General Public License as published by
@@ -1669,7 +1683,7 @@ msgstr "Cakupan"
 
 #: src/font-manager/OrthographyList.vala:137
 #: src/font-manager/filters/LanguageFilter.vala:55
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:362
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
 msgid "Supported Orthographies"
 msgstr "Ortografi yang Didukung"
 
@@ -1700,7 +1714,7 @@ msgstr "Hapus item yang dipilih"
 msgid "Edit selected item"
 msgstr "Edit item yang dipilih"
 
-#: src/font-manager/Utils.vala:295
+#: src/font-manager/Utils.vala:325
 msgid "Copying files…"
 msgstr "Menyalin file…"
 
@@ -1893,7 +1907,7 @@ msgid "Substitutions"
 msgstr "Substitusi"
 
 #: src/font-manager/preferences/Preferences.vala:50
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:150
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:151
 msgid "Display"
 msgstr "Tampilan"
 
@@ -1937,15 +1951,15 @@ msgstr "Gaya Hinting"
 msgid "Use Embedded Bitmaps"
 msgstr "Gunakan Bitmap Tertanam"
 
-#: src/font-manager/preferences/Substitutions.vala:153
+#: src/font-manager/preferences/Substitutions.vala:151
 msgid "Font Substitutions"
 msgstr "Substitusi Font"
 
-#: src/font-manager/preferences/Substitutions.vala:154
+#: src/font-manager/preferences/Substitutions.vala:152
 msgid "Easily substitute one font family for another."
 msgstr "Mudah mengganti satu famili font dengan yang lain."
 
-#: src/font-manager/preferences/Substitutions.vala:155
+#: src/font-manager/preferences/Substitutions.vala:153
 msgid "To add a new substitute click the add button in the toolbar."
 msgstr "Untuk menambahkan pengganti baru, klik tombol tambah pada toolbar."
 
@@ -1977,12 +1991,12 @@ msgid "Custom context menu entries"
 msgstr "Entri menu konteks kustom"
 
 #: src/font-manager/preferences/UserInterface.vala:78
-#: src/font-viewer/MainWindow.vala:337
+#: src/font-viewer/MainWindow.vala:339
 msgid "Selected setting requires restart to apply"
 msgstr "Pengaturan yang dipilih memerlukan restart untuk diterapkan"
 
 #: src/font-manager/preferences/UserInterface.vala:79
-#: src/font-viewer/MainWindow.vala:338
+#: src/font-viewer/MainWindow.vala:340
 msgid "Changes will take effect next time the application is started"
 msgstr "Perubahan akan berlaku saat aplikasi dijalankan berikutnya"
 
@@ -2004,12 +2018,12 @@ msgstr "Aktifkan Animasi"
 
 #. The added margins here are due to PreviewColors widget alignment issues
 #: src/font-manager/preferences/UserInterface.vala:98
-#: src/font-viewer/MainWindow.vala:353
+#: src/font-viewer/MainWindow.vala:355
 msgid "Prefer Dark Theme"
 msgstr "Utamakan Tema Gelap"
 
 #: src/font-manager/preferences/UserInterface.vala:100
-#: src/font-viewer/MainWindow.vala:358
+#: src/font-viewer/MainWindow.vala:360
 msgid "Use Adwaita Stylesheet"
 msgstr "Gunakan Stylesheet Adwaita"
 
@@ -2026,17 +2040,17 @@ msgid "Titlebar Button Style"
 msgstr "Gaya Tombol Bilah Judul"
 
 #: src/font-manager/preferences/UserInterface.vala:107
-#: src/font-viewer/MainWindow.vala:376
+#: src/font-viewer/MainWindow.vala:378
 msgid "Display line size in Waterfall Preview"
 msgstr "Tampilkan ukuran garis dalam Pratinjau Waterfall"
 
 #: src/font-manager/preferences/UserInterface.vala:112
-#: src/font-viewer/MainWindow.vala:371
+#: src/font-viewer/MainWindow.vala:373
 msgid "Waterfall Line Spacing"
 msgstr "Jarak Antar Baris Waterfall"
 
 #: src/font-manager/preferences/UserInterface.vala:114
-#: src/font-viewer/MainWindow.vala:372
+#: src/font-viewer/MainWindow.vala:374
 msgid "Padding in pixels to insert above and below rows"
 msgstr "Padding dalam piksel untuk disisipkan di atas dan di bawah baris"
 
@@ -2066,36 +2080,36 @@ msgstr ""
 "Untuk menambahkan sumber baru, cukup seret sebuah folder ke area ini atau "
 "klik tombol tambah pada toolbar."
 
-#: src/font-manager/web/google/GoogleFonts.vala:156
+#: src/font-manager/web/google/GoogleFonts.vala:159
 msgid "Network Access Disabled"
 msgstr "Akses Jaringan Dinonaktifkan"
 
-#: src/font-manager/web/google/GoogleFonts.vala:157
+#: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Contact your system administrator to request access."
 msgstr "Hubungi administrator sistem Anda untuk meminta akses."
 
-#: src/font-manager/web/google/GoogleFonts.vala:160
+#: src/font-manager/web/google/GoogleFonts.vala:163
 msgid "Network Offline"
 msgstr "Jaringan Offline"
 
 #. Translators : Avoid translating "Google Fonts" in this message, if possible
-#: src/font-manager/web/google/GoogleFonts.vala:162
+#: src/font-manager/web/google/GoogleFonts.vala:165
 msgid ""
 "An active internet connection is required to access the Google Fonts catalog"
 msgstr "Diperlukan koneksi internet aktif untuk mengakses katalog Google Fonts"
 
-#: src/font-manager/web/google/GoogleFonts.vala:172
+#: src/font-manager/web/google/GoogleFonts.vala:175
 msgid "Client Error"
 msgstr "Kesalahan Klien"
 
-#: src/font-manager/web/google/GoogleFonts.vala:173
+#: src/font-manager/web/google/GoogleFonts.vala:176
 msgid ""
 "Try restarting the application. If the issue persists, please file a bug."
 msgstr ""
 "Coba mulai ulang aplikasi. Jika masalah tetap berlanjut, silakan laporkan "
 "bug."
 
-#: src/font-manager/web/google/GoogleFonts.vala:176
+#: src/font-manager/web/google/GoogleFonts.vala:179
 msgid "Server Error"
 msgstr "Kesalahan Server"
 
@@ -2482,11 +2496,11 @@ msgstr "EkstraTebal"
 msgid "Black"
 msgstr "Hitam"
 
-#: src/font-viewer/MainWindow.vala:279
+#: src/font-viewer/MainWindow.vala:281
 msgid "System Font"
 msgstr "Font Sistem"
 
-#: src/font-viewer/MainWindow.vala:281
+#: src/font-viewer/MainWindow.vala:283
 msgid ""
 "Selected font file is either installed in a system directory or is not "
 "writable by the current user.\n"
@@ -2504,28 +2518,28 @@ msgstr ""
 "administrator sistem untuk menghapusnya, atau gunakan aplikasi manajemen "
 "font untuk menonaktifkannya."
 
-#: src/font-viewer/MainWindow.vala:284
+#: src/font-viewer/MainWindow.vala:286
 msgid "Newer version already installed"
 msgstr "Versi yang lebih baru sudah terinstal"
 
-#: src/font-viewer/MainWindow.vala:286 src/font-viewer/MainWindow.vala:291
+#: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
 msgid "Click to overwrite"
 msgstr "Klik untuk menimpa"
 
-#: src/font-viewer/MainWindow.vala:289
+#: src/font-viewer/MainWindow.vala:291
 msgid "Update Font"
 msgstr "Perbarui Font"
 
-#: src/font-viewer/MainWindow.vala:294
+#: src/font-viewer/MainWindow.vala:296
 msgid "Remove Font"
 msgstr "Hapus Font"
 
-#: src/font-viewer/MainWindow.vala:298
+#: src/font-viewer/MainWindow.vala:300
 #: src/font-viewer/font-viewer-main-window.ui:109
 msgid "Install Font"
 msgstr "Instal Font"
 
-#: src/font-viewer/MainWindow.vala:365
+#: src/font-viewer/MainWindow.vala:367
 msgid "Preview Area Colors"
 msgstr "Warna Area Pratinjau"
 
@@ -2617,6 +2631,10 @@ msgid "Toggle search entry"
 msgstr "Tampilkan/sembunyikan entri pencarian"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
+msgid "Filter font families"
+msgstr ""
+
+#: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
 msgstr "Tampilkan/sembunyikan panel pratinjau"
 
@@ -2712,7 +2730,7 @@ msgid "Smart Collections"
 msgstr "Koleksi Cerdas"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:50
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
 msgid "Sort Order"
 msgstr "Urutkan"
 
@@ -2768,39 +2786,39 @@ msgstr "Terbaru"
 msgid "Most Popular"
 msgstr "Paling Populer"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:42
 msgid "Trending"
 msgstr "Sedang tren"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:116
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:117
 msgid "Serif"
 msgstr "Serif"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:133
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:134
 msgid "Sans Serif"
 msgstr "Sans Serif"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:167
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:168
 msgid "Handwriting"
 msgstr "Handwriting"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:198
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:199
 msgid "Category"
 msgstr "Kategori"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:272
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
 msgid "4+"
 msgstr "4+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:282
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
 msgid "8+"
 msgstr "8+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:292
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
 msgid "12+"
 msgstr "12+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:305
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
 msgid "Variations"
 msgstr "Variasi"
 

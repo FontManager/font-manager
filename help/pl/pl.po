@@ -6,9 +6,9 @@ msgstr ""
 "POT-Creation-Date: 2021-07-26 21:37-0400\n"
 "PO-Revision-Date: 2022-02-12 06:55+0000\n"
 "Last-Translator: knuxify <knuxfanwin8.mail@gmail.com>\n"
-"Language-Team: Polish <https://hosted.weblate.org/projects/font-manager/"
-"font-manager-help-docs/pl/>\n"
-"Language: pl\n"
+"Language-Team: Polish <https://hosted.weblate.org/projects/font-manager/font-"
+"manager-help-docs/pl/>\n"
+"Language: pl/pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -197,9 +197,10 @@ msgstr "Mapa znaków"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
-"\"."
-msgstr "W trybie zarządzania widok podglądu zawiera zakładkę nazwaną \"Znaki\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
+msgstr ""
+"W trybie zarządzania widok podglądu zawiera zakładkę nazwaną \"Znaki\"."
 
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:17
@@ -536,9 +537,9 @@ msgid ""
 "Apps/FileRoller\">Archive Manager</link>. to enable support for compressed "
 "files."
 msgstr ""
-"Zainstaluj <link action=\"install:file-roller\" href=\"https://wiki.gnome."
-"org/Apps/FileRoller\">File Roller</link> by włączyć wsparcie dla plików "
-"skompresowanych."
+"Zainstaluj <link action=\"install:file-roller\" href=\"https://"
+"wiki.gnome.org/Apps/FileRoller\">File Roller</link> by włączyć wsparcie dla "
+"plików skompresowanych."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
@@ -623,8 +624,8 @@ msgid ""
 "Current default user font directory is located at <code><file>~/.local/share/"
 "fonts</file></code>"
 msgstr ""
-"Domyślny folder czcionek użytkownika znajduje się w folderze <code><file>~/."
-"local/share/fonts</file></code>"
+"Domyślny folder czcionek użytkownika znajduje się w folderze "
+"<code><file>~/.local/share/fonts</file></code>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:69
@@ -716,8 +717,8 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui>"
 msgstr ""
-"Kliknij <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> "
-"</gui>"
+"Kliknij <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
+"gui>"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:51
@@ -753,9 +754,9 @@ msgstr "Aby włączyć lub wyłączyć źródło:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
-"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
-"\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 "Otwórz dialog preferencji <app>Font Manager</app> klikając przycisk <gui "
 "style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
@@ -900,8 +901,8 @@ msgid ""
 "For more information about <app>Font Manager</app>, please visit the <link "
 "href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
-"By dowiedzieć się więcej o <app>Font Manager</app>, odwiedź naszą <link href="
-"\"http://fontmanager.github.io/\"> stronę internetową </link>"
+"By dowiedzieć się więcej o <app>Font Manager</app>, odwiedź naszą <link "
+"href=\"http://fontmanager.github.io/\"> stronę internetową </link>"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
@@ -952,7 +953,8 @@ msgstr "<app>Zakładka Licencja</app>"
 #: C/font-manager-license.page:23
 msgctxt "_"
 msgid "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
-msgstr "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
+msgstr ""
+"external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
 
 #. (itstool) path: note/p
 #: C/font-manager-license.page:27
@@ -972,8 +974,8 @@ msgstr "Metadane"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr "W trybie zarządzania okno podglądu zawiera zakładkę \"Właściwości\"."
 
 #. (itstool) path: page/p
@@ -1264,8 +1266,8 @@ msgid ""
 "<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
 "font.png\"> Font Manager logo </media> Font Manager"
 msgstr ""
-"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-font"
-".png\"> Logo Font Manager </media> Font Manager"
+"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
+"font.png\"> Logo Font Manager </media> Font Manager"
 
 #. (itstool) path: section/title
 #: C/index.page:37

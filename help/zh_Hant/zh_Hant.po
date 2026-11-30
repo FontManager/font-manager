@@ -9,7 +9,7 @@ msgstr ""
 "Last-Translator: Alang Hsu <alang.hsu@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/font-manager/font-manager-help-docs/zh_Hant/>\n"
-"Language: zh_Hant\n"
+"Language: zh_Hant/zh_Hant\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -190,8 +190,8 @@ msgstr "字元對應表"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
 msgstr "在「管理」模式下，預覽窗格包含一個名為「字元」的分頁。"
 
 #. (itstool) path: page/p
@@ -490,8 +490,8 @@ msgid ""
 "Select the files you wish to install from the file selector dialog that is "
 "displayed and click <gui style=\"button\">Open</gui>"
 msgstr ""
-"在顯示的檔案選取對話框中選取要安裝的檔案，然後點擊 <gui style=\"button\">開"
-"啟</gui>"
+"在顯示的檔案選取對話框中選取要安裝的檔案，然後點擊 <gui style=\"button\">開啟"
+"</gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:40
@@ -505,7 +505,8 @@ msgstr "也支援拖放功能。只需將檔案拖曳到字型清單上即可安
 msgid ""
 "You can drag any supported filetype onto the font list. This includes font "
 "files, directories and archives."
-msgstr "您可以將任何支援的檔案類型拖曳到字型清單上，包括字型檔案、目錄和壓縮檔。"
+msgstr ""
+"您可以將任何支援的檔案類型拖曳到字型清單上，包括字型檔案、目錄和壓縮檔。"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:51
@@ -523,7 +524,8 @@ msgstr ""
 msgid ""
 "<app>Font Manager</app> will reload anytime changes require it. This may "
 "take a moment depending on number of changes."
-msgstr "<app>字型總管</app>會在需要時重新載入。視變更數量而定，可能需要一些時間。"
+msgstr ""
+"<app>字型總管</app>會在需要時重新載入。視變更數量而定，可能需要一些時間。"
 
 #. (itstool) path: info/desc
 #: C/font-manager-font-removal.page:8
@@ -590,7 +592,8 @@ msgstr "<app>字型總管</app>會將安裝的字型整理並儲存在預設的�
 msgid ""
 "Current default user font directory is located at <code><file>~/.local/share/"
 "fonts</file></code>"
-msgstr "目前的預設使用者字型目錄位於 <code><file>~/.local/share/fonts</file></code>"
+msgstr ""
+"目前的預設使用者字型目錄位於 <code><file>~/.local/share/fonts</file></code>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:69
@@ -623,7 +626,8 @@ msgstr ""
 msgid ""
 "This allows keeping font files somewhere other than your home directory or "
 "temporarily \"installing\" a directory of fonts."
-msgstr "這讓您可以將字型檔案存放在家目錄以外的地方，或暫時「安裝」一個字型目錄。"
+msgstr ""
+"這讓您可以將字型檔案存放在家目錄以外的地方，或暫時「安裝」一個字型目錄。"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:21
@@ -710,9 +714,9 @@ msgstr "啟用或停用來源："
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
-"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
-"\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 "點擊視窗頂端的 <gui style=\"button\"> <media type=\"image\" src=\"media/"
 "preferences-system-symbolic.svg\"/> </gui> 開啟 <app>字型總管</app> 偏好設定"
@@ -860,9 +864,8 @@ msgid ""
 "application or this manual, please use the projects <link href=\"https://"
 "github.com/FontManager/master/issues\"> Issue Tracker </link>"
 msgstr ""
-"若要回報 <app>字型總管</app> 應用程式或本手冊的錯誤或提出建議，請使用專案"
-"的<link href=\"https://github.com/FontManager/master/issues\">問題追蹤器</"
-"link>"
+"若要回報 <app>字型總管</app> 應用程式或本手冊的錯誤或提出建議，請使用專案的"
+"<link href=\"https://github.com/FontManager/master/issues\">問題追蹤器</link>"
 
 #. (itstool) path: info/desc
 #: C/font-manager-license.page:7
@@ -900,7 +903,8 @@ msgstr "<app>字型授權分頁</app>"
 #: C/font-manager-license.page:23
 msgctxt "_"
 msgid "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
-msgstr "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
+msgstr ""
+"external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
 
 #. (itstool) path: note/p
 #: C/font-manager-license.page:27
@@ -920,8 +924,8 @@ msgstr "中繼資料"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr "在「管理」模式下，預覽窗格包含一個名為「屬性」的分頁。"
 
 #. (itstool) path: page/p

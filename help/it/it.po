@@ -9,7 +9,7 @@ msgstr ""
 "Last-Translator: tfr tint <tfrtint@gmail.com>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/it/>\n"
-"Language: it\n"
+"Language: it/it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -195,8 +195,8 @@ msgstr "Mappa dei caratteri"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
 msgstr ""
 "Mentre è in modalità \"Gestisci\", il pannello di anteprima contiene una "
 "scheda etichettata \"Caratteri\"."
@@ -488,8 +488,8 @@ msgid ""
 "<app>Font Manager</app> supports the most common <link xref=\"supported-"
 "formats\">font formats</link>."
 msgstr ""
-"<app>Font Manager</app> supporta i formati di carattere <link xref="
-"\"supported-formats\">più comuni</link>."
+"<app>Font Manager</app> supporta i formati di carattere <link "
+"xref=\"supported-formats\">più comuni</link>."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:19 C/font-manager-font-removal.page:32
@@ -512,8 +512,8 @@ msgid ""
 "displayed and click <gui style=\"button\">Open</gui>"
 msgstr ""
 "Seleziona i file che desideri installare dalla finestra di dialogo di "
-"selezione dei file che viene visualizzata e cliccate su <gui style=\"button"
-"\">Apri</gui>"
+"selezione dei file che viene visualizzata e cliccate su <gui "
+"style=\"button\">Apri</gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:40
@@ -762,9 +762,9 @@ msgstr "Per abilitare o disabilitare una fonte:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
-"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
-"\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 "Apri la finestra delle preferenze di <app>Font Manager</app> cliccando su "
 "<gui style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
@@ -909,8 +909,8 @@ msgid ""
 "For more information about <app>Font Manager</app>, please visit the <link "
 "href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
-"Per maggiori informazioni su <app>Font Manager</app>, visita la <link href="
-"\"http://fontmanager.github.io/\"> Homepage </link>"
+"Per maggiori informazioni su <app>Font Manager</app>, visita la <link "
+"href=\"http://fontmanager.github.io/\"> Homepage </link>"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
@@ -965,7 +965,8 @@ msgstr "<app>Scheda Licenza del font</app>"
 #: C/font-manager-license.page:23
 msgctxt "_"
 msgid "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
-msgstr "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
+msgstr ""
+"external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
 
 #. (itstool) path: note/p
 #: C/font-manager-license.page:27
@@ -985,8 +986,8 @@ msgstr "Metadati"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr ""
 "Mentre è in modalità \"Gestisci\", il pannello di anteprima contiene una "
 "scheda etichettata \"Proprietà\"."

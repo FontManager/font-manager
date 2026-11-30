@@ -7,7 +7,7 @@ msgstr ""
 "Last-Translator: HelaBasa <R45XvezA@protonmail.ch>\n"
 "Language-Team: Sinhala <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/si/>\n"
-"Language: si\n"
+"Language: si/si\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -185,8 +185,8 @@ msgstr ""
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
 msgstr ""
 
 #. (itstool) path: page/p
@@ -665,9 +665,9 @@ msgstr ""
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
-"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
-"\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 
 #. (itstool) path: item/p
@@ -862,8 +862,8 @@ msgstr ""
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr ""
 
 #. (itstool) path: page/p

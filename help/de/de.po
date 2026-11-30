@@ -7,9 +7,9 @@ msgstr ""
 "POT-Creation-Date: 2021-07-26 21:37-0400\n"
 "PO-Revision-Date: 2023-01-20 14:32+0000\n"
 "Last-Translator: Andreas Klostermaier <andreas.klostermaier@appendx.de>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/font-manager/"
-"font-manager-help-docs/de/>\n"
-"Language: de\n"
+"Language-Team: German <https://hosted.weblate.org/projects/font-manager/font-"
+"manager-help-docs/de/>\n"
+"Language: de/de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -197,8 +197,8 @@ msgstr "Zeichenübersicht"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Characters\"."
 msgstr ""
 "Im Modus „Verwalten“ enthält das Vorschaufenster eine Registerkarte mit der "
 "Bezeichnung „Zeichen“."
@@ -449,8 +449,8 @@ msgid ""
 "<gui style=\"button\">Enter</gui> to toggle the selected font."
 msgstr ""
 "Die ausgewählte Schrift kann umgeschaltet werden mit einem Doppelklick, mit "
-"der <gui style=\"button\">Leertaste</gui> oder mit <gui style=\"button"
-"\">Enter</gui>."
+"der <gui style=\"button\">Leertaste</gui> oder mit <gui "
+"style=\"button\">Enter</gui>."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:51
@@ -592,8 +592,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
-"Klicken Sie auf <gui style=\"button\"> <media type=\"image\" src=\"media"
-"/list-remove-symbolic.svg\"/> </gui> am oberen Rand des Fensters"
+"Klicken Sie auf <gui style=\"button\"> <media type=\"image\" src=\"media/"
+"list-remove-symbolic.svg\"/> </gui> am oberen Rand des Fensters"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:44
@@ -714,8 +714,8 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui>"
 msgstr ""
-"Klicken Sie auf <gui> <media type=\"image\" src=\"media/list-add-symbolic."
-"svg\"/> </gui>"
+"Klicken Sie auf <gui> <media type=\"image\" src=\"media/list-add-"
+"symbolic.svg\"/> </gui>"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:51
@@ -743,8 +743,8 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
 "gui>"
 msgstr ""
-"Klicken Sie auf <gui> <media type=\"image\" src=\"media/list-remove-symbolic."
-"svg\"/> </gui>"
+"Klicken Sie auf <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui>"
 
 #. (itstool) path: item/title
 #: C/font-manager-font-sources.page:91
@@ -754,13 +754,13 @@ msgstr "Eine Quelle zu aktivieren oder zu deaktivieren:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
-"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
-"\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> at the top of the window."
 msgstr ""
 "Öffnen Sie den <app>Font Manager</app> Einstellungsdialog, indem Sie oben im "
-"Fenster auf <gui style=\"button\"> <media type=\"image\" src=\"media"
-"/preferences-system-symbolic.svg\"/> </gui> klicken."
+"Fenster auf <gui style=\"button\"> <media type=\"image\" src=\"media/"
+"preferences-system-symbolic.svg\"/> </gui> klicken."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:107
@@ -954,8 +954,8 @@ msgstr ""
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
-"\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled "
+"\"Properties\"."
 msgstr ""
 
 #. (itstool) path: page/p
