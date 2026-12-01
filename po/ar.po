@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.7.9\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
-"POT-Creation-Date: 2025-03-07 19:41-0500\n"
+"POT-Creation-Date: 2026-11-03 16:44-0500\n"
 "PO-Revision-Date: 2026-04-20 03:09+0000\n"
 "Last-Translator: anas agha <anasagha2001@gmail.com>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/font-manager/font-"
@@ -20,8 +20,8 @@ msgstr ""
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontManager.desktop.in.in:4
 #: data/com.github.FontManager.FontManager.desktop.in.in:5
-#: data/com.github.FontManager.FontManager.desktop.in.in:6
 #: lib/gtk/font-manager-application-window.c:281
 #: src/font-manager/Application.vala:2
 msgid "Font Manager"
@@ -52,22 +52,22 @@ msgstr ""
 msgid "Font Manager is NOT a professional-grade font management solution."
 msgstr "مدير الخطوط ليس بحل إدارة خطوط على مستوى احترافي."
 
-#: data/com.github.FontManager.FontManager.desktop.in.in:7
+#: data/com.github.FontManager.FontManager.desktop.in.in:6
 msgid "Preview, Compare and Manage Fonts"
 msgstr "إستعرض، قارن ونظم الخطوط"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.FontManager.FontManager.desktop.in.in:16
-#: data/com.github.FontManager.FontViewer.desktop.in.in:16
+#: data/com.github.FontManager.FontManager.desktop.in.in:15
+#: data/com.github.FontManager.FontViewer.desktop.in.in:15
 msgid "Graphics;Viewer;GNOME;GTK;Publishing;"
 msgstr "صور;عرض;جنوم;GTK;نشر;"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:14
+#: data/com.github.FontManager.FontViewer.desktop.in.in:4
 #: data/com.github.FontManager.FontViewer.desktop.in.in:5
-#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 #: src/font-viewer/Application.vala:87 src/font-viewer/Application.vala:107
-#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:156
-#: src/font-viewer/MainWindow.vala:236
+#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:158
+#: src/font-viewer/MainWindow.vala:238
 #: src/font-viewer/font-viewer-main-window.ui:30
 #: src/font-viewer/font-viewer-main-window.ui:73
 #: src/font-viewer/font-viewer-main-window.ui:82
@@ -87,7 +87,7 @@ msgstr ""
 "عارض الخطوط يسمح برؤية ملفات الخطوط قبل التحميل. تقدم عدة طرق لرؤية ملفات "
 "الخط مع مخطط المحارف وعرض خصائص الخط وتفاصيل الترخيص."
 
-#: data/com.github.FontManager.FontViewer.desktop.in.in:7
+#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 msgid "Full featured font file preview application"
 msgstr "برنامج استعراض ملفات الخطوط كامل المواصفات"
 
@@ -114,7 +114,7 @@ msgstr "ثبت ملفات الخط المختارة"
 msgid "Font Properties"
 msgstr "خصائص الخط"
 
-#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:147
+#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
 msgid "Updating Database…"
 msgstr "جاري تحديث قاعدة البيانات…"
 
@@ -123,159 +123,159 @@ msgstr "جاري تحديث قاعدة البيانات…"
 msgid "Unknown Vendor"
 msgstr "مزوِّد غير معروف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:566
+#: lib/fontconfig/font-manager-fontconfig.c:597
 #: src/font-manager/web/google/WebFont.vala:172
 msgid "Thin"
 msgstr "رفيع"
 
-#: lib/fontconfig/font-manager-fontconfig.c:568
+#: lib/fontconfig/font-manager-fontconfig.c:599
 msgid "Ultra-Light"
 msgstr "خفيف جدا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:570
-#: lib/fontconfig/font-manager-fontconfig.c:923
+#: lib/fontconfig/font-manager-fontconfig.c:601
+#: lib/fontconfig/font-manager-fontconfig.c:954
 #: src/font-manager/web/google/WebFont.vala:176
 msgid "Light"
 msgstr "خفيف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:572
+#: lib/fontconfig/font-manager-fontconfig.c:603
 msgid "Semi-Light"
 msgstr "شبه-خفيف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:574
+#: lib/fontconfig/font-manager-fontconfig.c:605
 msgid "Book"
 msgstr "كتاب"
 
-#: lib/fontconfig/font-manager-fontconfig.c:576
-#: lib/fontconfig/font-manager-fontconfig.c:880
+#: lib/fontconfig/font-manager-fontconfig.c:607
+#: lib/fontconfig/font-manager-fontconfig.c:911
 #: src/font-manager/preferences/Desktop.vala:236
 #: src/font-manager/web/google/WebFont.vala:180
 msgid "Medium"
 msgstr "وسط"
 
-#: lib/fontconfig/font-manager-fontconfig.c:578
+#: lib/fontconfig/font-manager-fontconfig.c:609
 msgid "Semi-Bold"
 msgstr "شبه ثخين"
 
-#: lib/fontconfig/font-manager-fontconfig.c:580
+#: lib/fontconfig/font-manager-fontconfig.c:611
 #: src/font-manager/web/google/WebFont.vala:184
 msgid "Bold"
 msgstr "ثخين"
 
-#: lib/fontconfig/font-manager-fontconfig.c:582
+#: lib/fontconfig/font-manager-fontconfig.c:613
 msgid "Ultra-Bold"
 msgstr "ثخين جدا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:584
+#: lib/fontconfig/font-manager-fontconfig.c:615
 msgid "Heavy"
 msgstr "ثقيل"
 
-#: lib/fontconfig/font-manager-fontconfig.c:586
+#: lib/fontconfig/font-manager-fontconfig.c:617
 msgid "Ultra-Heavy"
 msgstr "ثقيل جدا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:661
+#: lib/fontconfig/font-manager-fontconfig.c:692
 #: src/font-manager/web/google/WebFont.vala:234
 msgid "Italic"
 msgstr "مائل"
 
-#: lib/fontconfig/font-manager-fontconfig.c:663
+#: lib/fontconfig/font-manager-fontconfig.c:694
 msgid "Oblique"
 msgstr "مائل"
 
-#: lib/fontconfig/font-manager-fontconfig.c:701
+#: lib/fontconfig/font-manager-fontconfig.c:732
 msgid "Ultra-Condensed"
 msgstr "مضغوط جدا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:703
+#: lib/fontconfig/font-manager-fontconfig.c:734
 msgid "Extra-Condensed"
 msgstr "مضغوط أكثر"
 
-#: lib/fontconfig/font-manager-fontconfig.c:705
+#: lib/fontconfig/font-manager-fontconfig.c:736
 msgid "Condensed"
 msgstr "مضغوط"
 
-#: lib/fontconfig/font-manager-fontconfig.c:707
+#: lib/fontconfig/font-manager-fontconfig.c:738
 msgid "Semi-Condensed"
 msgstr "شبه مضغوط"
 
-#: lib/fontconfig/font-manager-fontconfig.c:709
+#: lib/fontconfig/font-manager-fontconfig.c:740
 msgid "Semi-Expanded"
 msgstr "شبه ممدد"
 
-#: lib/fontconfig/font-manager-fontconfig.c:711
+#: lib/fontconfig/font-manager-fontconfig.c:742
 msgid "Expanded"
 msgstr "ممدد"
 
-#: lib/fontconfig/font-manager-fontconfig.c:713
+#: lib/fontconfig/font-manager-fontconfig.c:744
 msgid "Extra-Expanded"
 msgstr "ممدد كثيرا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:715
+#: lib/fontconfig/font-manager-fontconfig.c:746
 msgid "Ultra-Expanded"
 msgstr "ممدد جدا"
 
-#: lib/fontconfig/font-manager-fontconfig.c:784
+#: lib/fontconfig/font-manager-fontconfig.c:815
 msgid "Proportional"
 msgstr "متناسب"
 
-#: lib/fontconfig/font-manager-fontconfig.c:786
+#: lib/fontconfig/font-manager-fontconfig.c:817
 msgid "Dual Width"
 msgstr "مزدوج العرض"
 
-#: lib/fontconfig/font-manager-fontconfig.c:788
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:184
+#: lib/fontconfig/font-manager-fontconfig.c:819
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:185
 msgid "Monospace"
 msgstr "ثابت العرض"
 
-#: lib/fontconfig/font-manager-fontconfig.c:790
+#: lib/fontconfig/font-manager-fontconfig.c:821
 msgid "Charcell"
 msgstr "خلية الحرف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:829
+#: lib/fontconfig/font-manager-fontconfig.c:860
 msgid "Unknown"
 msgstr "غير معروف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:831
+#: lib/fontconfig/font-manager-fontconfig.c:862
 msgid "RGB"
 msgstr "RGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:833
+#: lib/fontconfig/font-manager-fontconfig.c:864
 msgid "BGR"
 msgstr "BGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:835
+#: lib/fontconfig/font-manager-fontconfig.c:866
 msgid "VRGB"
 msgstr "VRGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:837
+#: lib/fontconfig/font-manager-fontconfig.c:868
 msgid "VBGR"
 msgstr "VBGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:839
-#: lib/fontconfig/font-manager-fontconfig.c:884
-#: lib/fontconfig/font-manager-fontconfig.c:927
+#: lib/fontconfig/font-manager-fontconfig.c:870
+#: lib/fontconfig/font-manager-fontconfig.c:915
+#: lib/fontconfig/font-manager-fontconfig.c:958
 #: src/font-manager/Controls.vala:133
 #: src/font-manager/preferences/Desktop.vala:234
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "None"
 msgstr "لا شيء"
 
-#: lib/fontconfig/font-manager-fontconfig.c:878
+#: lib/fontconfig/font-manager-fontconfig.c:909
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Slight"
 msgstr "خفيف"
 
-#: lib/fontconfig/font-manager-fontconfig.c:882
+#: lib/fontconfig/font-manager-fontconfig.c:913
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Full"
 msgstr "كامل"
 
-#: lib/fontconfig/font-manager-fontconfig.c:921
+#: lib/fontconfig/font-manager-fontconfig.c:952
 msgid "Default"
 msgstr "المبدئي"
 
-#: lib/fontconfig/font-manager-fontconfig.c:925
+#: lib/fontconfig/font-manager-fontconfig.c:956
 msgid "Legacy"
 msgstr "عتيق"
 
@@ -355,7 +355,7 @@ msgid "Right Aligned"
 msgstr "محاذى إلى اليمين"
 
 #: lib/gtk/font-manager-preview-controls.c:349
-#: src/font-manager/ui/font-manager-browse-pane.ui:168
+#: src/font-manager/ui/font-manager-browse-pane.ui:177
 msgid "Edit preview text"
 msgstr "حرّر نص المعاينة"
 
@@ -384,16 +384,16 @@ msgid "Properties"
 msgstr "الخصائص"
 
 #: lib/gtk/font-manager-preview-pane.c:51
-#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:266
+#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:267
 msgid "License"
 msgstr "الترخيص"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:331
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:332
 #: src/font-manager/web/google/WebFont.vala:178
 msgid "Regular"
 msgstr "عادي"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:326
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:327
 msgid "Normal"
 msgstr "طبيعي"
 
@@ -410,26 +410,27 @@ msgid "Family"
 msgstr "النوع"
 
 #: lib/gtk/font-manager-properties-page.c:57
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Style"
 msgstr "التنسيق"
 
 #: lib/gtk/font-manager-properties-page.c:58
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Width"
 msgstr "العرض"
 
 #: lib/gtk/font-manager-properties-page.c:59
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Slant"
 msgstr "الميلان"
 
 #: lib/gtk/font-manager-properties-page.c:60
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Weight"
 msgstr "الوزن"
 
 #: lib/gtk/font-manager-properties-page.c:61
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Spacing"
 msgstr "المسافة"
 
@@ -439,7 +440,7 @@ msgstr "الإصدارة"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/gtk/font-manager-properties-page.c:64
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Vendor"
 msgstr "المزوّد"
 
@@ -452,7 +453,7 @@ msgstr "نوع الملف"
 msgid "Filesize"
 msgstr "حجم الملف"
 
-#: lib/gtk/unicode/unicode-character-map.c:850
+#: lib/gtk/unicode/unicode-character-map.c:829
 msgid "Copy"
 msgstr "نسخ"
 
@@ -719,84 +720,84 @@ msgstr "غير فعّال"
 msgid "Designed by"
 msgstr "صمّمَ من قبل"
 
-#: src/font-manager/Categories.vala:259
+#: src/font-manager/Categories.vala:260
 msgid "Grouped by font width"
 msgstr "مجمّعة حسب عرض الخط"
 
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:261
 msgid "Grouped by font weight"
 msgstr "مجمّعة حسب وزن الخط"
 
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:262
 msgid "Grouped by font angle"
 msgstr "مجمّعة حسب زاوية الخط"
 
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:263
 msgid "Grouped by font spacing"
 msgstr "مجمّعة حسب توسع الخط"
 
-#: src/font-manager/Categories.vala:266
+#: src/font-manager/Categories.vala:267
 msgid "Grouped by license type"
 msgstr "مجمّعة حسب نوع الترخيص"
 
-#: src/font-manager/Categories.vala:268
+#: src/font-manager/Categories.vala:269
 msgid "Grouped by vendor"
 msgstr "مجمّعة حسب البائع"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Filetype"
 msgstr "نوع الملف"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:270
 msgid "Grouped by filetype"
 msgstr "مجمّعة حسب نوع الملف"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All"
 msgstr "الكل"
 
-#: src/font-manager/Categories.vala:274
+#: src/font-manager/Categories.vala:275
 msgid "All Fonts"
 msgstr "كل الخطوط"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "System"
 msgstr "النظام"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:276
 msgid "Fonts available to all users"
 msgstr "الخطوط المتاحة لكل المستخدمين"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Family Kind"
 msgstr "نوع العائلة"
 
-#: src/font-manager/Categories.vala:298
+#: src/font-manager/Categories.vala:299
 msgid "Only fonts which include Panose information will be grouped here."
 msgstr "لن تظهر سوى الخطوط التي تحتوي معلومات Panose."
 
-#: src/font-manager/Categories.vala:299
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:262
+#: src/font-manager/Categories.vala:300
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
 msgid "Any"
 msgstr "أي شيء"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "No Fit"
 msgstr "لا شيء مناسب"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Text and Display"
 msgstr "النص و العناوين"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Script"
 msgstr "نظام الكتابة"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Decorative"
 msgstr "زخرفي"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:300
 msgid "Pictorial"
 msgstr "تصويري"
 
@@ -804,49 +805,49 @@ msgstr "تصويري"
 msgid "Enter Collection Name"
 msgstr "اكتب اسم المجموعة"
 
-#: src/font-manager/Collections.vala:346
+#: src/font-manager/Collections.vala:341
 msgid "Copy to…"
 msgstr "نسخ إلى…"
 
-#: src/font-manager/Collections.vala:347
+#: src/font-manager/Collections.vala:342
 msgid "Compress…"
 msgstr "ضغط…"
 
-#: src/font-manager/Collections.vala:348
+#: src/font-manager/Collections.vala:343
 msgid "Rename…"
 msgstr "إعادة تسمية…"
 
-#: src/font-manager/Collections.vala:405
+#: src/font-manager/Collections.vala:388
 msgid "Archive created successfully."
 msgstr "تم إنشاء الأرشيف بنجاح."
 
-#: src/font-manager/Collections.vala:406
+#: src/font-manager/Collections.vala:389
 msgid "The resulting file can be found in your home directory."
 msgstr "يمكن العثور على الملف الناتج في ملفك الرئيسي."
 
-#: src/font-manager/Collections.vala:408
+#: src/font-manager/Collections.vala:391
 msgid "Error exporting collection"
 msgstr "خطأ أثناء تصدير المجموعة"
 
-#: src/font-manager/Collections.vala:409
+#: src/font-manager/Collections.vala:392
 msgid ""
 "Start the application from a terminal and try again for more information"
 msgstr "ابدأ التطبيق من الطرفية وحاول مرة أخرى للمزيد من المعلومات"
 
-#: src/font-manager/Collections.vala:430
+#: src/font-manager/Collections.vala:412
 msgid "Creating archive from selected collection."
 msgstr "إنشاء أرشيف من المجموعة المختارة."
 
-#: src/font-manager/Collections.vala:431
+#: src/font-manager/Collections.vala:413
 msgid "This may take some time for large collections…"
 msgstr "قد يستغرق هذا بعض الوقت للمجموعات الكبيرة…"
 
-#: src/font-manager/Compare.vala:336
+#: src/font-manager/Compare.vala:338
 msgid "Saved Comparison"
 msgstr "مقارنة محفوظة"
 
 #. Translators : Please preserve the newline character somewhere in the middle of the string
-#: src/font-manager/Compare.vala:372
+#: src/font-manager/Compare.vala:374
 msgid ""
 "Save the current comparison\n"
 "by clicking the + button"
@@ -932,49 +933,61 @@ msgid "TrueType"
 msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
+#, fuzzy
+#| msgid "New Collection"
+msgid "TrueType Collection"
+msgstr "مجموعة جديدة"
+
+#: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "OpenType"
 
-#: src/font-manager/Dialogs.vala:73
+#: src/font-manager/Dialogs.vala:74
+#, fuzzy
+#| msgid "OpenType"
+msgid "OpenType Bitmap"
+msgstr "OpenType"
+
+#: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
 msgstr "أرشفة الملفات"
 
-#: src/font-manager/Dialogs.vala:81
+#: src/font-manager/Dialogs.vala:85
 msgid "Select Files to Install"
 msgstr "اختر الملفات للتثبيت"
 
-#: src/font-manager/Dialogs.vala:91
+#: src/font-manager/Dialogs.vala:95
 msgid "Select Source Directories"
 msgstr "اختر مجلدات المصدر"
 
-#: src/font-manager/Dialogs.vala:125
+#: src/font-manager/Dialogs.vala:129
 msgid "Font Configuration"
 msgstr "اعدادات الخط"
 
-#: src/font-manager/Dialogs.vala:126
+#: src/font-manager/Dialogs.vala:130
 msgid "Font Collections"
 msgstr "مجموعات الخط"
 
-#: src/font-manager/Dialogs.vala:127
+#: src/font-manager/Dialogs.vala:131
 #: src/font-manager/preferences/UserSources.vala:156
 msgid "Font Sources"
 msgstr "مصادر الخطوط"
 
-#: src/font-manager/Dialogs.vala:128
+#: src/font-manager/Dialogs.vala:132
 msgid "Installed Fonts"
 msgstr "الخطوط المثبتة"
 
-#: src/font-manager/Dialogs.vala:129
+#: src/font-manager/Dialogs.vala:133
 msgid "Custom Actions"
 msgstr "إجراءات مخصصة"
 
-#: src/font-manager/Dialogs.vala:385
+#: src/font-manager/Dialogs.vala:389
 msgid "Fonts installed in your home directory will appear here."
 msgstr "الخطوط المثبتة في مجلدك الأساسي ستظهر هنا."
 
 #. FontList.vala
 #. *
-#. * Copyright (C) 2020-2025 Jerry Casiano
+#. * Copyright (C) 2020-2026 Jerry Casiano
 #. *
 #. * This program is free software: you can redistribute it and/or modify
 #. * it under the terms of the GNU General Public License as published by
@@ -1673,7 +1686,7 @@ msgstr "التغطية"
 
 #: src/font-manager/OrthographyList.vala:137
 #: src/font-manager/filters/LanguageFilter.vala:55
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:362
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
 msgid "Supported Orthographies"
 msgstr "الكتابات المدعومة"
 
@@ -1704,7 +1717,7 @@ msgstr "إزالة العنصر المحدد"
 msgid "Edit selected item"
 msgstr "تحرير العنصر المحدد"
 
-#: src/font-manager/Utils.vala:295
+#: src/font-manager/Utils.vala:325
 msgid "Copying files…"
 msgstr "جاري نسخ الملفات…"
 
@@ -1800,8 +1813,8 @@ msgid ""
 msgstr ""
 "نوع التنعيم المستخدم عند عرض الخط.\n"
 "\n"
-"ملاحظة : بدأً من (GTK 4) لم يعد الـ(RGBA) مستخدما, القيمتان الصالحتان هما None "
-"وGrayscale. "
+"ملاحظة : بدأً من (GTK 4) لم يعد الـ(RGBA) مستخدما, القيمتان الصالحتان هما "
+"None وGrayscale. "
 
 #: src/font-manager/preferences/Desktop.vala:72
 #: src/font-manager/preferences/Desktop.vala:96
@@ -1892,7 +1905,7 @@ msgid "Substitutions"
 msgstr "التبديلات"
 
 #: src/font-manager/preferences/Preferences.vala:50
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:150
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:151
 msgid "Display"
 msgstr "العرض"
 
@@ -1934,15 +1947,15 @@ msgstr "أسلوب التلميح"
 msgid "Use Embedded Bitmaps"
 msgstr "استخدم البتمابات المدمجة"
 
-#: src/font-manager/preferences/Substitutions.vala:153
+#: src/font-manager/preferences/Substitutions.vala:151
 msgid "Font Substitutions"
 msgstr "استبدال الخطوط"
 
-#: src/font-manager/preferences/Substitutions.vala:154
+#: src/font-manager/preferences/Substitutions.vala:152
 msgid "Easily substitute one font family for another."
 msgstr "ببساطة استبدل نوع خط بآخر."
 
-#: src/font-manager/preferences/Substitutions.vala:155
+#: src/font-manager/preferences/Substitutions.vala:153
 msgid "To add a new substitute click the add button in the toolbar."
 msgstr ""
 
@@ -1970,12 +1983,12 @@ msgid "Custom context menu entries"
 msgstr ""
 
 #: src/font-manager/preferences/UserInterface.vala:78
-#: src/font-viewer/MainWindow.vala:337
+#: src/font-viewer/MainWindow.vala:339
 msgid "Selected setting requires restart to apply"
 msgstr "الإعدادات المختارة تتطلب إعادة تشغيل لتطبيقها"
 
 #: src/font-manager/preferences/UserInterface.vala:79
-#: src/font-viewer/MainWindow.vala:338
+#: src/font-viewer/MainWindow.vala:340
 msgid "Changes will take effect next time the application is started"
 msgstr "ستُطبّق التغييرات في المرة القادة التي يبدأ فيها التطبيق"
 
@@ -1997,12 +2010,12 @@ msgstr "تفعيل التحريكات"
 
 #. The added margins here are due to PreviewColors widget alignment issues
 #: src/font-manager/preferences/UserInterface.vala:98
-#: src/font-viewer/MainWindow.vala:353
+#: src/font-viewer/MainWindow.vala:355
 msgid "Prefer Dark Theme"
 msgstr "تفضيل النمط الداكن"
 
 #: src/font-manager/preferences/UserInterface.vala:100
-#: src/font-viewer/MainWindow.vala:358
+#: src/font-viewer/MainWindow.vala:360
 msgid "Use Adwaita Stylesheet"
 msgstr "استخدم تنسيقات Adwaita"
 
@@ -2019,17 +2032,17 @@ msgid "Titlebar Button Style"
 msgstr "تنسيق زر شريط العنوان"
 
 #: src/font-manager/preferences/UserInterface.vala:107
-#: src/font-viewer/MainWindow.vala:376
+#: src/font-viewer/MainWindow.vala:378
 msgid "Display line size in Waterfall Preview"
 msgstr "عرض حجم الخط في المعاينة الشلالية"
 
 #: src/font-manager/preferences/UserInterface.vala:112
-#: src/font-viewer/MainWindow.vala:371
+#: src/font-viewer/MainWindow.vala:373
 msgid "Waterfall Line Spacing"
 msgstr "تباعد الخطوط الشلالية"
 
 #: src/font-manager/preferences/UserInterface.vala:114
-#: src/font-viewer/MainWindow.vala:372
+#: src/font-viewer/MainWindow.vala:374
 msgid "Padding in pixels to insert above and below rows"
 msgstr "الحاشية بالبكسل المضافة أعلى وأسفل الأسطر"
 
@@ -2056,34 +2069,34 @@ msgstr ""
 "لإضافة خطوط جديدة يمكنك إما سحب المجلد إلى هذه المنطقة أو النقر على زر "
 "الإضافة في شريط الأدوات."
 
-#: src/font-manager/web/google/GoogleFonts.vala:156
+#: src/font-manager/web/google/GoogleFonts.vala:159
 msgid "Network Access Disabled"
 msgstr "وصول الشبكة معطّل"
 
-#: src/font-manager/web/google/GoogleFonts.vala:157
+#: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Contact your system administrator to request access."
 msgstr "تواصل مع مدير نظامك لطلب الوصول."
 
-#: src/font-manager/web/google/GoogleFonts.vala:160
+#: src/font-manager/web/google/GoogleFonts.vala:163
 msgid "Network Offline"
 msgstr "الشبكة معطلّة"
 
 #. Translators : Avoid translating "Google Fonts" in this message, if possible
-#: src/font-manager/web/google/GoogleFonts.vala:162
+#: src/font-manager/web/google/GoogleFonts.vala:165
 msgid ""
 "An active internet connection is required to access the Google Fonts catalog"
 msgstr "يتطلب الوصول إلى فهرس خطوط جوجل وجود اتصال بالانترنت"
 
-#: src/font-manager/web/google/GoogleFonts.vala:172
+#: src/font-manager/web/google/GoogleFonts.vala:175
 msgid "Client Error"
 msgstr "خطأ عميل"
 
-#: src/font-manager/web/google/GoogleFonts.vala:173
+#: src/font-manager/web/google/GoogleFonts.vala:176
 msgid ""
 "Try restarting the application. If the issue persists, please file a bug."
 msgstr "حاول إعادة تشغيل التطبيق. إذا استمرت المشكلة, قم بالإبلاغ هن المشكلة."
 
-#: src/font-manager/web/google/GoogleFonts.vala:176
+#: src/font-manager/web/google/GoogleFonts.vala:179
 msgid "Server Error"
 msgstr "خطأ خادم"
 
@@ -2476,11 +2489,11 @@ msgstr "ثخين جدا"
 msgid "Black"
 msgstr "أسود"
 
-#: src/font-viewer/MainWindow.vala:279
+#: src/font-viewer/MainWindow.vala:281
 msgid "System Font"
 msgstr "خط النظام"
 
-#: src/font-viewer/MainWindow.vala:281
+#: src/font-viewer/MainWindow.vala:283
 msgid ""
 "Selected font file is either installed in a system directory or is not "
 "writable by the current user.\n"
@@ -2497,28 +2510,28 @@ msgstr ""
 "لإزالة الحزمة المحتوية على ملف الخط هذا, اطلب من مدير النظام إزالته أو قم "
 "باستخدام تطبيق ادارة خطوط لتعطيله."
 
-#: src/font-viewer/MainWindow.vala:284
+#: src/font-viewer/MainWindow.vala:286
 msgid "Newer version already installed"
 msgstr "هناك إصدارة أحدث منصّبة"
 
-#: src/font-viewer/MainWindow.vala:286 src/font-viewer/MainWindow.vala:291
+#: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
 msgid "Click to overwrite"
 msgstr "انقر للاستبدال"
 
-#: src/font-viewer/MainWindow.vala:289
+#: src/font-viewer/MainWindow.vala:291
 msgid "Update Font"
 msgstr "تحديث الخط"
 
-#: src/font-viewer/MainWindow.vala:294
+#: src/font-viewer/MainWindow.vala:296
 msgid "Remove Font"
 msgstr "إزالة الخط"
 
-#: src/font-viewer/MainWindow.vala:298
+#: src/font-viewer/MainWindow.vala:300
 #: src/font-viewer/font-viewer-main-window.ui:109
 msgid "Install Font"
 msgstr "نصِّب الخط"
 
-#: src/font-viewer/MainWindow.vala:365
+#: src/font-viewer/MainWindow.vala:367
 msgid "Preview Area Colors"
 msgstr "معاينة ألوان المنطقة"
 
@@ -2612,6 +2625,10 @@ msgid "Toggle search entry"
 msgstr "تبديل حقل البحث"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
+msgid "Filter font families"
+msgstr ""
+
+#: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
 msgstr "تبديل نافذة المعاينة"
 
@@ -2708,7 +2725,7 @@ msgid "Smart Collections"
 msgstr "المجموعات الذكية"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:50
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
 msgid "Sort Order"
 msgstr "نظام الترتيب"
 
@@ -2764,39 +2781,39 @@ msgstr "الأحدث"
 msgid "Most Popular"
 msgstr "الأكثر شعبية"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:42
 msgid "Trending"
 msgstr "الرائج"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:116
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:117
 msgid "Serif"
 msgstr "ذَنَّابية"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:133
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:134
 msgid "Sans Serif"
 msgstr "لا ذَنَّابية"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:167
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:168
 msgid "Handwriting"
 msgstr "خط اليد"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:198
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:199
 msgid "Category"
 msgstr "الفئة"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:272
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
 msgid "4+"
 msgstr "4+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:282
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
 msgid "8+"
 msgstr "8+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:292
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
 msgid "12+"
 msgstr "12+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:305
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
 msgid "Variations"
 msgstr "أشكال"
 
