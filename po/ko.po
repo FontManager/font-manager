@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.8.8\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
-"POT-Creation-Date: 2026-11-03 16:44-0500\n"
+"POT-Creation-Date: 2025-03-07 19:41-0500\n"
 "PO-Revision-Date: 2026-10-26 00:51+0000\n"
 "Last-Translator: justcontributor <kty5663@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/font-manager/font-"
@@ -24,8 +24,8 @@ msgstr ""
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
-#: data/com.github.FontManager.FontManager.desktop.in.in:4
 #: data/com.github.FontManager.FontManager.desktop.in.in:5
+#: data/com.github.FontManager.FontManager.desktop.in.in:6
 #: lib/gtk/font-manager-application-window.c:281
 #: src/font-manager/Application.vala:2
 msgid "Font Manager"
@@ -57,22 +57,22 @@ msgstr ""
 msgid "Font Manager is NOT a professional-grade font management solution."
 msgstr "글꼴 관리자는 전문적인 글꼴 관리 솔루션이 아닙니다."
 
-#: data/com.github.FontManager.FontManager.desktop.in.in:6
+#: data/com.github.FontManager.FontManager.desktop.in.in:7
 msgid "Preview, Compare and Manage Fonts"
 msgstr "글꼴 미리보기, 비교, 관리"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.FontManager.FontManager.desktop.in.in:15
-#: data/com.github.FontManager.FontViewer.desktop.in.in:15
+#: data/com.github.FontManager.FontManager.desktop.in.in:16
+#: data/com.github.FontManager.FontViewer.desktop.in.in:16
 msgid "Graphics;Viewer;GNOME;GTK;Publishing;"
 msgstr "Graphics;Viewer;GNOME;GTK;Publishing;그래픽;뷰어;그놈;출판;"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:14
-#: data/com.github.FontManager.FontViewer.desktop.in.in:4
 #: data/com.github.FontManager.FontViewer.desktop.in.in:5
+#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 #: src/font-viewer/Application.vala:87 src/font-viewer/Application.vala:107
-#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:158
-#: src/font-viewer/MainWindow.vala:238
+#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:156
+#: src/font-viewer/MainWindow.vala:236
 #: src/font-viewer/font-viewer-main-window.ui:30
 #: src/font-viewer/font-viewer-main-window.ui:73
 #: src/font-viewer/font-viewer-main-window.ui:82
@@ -93,7 +93,7 @@ msgstr ""
 "께 글꼴 파일을 미리 볼 수 있는 여러 가지 방법이 있으며 글꼴 속성과 라이센스 "
 "세부 정보를 표시합니다."
 
-#: data/com.github.FontManager.FontViewer.desktop.in.in:6
+#: data/com.github.FontManager.FontViewer.desktop.in.in:7
 msgid "Full featured font file preview application"
 msgstr "모든 기능을 갖춘 글꼴 파일 미리보기 응용 프로그램"
 
@@ -120,7 +120,7 @@ msgstr "선택한 글꼴 파일 설치하기"
 msgid "Font Properties"
 msgstr "글꼴 속성"
 
-#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
+#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:147
 msgid "Updating Database…"
 msgstr "데이터베이스 업데이트 중…"
 
@@ -129,159 +129,159 @@ msgstr "데이터베이스 업데이트 중…"
 msgid "Unknown Vendor"
 msgstr "알 수 없는 공급사"
 
-#: lib/fontconfig/font-manager-fontconfig.c:597
+#: lib/fontconfig/font-manager-fontconfig.c:566
 #: src/font-manager/web/google/WebFont.vala:172
 msgid "Thin"
 msgstr "가는"
 
-#: lib/fontconfig/font-manager-fontconfig.c:599
+#: lib/fontconfig/font-manager-fontconfig.c:568
 msgid "Ultra-Light"
 msgstr "아주 얇은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:601
-#: lib/fontconfig/font-manager-fontconfig.c:954
+#: lib/fontconfig/font-manager-fontconfig.c:570
+#: lib/fontconfig/font-manager-fontconfig.c:923
 #: src/font-manager/web/google/WebFont.vala:176
 msgid "Light"
 msgstr "얇은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:603
+#: lib/fontconfig/font-manager-fontconfig.c:572
 msgid "Semi-Light"
 msgstr "약간 얇은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:605
+#: lib/fontconfig/font-manager-fontconfig.c:574
 msgid "Book"
 msgstr "책"
 
-#: lib/fontconfig/font-manager-fontconfig.c:607
-#: lib/fontconfig/font-manager-fontconfig.c:911
+#: lib/fontconfig/font-manager-fontconfig.c:576
+#: lib/fontconfig/font-manager-fontconfig.c:880
 #: src/font-manager/preferences/Desktop.vala:236
 #: src/font-manager/web/google/WebFont.vala:180
 msgid "Medium"
 msgstr "중간"
 
-#: lib/fontconfig/font-manager-fontconfig.c:609
+#: lib/fontconfig/font-manager-fontconfig.c:578
 msgid "Semi-Bold"
 msgstr "약간 굵은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:611
+#: lib/fontconfig/font-manager-fontconfig.c:580
 #: src/font-manager/web/google/WebFont.vala:184
 msgid "Bold"
 msgstr "굵은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:613
+#: lib/fontconfig/font-manager-fontconfig.c:582
 msgid "Ultra-Bold"
 msgstr "아주 굵은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:615
+#: lib/fontconfig/font-manager-fontconfig.c:584
 msgid "Heavy"
 msgstr "두꺼운"
 
-#: lib/fontconfig/font-manager-fontconfig.c:617
+#: lib/fontconfig/font-manager-fontconfig.c:586
 msgid "Ultra-Heavy"
 msgstr "아주 두꺼운"
 
-#: lib/fontconfig/font-manager-fontconfig.c:692
+#: lib/fontconfig/font-manager-fontconfig.c:661
 #: src/font-manager/web/google/WebFont.vala:234
 msgid "Italic"
 msgstr "이탤릭체"
 
-#: lib/fontconfig/font-manager-fontconfig.c:694
+#: lib/fontconfig/font-manager-fontconfig.c:663
 msgid "Oblique"
 msgstr "기울임꼴"
 
-#: lib/fontconfig/font-manager-fontconfig.c:732
+#: lib/fontconfig/font-manager-fontconfig.c:701
 msgid "Ultra-Condensed"
 msgstr "아주 폭이 좁은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:734
+#: lib/fontconfig/font-manager-fontconfig.c:703
 msgid "Extra-Condensed"
 msgstr "대단히 폭이 좁은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:736
+#: lib/fontconfig/font-manager-fontconfig.c:705
 msgid "Condensed"
 msgstr "폭이 좁은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:738
+#: lib/fontconfig/font-manager-fontconfig.c:707
 msgid "Semi-Condensed"
 msgstr "약간 폭이 좁은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:740
+#: lib/fontconfig/font-manager-fontconfig.c:709
 msgid "Semi-Expanded"
 msgstr "약간 폭이 넓은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:742
+#: lib/fontconfig/font-manager-fontconfig.c:711
 msgid "Expanded"
 msgstr "폭이 넓은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:744
+#: lib/fontconfig/font-manager-fontconfig.c:713
 msgid "Extra-Expanded"
 msgstr "대단히 폭이 넓은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:746
+#: lib/fontconfig/font-manager-fontconfig.c:715
 msgid "Ultra-Expanded"
 msgstr "아주 폭이 넓은"
 
-#: lib/fontconfig/font-manager-fontconfig.c:815
+#: lib/fontconfig/font-manager-fontconfig.c:784
 msgid "Proportional"
 msgstr "가변폭"
 
-#: lib/fontconfig/font-manager-fontconfig.c:817
+#: lib/fontconfig/font-manager-fontconfig.c:786
 msgid "Dual Width"
 msgstr "이중폭"
 
-#: lib/fontconfig/font-manager-fontconfig.c:819
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:185
+#: lib/fontconfig/font-manager-fontconfig.c:788
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:184
 msgid "Monospace"
 msgstr "고정폭"
 
-#: lib/fontconfig/font-manager-fontconfig.c:821
+#: lib/fontconfig/font-manager-fontconfig.c:790
 msgid "Charcell"
 msgstr "격자꼴"
 
-#: lib/fontconfig/font-manager-fontconfig.c:860
+#: lib/fontconfig/font-manager-fontconfig.c:829
 msgid "Unknown"
 msgstr "알 수 없음"
 
-#: lib/fontconfig/font-manager-fontconfig.c:862
+#: lib/fontconfig/font-manager-fontconfig.c:831
 msgid "RGB"
 msgstr "RGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:864
+#: lib/fontconfig/font-manager-fontconfig.c:833
 msgid "BGR"
 msgstr "BGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:866
+#: lib/fontconfig/font-manager-fontconfig.c:835
 msgid "VRGB"
 msgstr "VRGB"
 
-#: lib/fontconfig/font-manager-fontconfig.c:868
+#: lib/fontconfig/font-manager-fontconfig.c:837
 msgid "VBGR"
 msgstr "VBGR"
 
-#: lib/fontconfig/font-manager-fontconfig.c:870
-#: lib/fontconfig/font-manager-fontconfig.c:915
-#: lib/fontconfig/font-manager-fontconfig.c:958
+#: lib/fontconfig/font-manager-fontconfig.c:839
+#: lib/fontconfig/font-manager-fontconfig.c:884
+#: lib/fontconfig/font-manager-fontconfig.c:927
 #: src/font-manager/Controls.vala:133
 #: src/font-manager/preferences/Desktop.vala:234
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "None"
 msgstr "없음"
 
-#: lib/fontconfig/font-manager-fontconfig.c:909
+#: lib/fontconfig/font-manager-fontconfig.c:878
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Slight"
 msgstr "약간"
 
-#: lib/fontconfig/font-manager-fontconfig.c:913
+#: lib/fontconfig/font-manager-fontconfig.c:882
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Full"
 msgstr "전부"
 
-#: lib/fontconfig/font-manager-fontconfig.c:952
+#: lib/fontconfig/font-manager-fontconfig.c:921
 msgid "Default"
 msgstr "기본값"
 
-#: lib/fontconfig/font-manager-fontconfig.c:956
+#: lib/fontconfig/font-manager-fontconfig.c:925
 msgid "Legacy"
 msgstr "기존"
 
@@ -361,7 +361,7 @@ msgid "Right Aligned"
 msgstr "오른쪽 정렬됨"
 
 #: lib/gtk/font-manager-preview-controls.c:349
-#: src/font-manager/ui/font-manager-browse-pane.ui:177
+#: src/font-manager/ui/font-manager-browse-pane.ui:168
 msgid "Edit preview text"
 msgstr "미리보기 텍스트 편집하기"
 
@@ -390,16 +390,16 @@ msgid "Properties"
 msgstr "속성"
 
 #: lib/gtk/font-manager-preview-pane.c:51
-#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:267
+#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:266
 msgid "License"
 msgstr "라이선스"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:332
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:331
 #: src/font-manager/web/google/WebFont.vala:178
 msgid "Regular"
 msgstr "일반"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:327
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:326
 msgid "Normal"
 msgstr "보통"
 
@@ -416,27 +416,26 @@ msgid "Family"
 msgstr "글꼴 집합"
 
 #: lib/gtk/font-manager-properties-page.c:57
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Style"
 msgstr "스타일"
 
 #: lib/gtk/font-manager-properties-page.c:58
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:259
 msgid "Width"
 msgstr "폭"
 
 #: lib/gtk/font-manager-properties-page.c:59
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:261
 msgid "Slant"
 msgstr "기울기"
 
 #: lib/gtk/font-manager-properties-page.c:60
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:260
 msgid "Weight"
 msgstr "굵기"
 
 #: lib/gtk/font-manager-properties-page.c:61
-#: src/font-manager/Categories.vala:263
+#: src/font-manager/Categories.vala:262
 msgid "Spacing"
 msgstr "자간"
 
@@ -446,7 +445,7 @@ msgstr "버전"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/gtk/font-manager-properties-page.c:64
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:268
 msgid "Vendor"
 msgstr "공급사"
 
@@ -459,7 +458,7 @@ msgstr "파일 유형"
 msgid "Filesize"
 msgstr "파일 크기"
 
-#: lib/gtk/unicode/unicode-character-map.c:829
+#: lib/gtk/unicode/unicode-character-map.c:850
 msgid "Copy"
 msgstr "복사하기"
 
@@ -734,84 +733,84 @@ msgstr "비활성"
 msgid "Designed by"
 msgstr ""
 
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:259
 msgid "Grouped by font width"
 msgstr "글꼴 너비별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:260
 msgid "Grouped by font weight"
 msgstr "글꼴 굵기별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:261
 msgid "Grouped by font angle"
 msgstr "글꼴 각도별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:263
+#: src/font-manager/Categories.vala:262
 msgid "Grouped by font spacing"
 msgstr "글꼴 간격별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:267
+#: src/font-manager/Categories.vala:266
 msgid "Grouped by license type"
 msgstr "라이센스 유형별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:268
 msgid "Grouped by vendor"
 msgstr "공급사별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:270
+#: src/font-manager/Categories.vala:269
 msgid "Filetype"
 msgstr "파일유형"
 
-#: src/font-manager/Categories.vala:270
+#: src/font-manager/Categories.vala:269
 msgid "Grouped by filetype"
 msgstr "파일 형식별로 그룹화됨"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:274
 msgid "All"
 msgstr "모두"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:274
 msgid "All Fonts"
 msgstr "모든 글꼴"
 
-#: src/font-manager/Categories.vala:276
+#: src/font-manager/Categories.vala:275
 msgid "System"
 msgstr "시스템"
 
-#: src/font-manager/Categories.vala:276
+#: src/font-manager/Categories.vala:275
 msgid "Fonts available to all users"
 msgstr "모든 사용자가 사용할 수 있는 글꼴"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:298
 msgid "Family Kind"
 msgstr "글꼴 집합 종류"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:298
 msgid "Only fonts which include Panose information will be grouped here."
 msgstr "Panose 정보가 포함된 글꼴만 여기에 그룹화됩니다."
 
-#: src/font-manager/Categories.vala:300
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
+#: src/font-manager/Categories.vala:299
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:262
 msgid "Any"
 msgstr ""
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "No Fit"
 msgstr "적합하지 않음"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Text and Display"
 msgstr "텍스트 및 표시"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Script"
 msgstr ""
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Decorative"
 msgstr ""
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Pictorial"
 msgstr ""
 
@@ -819,51 +818,51 @@ msgstr ""
 msgid "Enter Collection Name"
 msgstr "컬렉션 이름을 입력"
 
-#: src/font-manager/Collections.vala:341
+#: src/font-manager/Collections.vala:346
 msgid "Copy to…"
 msgstr "복사하기…"
 
-#: src/font-manager/Collections.vala:342
+#: src/font-manager/Collections.vala:347
 msgid "Compress…"
 msgstr "압축하기…"
 
-#: src/font-manager/Collections.vala:343
+#: src/font-manager/Collections.vala:348
 msgid "Rename…"
 msgstr "이름 바꾸기…"
 
-#: src/font-manager/Collections.vala:388
+#: src/font-manager/Collections.vala:405
 msgid "Archive created successfully."
 msgstr ""
 
-#: src/font-manager/Collections.vala:389
+#: src/font-manager/Collections.vala:406
 msgid "The resulting file can be found in your home directory."
 msgstr "홈 경로에서 결과 파일을 찾을 수 있습니다."
 
-#: src/font-manager/Collections.vala:391
+#: src/font-manager/Collections.vala:408
 msgid "Error exporting collection"
 msgstr ""
 
-#: src/font-manager/Collections.vala:392
+#: src/font-manager/Collections.vala:409
 msgid ""
 "Start the application from a terminal and try again for more information"
 msgstr ""
 
-#: src/font-manager/Collections.vala:412
+#: src/font-manager/Collections.vala:430
 #, fuzzy
 #| msgid "Remove selected collection"
 msgid "Creating archive from selected collection."
 msgstr "선택한 컬렉션 제거"
 
-#: src/font-manager/Collections.vala:413
+#: src/font-manager/Collections.vala:431
 msgid "This may take some time for large collections…"
 msgstr ""
 
-#: src/font-manager/Compare.vala:338
+#: src/font-manager/Compare.vala:336
 msgid "Saved Comparison"
 msgstr "저장된 비교"
 
 #. Translators : Please preserve the newline character somewhere in the middle of the string
-#: src/font-manager/Compare.vala:374
+#: src/font-manager/Compare.vala:372
 msgid ""
 "Save the current comparison\n"
 "by clicking the + button"
@@ -949,61 +948,49 @@ msgid "TrueType"
 msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
-#, fuzzy
-#| msgid "New Collection"
-msgid "TrueType Collection"
-msgstr "새 컬렉션"
-
-#: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "OpenType"
 
-#: src/font-manager/Dialogs.vala:74
-#, fuzzy
-#| msgid "OpenType"
-msgid "OpenType Bitmap"
-msgstr "OpenType"
-
-#: src/font-manager/Dialogs.vala:77
+#: src/font-manager/Dialogs.vala:73
 msgid "Archive Files"
 msgstr ""
 
-#: src/font-manager/Dialogs.vala:85
+#: src/font-manager/Dialogs.vala:81
 msgid "Select Files to Install"
 msgstr "설치할 파일 선택"
 
-#: src/font-manager/Dialogs.vala:95
+#: src/font-manager/Dialogs.vala:91
 msgid "Select Source Directories"
 msgstr "원본 경로 선택"
 
-#: src/font-manager/Dialogs.vala:129
+#: src/font-manager/Dialogs.vala:125
 msgid "Font Configuration"
 msgstr "글꼴 구성"
 
-#: src/font-manager/Dialogs.vala:130
+#: src/font-manager/Dialogs.vala:126
 msgid "Font Collections"
 msgstr "글꼴 컬렉션"
 
-#: src/font-manager/Dialogs.vala:131
+#: src/font-manager/Dialogs.vala:127
 #: src/font-manager/preferences/UserSources.vala:156
 msgid "Font Sources"
 msgstr "글꼴 소스"
 
-#: src/font-manager/Dialogs.vala:132
+#: src/font-manager/Dialogs.vala:128
 msgid "Installed Fonts"
 msgstr "설치된 글꼴"
 
-#: src/font-manager/Dialogs.vala:133
+#: src/font-manager/Dialogs.vala:129
 msgid "Custom Actions"
 msgstr "사용자 지정 작업"
 
-#: src/font-manager/Dialogs.vala:389
+#: src/font-manager/Dialogs.vala:385
 msgid "Fonts installed in your home directory will appear here."
 msgstr "홈 디렉토리에 설치된 글꼴이 여기에 나타납니다."
 
 #. FontList.vala
 #. *
-#. * Copyright (C) 2020-2026 Jerry Casiano
+#. * Copyright (C) 2020-2025 Jerry Casiano
 #. *
 #. * This program is free software: you can redistribute it and/or modify
 #. * it under the terms of the GNU General Public License as published by
@@ -1696,7 +1683,7 @@ msgstr "적용 범위"
 
 #: src/font-manager/OrthographyList.vala:137
 #: src/font-manager/filters/LanguageFilter.vala:55
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:362
 msgid "Supported Orthographies"
 msgstr "지원되는 맞춤법"
 
@@ -1729,7 +1716,7 @@ msgstr "선택한 항목 제거"
 msgid "Edit selected item"
 msgstr "선택한 항목 편집"
 
-#: src/font-manager/Utils.vala:325
+#: src/font-manager/Utils.vala:295
 msgid "Copying files…"
 msgstr "파일 복사 중…"
 
@@ -1912,7 +1899,7 @@ msgid "Substitutions"
 msgstr "교체"
 
 #: src/font-manager/preferences/Preferences.vala:50
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:151
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:150
 msgid "Display"
 msgstr "표시"
 
@@ -1963,15 +1950,15 @@ msgstr "힌트 스타일"
 msgid "Use Embedded Bitmaps"
 msgstr "내장 비트맵 사용"
 
-#: src/font-manager/preferences/Substitutions.vala:151
+#: src/font-manager/preferences/Substitutions.vala:153
 msgid "Font Substitutions"
 msgstr "글꼴 대체"
 
-#: src/font-manager/preferences/Substitutions.vala:152
+#: src/font-manager/preferences/Substitutions.vala:154
 msgid "Easily substitute one font family for another."
 msgstr "한 글꼴 모음을 다른 글꼴 모음으로 쉽게 대체할 수 있습니다."
 
-#: src/font-manager/preferences/Substitutions.vala:153
+#: src/font-manager/preferences/Substitutions.vala:155
 msgid "To add a new substitute click the add button in the toolbar."
 msgstr "새 대체품을 추가하려면 도구 모음에서 추가 단추를 클릭합니다."
 
@@ -2000,12 +1987,12 @@ msgid "Custom context menu entries"
 msgstr ""
 
 #: src/font-manager/preferences/UserInterface.vala:78
-#: src/font-viewer/MainWindow.vala:339
+#: src/font-viewer/MainWindow.vala:337
 msgid "Selected setting requires restart to apply"
 msgstr ""
 
 #: src/font-manager/preferences/UserInterface.vala:79
-#: src/font-viewer/MainWindow.vala:340
+#: src/font-viewer/MainWindow.vala:338
 #, fuzzy
 #| msgid ""
 #| "CSD enabled. Change will take effect next time the application is started."
@@ -2032,12 +2019,12 @@ msgstr "애니메이션 사용"
 
 #. The added margins here are due to PreviewColors widget alignment issues
 #: src/font-manager/preferences/UserInterface.vala:98
-#: src/font-viewer/MainWindow.vala:355
+#: src/font-viewer/MainWindow.vala:353
 msgid "Prefer Dark Theme"
 msgstr "어두운 테마 선호"
 
 #: src/font-manager/preferences/UserInterface.vala:100
-#: src/font-viewer/MainWindow.vala:360
+#: src/font-viewer/MainWindow.vala:358
 msgid "Use Adwaita Stylesheet"
 msgstr ""
 
@@ -2054,17 +2041,17 @@ msgid "Titlebar Button Style"
 msgstr "제목 표시줄 단추 스타일"
 
 #: src/font-manager/preferences/UserInterface.vala:107
-#: src/font-viewer/MainWindow.vala:378
+#: src/font-viewer/MainWindow.vala:376
 msgid "Display line size in Waterfall Preview"
 msgstr "폭포식 미리보기에서 표시할 줄 크기"
 
 #: src/font-manager/preferences/UserInterface.vala:112
-#: src/font-viewer/MainWindow.vala:373
+#: src/font-viewer/MainWindow.vala:371
 msgid "Waterfall Line Spacing"
 msgstr "폭포식 미리보기 줄 간격"
 
 #: src/font-manager/preferences/UserInterface.vala:114
-#: src/font-viewer/MainWindow.vala:374
+#: src/font-viewer/MainWindow.vala:372
 msgid "Padding in pixels to insert above and below rows"
 msgstr "행의 상하단에 삽입할 픽셀 단위의 여백"
 
@@ -2103,35 +2090,35 @@ msgstr ""
 "새 소스를 추가하려면 폴더를 이 영역으로 끌어다 놓거나 도구 모음에서 추가 단추"
 "를 클릭하십시오."
 
-#: src/font-manager/web/google/GoogleFonts.vala:159
+#: src/font-manager/web/google/GoogleFonts.vala:156
 msgid "Network Access Disabled"
 msgstr "네트워크 접근 꺼짐"
 
-#: src/font-manager/web/google/GoogleFonts.vala:160
+#: src/font-manager/web/google/GoogleFonts.vala:157
 msgid "Contact your system administrator to request access."
 msgstr "시스템 관리자에게 접근 권한을 요청하십시오."
 
-#: src/font-manager/web/google/GoogleFonts.vala:163
+#: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Network Offline"
 msgstr "네트워크 오프라인"
 
 #. Translators : Avoid translating "Google Fonts" in this message, if possible
-#: src/font-manager/web/google/GoogleFonts.vala:165
+#: src/font-manager/web/google/GoogleFonts.vala:162
 msgid ""
 "An active internet connection is required to access the Google Fonts catalog"
 msgstr "Google 글꼴 카탈로그에 액세스하려면 활성 인터넷 연결이 필요합니다"
 
-#: src/font-manager/web/google/GoogleFonts.vala:175
+#: src/font-manager/web/google/GoogleFonts.vala:172
 msgid "Client Error"
 msgstr "클라이언트 오류"
 
-#: src/font-manager/web/google/GoogleFonts.vala:176
+#: src/font-manager/web/google/GoogleFonts.vala:173
 msgid ""
 "Try restarting the application. If the issue persists, please file a bug."
 msgstr ""
 "응용 프로그램을 다시 시작해 보십시오. 문제가 지속되면 버그를 제출하십시오."
 
-#: src/font-manager/web/google/GoogleFonts.vala:179
+#: src/font-manager/web/google/GoogleFonts.vala:176
 msgid "Server Error"
 msgstr "서버 오류"
 
@@ -2546,11 +2533,11 @@ msgstr ""
 msgid "Black"
 msgstr ""
 
-#: src/font-viewer/MainWindow.vala:281
+#: src/font-viewer/MainWindow.vala:279
 msgid "System Font"
 msgstr "시스템 글꼴"
 
-#: src/font-viewer/MainWindow.vala:283
+#: src/font-viewer/MainWindow.vala:281
 msgid ""
 "Selected font file is either installed in a system directory or is not "
 "writable by the current user.\n"
@@ -2561,28 +2548,28 @@ msgid ""
 "to disable it."
 msgstr ""
 
-#: src/font-viewer/MainWindow.vala:286
+#: src/font-viewer/MainWindow.vala:284
 msgid "Newer version already installed"
 msgstr "새 버전이 이미 설치됨"
 
-#: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
+#: src/font-viewer/MainWindow.vala:286 src/font-viewer/MainWindow.vala:291
 msgid "Click to overwrite"
 msgstr "눌러서 덮어쓰기"
 
-#: src/font-viewer/MainWindow.vala:291
+#: src/font-viewer/MainWindow.vala:289
 msgid "Update Font"
 msgstr "폰트 업데이트"
 
-#: src/font-viewer/MainWindow.vala:296
+#: src/font-viewer/MainWindow.vala:294
 msgid "Remove Font"
 msgstr "글꼴 제거"
 
-#: src/font-viewer/MainWindow.vala:300
+#: src/font-viewer/MainWindow.vala:298
 #: src/font-viewer/font-viewer-main-window.ui:109
 msgid "Install Font"
 msgstr "글꼴 설치"
 
-#: src/font-viewer/MainWindow.vala:367
+#: src/font-viewer/MainWindow.vala:365
 msgid "Preview Area Colors"
 msgstr "미리보기 영역 색상"
 
@@ -2674,10 +2661,6 @@ msgid "Toggle search entry"
 msgstr ""
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
-msgid "Filter font families"
-msgstr ""
-
-#: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
 msgstr ""
 
@@ -2770,7 +2753,7 @@ msgid "Smart Collections"
 msgstr "스마트 컬렉션"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:50
 msgid "Sort Order"
 msgstr "정렬 순서"
 
@@ -2826,39 +2809,39 @@ msgstr "가장 최신"
 msgid "Most Popular"
 msgstr "가장 인기"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:42
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Trending"
 msgstr "트렌드"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:117
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:116
 msgid "Serif"
 msgstr "세리프"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:134
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:133
 msgid "Sans Serif"
 msgstr "산세리프"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:168
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:167
 msgid "Handwriting"
 msgstr "필기체"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:199
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:198
 msgid "Category"
 msgstr "범주"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:272
 msgid "4+"
 msgstr "4+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:282
 msgid "8+"
 msgstr "8+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:292
 msgid "12+"
 msgstr "12+"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:305
 msgid "Variations"
 msgstr "변형"
 

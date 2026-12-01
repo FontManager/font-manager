@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: Максим Горпиніч <maksimgorpinic2005a@gmail.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/uk/>\n"
-"Language: uk/uk\n"
+"Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -195,8 +195,8 @@ msgstr "Карта символів"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Characters\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
+"\"."
 msgstr ""
 "У режимі «Керування» панель попереднього перегляду містить вкладку «Символи»."
 
@@ -304,8 +304,7 @@ msgstr "Введіть назву нової колекції"
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:51
 msgid "Add fonts by dragging them from the font list to your new collection."
-msgstr ""
-"Додайте шрифти, перетягнувши їх зі списку шрифтів у свою нову колекцію."
+msgstr "Додайте шрифти, перетягнувши їх зі списку шрифтів у свою нову колекцію."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:59
@@ -498,8 +497,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
-"Натисніть <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
-"symbolic.svg\"/> </gui> у верхній частині вікна"
+"Натисніть <gui style=\"button\"> <media type=\"image\" src="
+"\"media/list-add-symbolic.svg\"/> </gui> у верхній частині вікна"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:31
@@ -535,9 +534,9 @@ msgid ""
 "Apps/FileRoller\">Archive Manager</link>. to enable support for compressed "
 "files."
 msgstr ""
-"Установіть <link action=\"install:file-roller\" href=\"https://"
-"wiki.gnome.org/Apps/FileRoller\">Менеджер архівів</link>. щоб увімкнути "
-"підтримку стиснутих файлів."
+"Установіть <link action=\"install:file-roller\" href="
+"\"https://wiki.gnome.org/Apps/FileRoller\">Менеджер архівів</link>. щоб "
+"увімкнути підтримку стиснутих файлів."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
@@ -590,8 +589,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
-"Натисніть <gui style=\"button\"> <media type=\"image\" src=\"media/list-"
-"remove-symbolic.svg\"/> </gui> у верхній частині вікна"
+"Натисніть <gui style=\"button\"> <media type=\"image\" src="
+"\"media/list-remove-symbolic.svg\"/> </gui> у верхній частині вікна"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:44
@@ -699,8 +698,8 @@ msgid ""
 "top of the window."
 msgstr ""
 "Відкрийте діалогове вікно налаштувань програми <app>Менеджер шрифтів</app>, "
-"натиснувши <gui> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> у верхній частині вікна."
+"натиснувши <gui> <media type=\"image\" src="
+"\"media/preferences-system-symbolic.svg\"/> </gui> у верхній частині вікна."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:40 C/font-manager-font-sources.page:72
@@ -733,8 +732,7 @@ msgstr "Щоб видалити джерело:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:75
 msgid "Select the directory you wish to remove from the list that is displayed"
-msgstr ""
-"Виберіть каталог, який потрібно видалити, зі списку, який відобразиться"
+msgstr "Виберіть каталог, який потрібно видалити, зі списку, який відобразиться"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:81
@@ -753,13 +751,13 @@ msgstr "Щоб увімкнути або вимкнути джерело:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
-"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
+"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
+"\"/> </gui> at the top of the window."
 msgstr ""
 "Відкрийте діалогове вікно налаштувань <app>Менеджера шрифтів</app>, "
-"натиснувши <gui style=\"button\"> <media type=\"image\" src=\"media/"
-"preferences-system-symbolic.svg\"/> </gui> у верхній частині вікна."
+"натиснувши <gui style=\"button\"> <media type=\"image\" src="
+"\"media/preferences-system-symbolic.svg\"/> </gui> у верхній частині вікна."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:107
@@ -814,8 +812,9 @@ msgid ""
 "See <link href=\"https://www.freedesktop.org/software/fontconfig/fontconfig-"
 "user.html\">fonts-conf</link> for more details."
 msgstr ""
-"Перегляньте <link href=\"https://www.freedesktop.org/software/fontconfig/"
-"fontconfig-user.html\">fonts-conf</link> для отримання додаткової інформації."
+"Перегляньте <link href="
+"\"https://www.freedesktop.org/software/fontconfig/fontconfig-user.html\""
+">fonts-conf</link> для отримання додаткової інформації."
 
 #. (itstool) path: note/p
 #: C/font-manager-fontconfig.page:22
@@ -899,8 +898,8 @@ msgid ""
 "For more information about <app>Font Manager</app>, please visit the <link "
 "href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
-"Щоб дізнатися більше про <app>Font Manager</app>, відвідайте <link "
-"href=\"http://fontmanager.github.io/\"> Домашню сторінку </link>"
+"Щоб дізнатися більше про <app>Font Manager</app>, відвідайте <link href="
+"\"http://fontmanager.github.io/\"> Домашню сторінку </link>"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
@@ -910,9 +909,8 @@ msgid ""
 "github.com/FontManager/master/issues\"> Issue Tracker </link>"
 msgstr ""
 "Щоб повідомити про помилку або внести пропозиції щодо програми <app>Font "
-"Manager</app> або цього посібника, скористайтеся проектами <link "
-"href=\"https://github.com/FontManager/master/issues\"> Відстеження проблем </"
-"link>"
+"Manager</app> або цього посібника, скористайтеся проектами <link href="
+"\"https://github.com/FontManager/master/issues\"> Відстеження проблем </link>"
 
 #. (itstool) path: info/desc
 #: C/font-manager-license.page:7
@@ -975,8 +973,8 @@ msgstr "Метадані"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Properties\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
+"\"."
 msgstr ""
 "У режимі «Керування» панель попереднього перегляду містить вкладку "
 "«Властивості»."
@@ -1101,8 +1099,7 @@ msgstr ""
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:43
 msgid "Enter the name of the font family you wish to set up a substitute for."
-msgstr ""
-"Введіть назву сімейства шрифтів, для якого ви хочете встановити заміну."
+msgstr "Введіть назву сімейства шрифтів, для якого ви хочете встановити заміну."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:48
@@ -1274,8 +1271,9 @@ msgid ""
 "<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
 "font.png\"> Font Manager logo </media> Font Manager"
 msgstr ""
-"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
-"font.png\"> Логотип менеджера шрифтів </media> Менеджер шрифтів"
+"<media type=\"image\" mime=\"image/png\" src="
+"\"media/preferences-desktop-font.png\"> Логотип менеджера шрифтів </media> "
+"Менеджер шрифтів"
 
 #. (itstool) path: section/title
 #: C/index.page:37

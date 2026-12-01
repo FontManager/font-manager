@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/eo/>\n"
-"Language: eo/eo\n"
+"Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -194,8 +194,8 @@ msgstr "Signomapo"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Characters\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
+"\"."
 msgstr ""
 "En la reĝimo «Administri», la antaŭrigarda panelo enhavas la langeton "
 "«Signoj»."
@@ -443,9 +443,9 @@ msgid ""
 "You can also double-click, press <gui style=\"button\">Space</gui> or press "
 "<gui style=\"button\">Enter</gui> to toggle the selected font."
 msgstr ""
-"Vi ankaŭ povas duoble alklaki, premi la klavon <gui "
-"style=\"button\">Spaceto</gui> aŭ premi la klavon <gui "
-"style=\"button\">Enigi</gui> por baskuligi la elektitan tiparon."
+"Vi ankaŭ povas duoble alklaki, premi la klavon <gui style=\"button"
+"\">Spaceto</gui> aŭ premi la klavon <gui style=\"button\">Enigi</gui> por "
+"baskuligi la elektitan tiparon."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:51
@@ -745,9 +745,9 @@ msgstr "Por ŝalti aŭ malŝalti fonton:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
-"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
+"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
+"\"/> </gui> at the top of the window."
 msgstr ""
 "Malfermu la dialogon pri agordoj de <app>Tiparadministrilo</app> alklakante "
 "la butonon <gui style=\"button\"><media type=\"image\" src=\"media/"
@@ -965,8 +965,8 @@ msgstr "Metadatenoj"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Properties\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
+"\"."
 msgstr ""
 "En la reĝimo «Administri», la antaŭrigarda panelo enhavas la langeton "
 "«Atributoj»."
@@ -1079,8 +1079,8 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui> in the substitutions pane."
 msgstr ""
-"Alklaku la butonon <gui><media type=\"image\" src=\"media/list-add-"
-"symbolic.svg\"/></gui> en la anstataŭiga panelo."
+"Alklaku la butonon <gui><media type=\"image\" src=\"media/list-add-symbolic."
+"svg\"/></gui> en la anstataŭiga panelo."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:43
@@ -1093,8 +1093,8 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui> on the right."
 msgstr ""
-"Alklaku la butonon <gui><media type=\"image\" src=\"media/list-add-"
-"symbolic.svg\"/></gui> ĉe la dekstro."
+"Alklaku la butonon <gui><media type=\"image\" src=\"media/list-add-symbolic."
+"svg\"/></gui> ĉe la dekstro."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:57

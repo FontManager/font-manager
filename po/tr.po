@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.8.5\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
-"POT-Creation-Date: 2026-11-03 16:44-0500\n"
+"POT-Creation-Date: 2025-03-07 19:41-0500\n"
 "PO-Revision-Date: 2024-07-06 15:09+0000\n"
 "Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/font-manager/"
@@ -24,8 +24,8 @@ msgstr ""
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
-#: data/com.github.FontManager.FontManager.desktop.in.in:4
 #: data/com.github.FontManager.FontManager.desktop.in.in:5
+#: data/com.github.FontManager.FontManager.desktop.in.in:6
 #: lib/gtk/font-manager-application-window.c:281
 #: src/font-manager/Application.vala:2
 msgid "Font Manager"
@@ -59,22 +59,22 @@ msgstr ""
 "Yazı Tipi Yöneticisi profesyonel düzeyde bir yazı tipi yönetim çözümü "
 "DEĞİLDİR."
 
-#: data/com.github.FontManager.FontManager.desktop.in.in:6
+#: data/com.github.FontManager.FontManager.desktop.in.in:7
 msgid "Preview, Compare and Manage Fonts"
 msgstr "Yazı Tiplerini Önizleyin, Karşılaştırın ve Yönetin"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.FontManager.FontManager.desktop.in.in:15
-#: data/com.github.FontManager.FontViewer.desktop.in.in:15
+#: data/com.github.FontManager.FontManager.desktop.in.in:16
+#: data/com.github.FontManager.FontViewer.desktop.in.in:16
 msgid "Graphics;Viewer;GNOME;GTK;Publishing;"
 msgstr "Grafik;Görüntüleyici;GNOME;GTK;Yayıncılık;"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:14
-#: data/com.github.FontManager.FontViewer.desktop.in.in:4
 #: data/com.github.FontManager.FontViewer.desktop.in.in:5
+#: data/com.github.FontManager.FontViewer.desktop.in.in:6
 #: src/font-viewer/Application.vala:87 src/font-viewer/Application.vala:107
-#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:158
-#: src/font-viewer/MainWindow.vala:238
+#: src/font-viewer/Application.vala:131 src/font-viewer/MainWindow.vala:156
+#: src/font-viewer/MainWindow.vala:236
 #: src/font-viewer/font-viewer-main-window.ui:30
 #: src/font-viewer/font-viewer-main-window.ui:73
 #: src/font-viewer/font-viewer-main-window.ui:82
@@ -96,7 +96,7 @@ msgstr ""
 "çeşitli yollar sunar ve yazı tipi özellikleri ile lisans detaylarını "
 "gösterir."
 
-#: data/com.github.FontManager.FontViewer.desktop.in.in:6
+#: data/com.github.FontManager.FontViewer.desktop.in.in:7
 msgid "Full featured font file preview application"
 msgstr "Tam özellikli yazı tipi dosyası önizleme uygulaması"
 
@@ -123,7 +123,7 @@ msgstr "Seçili yazı tipi doyalarını yükle"
 msgid "Font Properties"
 msgstr "Yazı Tipi Özellikleri"
 
-#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
+#: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:147
 msgid "Updating Database…"
 msgstr "Veritabanı Güncelleniyor…"
 
@@ -132,159 +132,159 @@ msgstr "Veritabanı Güncelleniyor…"
 msgid "Unknown Vendor"
 msgstr "Bilinmeyen Sağlayıcı"
 
-#: lib/fontconfig/font-manager-fontconfig.c:597
+#: lib/fontconfig/font-manager-fontconfig.c:566
 #: src/font-manager/web/google/WebFont.vala:172
 msgid "Thin"
 msgstr "İnce"
 
-#: lib/fontconfig/font-manager-fontconfig.c:599
+#: lib/fontconfig/font-manager-fontconfig.c:568
 msgid "Ultra-Light"
 msgstr "Aşırı İnce"
 
-#: lib/fontconfig/font-manager-fontconfig.c:601
-#: lib/fontconfig/font-manager-fontconfig.c:954
+#: lib/fontconfig/font-manager-fontconfig.c:570
+#: lib/fontconfig/font-manager-fontconfig.c:923
 #: src/font-manager/web/google/WebFont.vala:176
 msgid "Light"
 msgstr "Hafif"
 
-#: lib/fontconfig/font-manager-fontconfig.c:603
+#: lib/fontconfig/font-manager-fontconfig.c:572
 msgid "Semi-Light"
 msgstr "Yarı Hafif"
 
-#: lib/fontconfig/font-manager-fontconfig.c:605
+#: lib/fontconfig/font-manager-fontconfig.c:574
 msgid "Book"
 msgstr "Kitap"
 
-#: lib/fontconfig/font-manager-fontconfig.c:607
-#: lib/fontconfig/font-manager-fontconfig.c:911
+#: lib/fontconfig/font-manager-fontconfig.c:576
+#: lib/fontconfig/font-manager-fontconfig.c:880
 #: src/font-manager/preferences/Desktop.vala:236
 #: src/font-manager/web/google/WebFont.vala:180
 msgid "Medium"
 msgstr "Orta"
 
-#: lib/fontconfig/font-manager-fontconfig.c:609
+#: lib/fontconfig/font-manager-fontconfig.c:578
 msgid "Semi-Bold"
 msgstr "Yarı Kalın"
 
-#: lib/fontconfig/font-manager-fontconfig.c:611
+#: lib/fontconfig/font-manager-fontconfig.c:580
 #: src/font-manager/web/google/WebFont.vala:184
 msgid "Bold"
 msgstr "Kalın"
 
-#: lib/fontconfig/font-manager-fontconfig.c:613
+#: lib/fontconfig/font-manager-fontconfig.c:582
 msgid "Ultra-Bold"
 msgstr "Aşırı Kalın"
 
-#: lib/fontconfig/font-manager-fontconfig.c:615
+#: lib/fontconfig/font-manager-fontconfig.c:584
 msgid "Heavy"
 msgstr "Ağır"
 
-#: lib/fontconfig/font-manager-fontconfig.c:617
+#: lib/fontconfig/font-manager-fontconfig.c:586
 msgid "Ultra-Heavy"
 msgstr "Aşırı Ağır"
 
-#: lib/fontconfig/font-manager-fontconfig.c:692
+#: lib/fontconfig/font-manager-fontconfig.c:661
 #: src/font-manager/web/google/WebFont.vala:234
 msgid "Italic"
 msgstr "İtalik"
 
-#: lib/fontconfig/font-manager-fontconfig.c:694
+#: lib/fontconfig/font-manager-fontconfig.c:663
 msgid "Oblique"
 msgstr "Eğik"
 
-#: lib/fontconfig/font-manager-fontconfig.c:732
+#: lib/fontconfig/font-manager-fontconfig.c:701
 msgid "Ultra-Condensed"
 msgstr "Aşırı Dar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:734
+#: lib/fontconfig/font-manager-fontconfig.c:703
 msgid "Extra-Condensed"
 msgstr "Fazla Dar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:736
+#: lib/fontconfig/font-manager-fontconfig.c:705
 msgid "Condensed"
 msgstr "Dar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:738
+#: lib/fontconfig/font-manager-fontconfig.c:707
 msgid "Semi-Condensed"
 msgstr "Yarı Dar"
 
-#: lib/fontconfig/font-manager-fontconfig.c:740
+#: lib/fontconfig/font-manager-fontconfig.c:709
 msgid "Semi-Expanded"
 msgstr "Yarı Geniş"
 
-#: lib/fontconfig/font-manager-fontconfig.c:742
+#: lib/fontconfig/font-manager-fontconfig.c:711
 msgid "Expanded"
 msgstr "Geniş"
 
-#: lib/fontconfig/font-manager-fontconfig.c:744
+#: lib/fontconfig/font-manager-fontconfig.c:713
 msgid "Extra-Expanded"
 msgstr "Fazla Geniş"
 
-#: lib/fontconfig/font-manager-fontconfig.c:746
+#: lib/fontconfig/font-manager-fontconfig.c:715
 msgid "Ultra-Expanded"
 msgstr "Aşırı Geniş"
 
-#: lib/fontconfig/font-manager-fontconfig.c:815
+#: lib/fontconfig/font-manager-fontconfig.c:784
 msgid "Proportional"
 msgstr "Orantılı"
 
-#: lib/fontconfig/font-manager-fontconfig.c:817
+#: lib/fontconfig/font-manager-fontconfig.c:786
 msgid "Dual Width"
 msgstr "Çift Genişlik"
 
-#: lib/fontconfig/font-manager-fontconfig.c:819
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:185
+#: lib/fontconfig/font-manager-fontconfig.c:788
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:184
 msgid "Monospace"
 msgstr "Eşaralıklı"
 
-#: lib/fontconfig/font-manager-fontconfig.c:821
+#: lib/fontconfig/font-manager-fontconfig.c:790
 msgid "Charcell"
 msgstr "Charcell"
 
-#: lib/fontconfig/font-manager-fontconfig.c:860
+#: lib/fontconfig/font-manager-fontconfig.c:829
 msgid "Unknown"
 msgstr "Bilinmiyor"
 
-#: lib/fontconfig/font-manager-fontconfig.c:862
+#: lib/fontconfig/font-manager-fontconfig.c:831
 msgid "RGB"
 msgstr "RGB (Kırmızı-Yeşil-Mavi)"
 
-#: lib/fontconfig/font-manager-fontconfig.c:864
+#: lib/fontconfig/font-manager-fontconfig.c:833
 msgid "BGR"
 msgstr "BGR (Mavi-Yeşil-Kırmızı)"
 
-#: lib/fontconfig/font-manager-fontconfig.c:866
+#: lib/fontconfig/font-manager-fontconfig.c:835
 msgid "VRGB"
 msgstr "VRGB (Dikey Kırmızı-Yeşil-Mavi)"
 
-#: lib/fontconfig/font-manager-fontconfig.c:868
+#: lib/fontconfig/font-manager-fontconfig.c:837
 msgid "VBGR"
 msgstr "VBGR (Dikey Mavi-Yeşil-Kırmızı)"
 
-#: lib/fontconfig/font-manager-fontconfig.c:870
-#: lib/fontconfig/font-manager-fontconfig.c:915
-#: lib/fontconfig/font-manager-fontconfig.c:958
+#: lib/fontconfig/font-manager-fontconfig.c:839
+#: lib/fontconfig/font-manager-fontconfig.c:884
+#: lib/fontconfig/font-manager-fontconfig.c:927
 #: src/font-manager/Controls.vala:133
 #: src/font-manager/preferences/Desktop.vala:234
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "None"
 msgstr "Hiçbiri"
 
-#: lib/fontconfig/font-manager-fontconfig.c:909
+#: lib/fontconfig/font-manager-fontconfig.c:878
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Slight"
 msgstr "Hafif"
 
-#: lib/fontconfig/font-manager-fontconfig.c:913
+#: lib/fontconfig/font-manager-fontconfig.c:882
 #: src/font-manager/preferences/Desktop.vala:236
 msgid "Full"
 msgstr "Tam"
 
-#: lib/fontconfig/font-manager-fontconfig.c:952
+#: lib/fontconfig/font-manager-fontconfig.c:921
 msgid "Default"
 msgstr "Varsayılan"
 
-#: lib/fontconfig/font-manager-fontconfig.c:956
+#: lib/fontconfig/font-manager-fontconfig.c:925
 msgid "Legacy"
 msgstr "Eski"
 
@@ -369,7 +369,7 @@ msgid "Right Aligned"
 msgstr "Sağa Hizalı"
 
 #: lib/gtk/font-manager-preview-controls.c:349
-#: src/font-manager/ui/font-manager-browse-pane.ui:177
+#: src/font-manager/ui/font-manager-browse-pane.ui:168
 msgid "Edit preview text"
 msgstr "Önizleme yazısını düzenle"
 
@@ -398,16 +398,16 @@ msgid "Properties"
 msgstr "Özellikler"
 
 #: lib/gtk/font-manager-preview-pane.c:51
-#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:267
+#: lib/gtk/font-manager-preview-pane.c:584 src/font-manager/Categories.vala:266
 msgid "License"
 msgstr "Lisans"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:332
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:331
 #: src/font-manager/web/google/WebFont.vala:178
 msgid "Regular"
 msgstr "Düz"
 
-#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:327
+#: lib/gtk/font-manager-preview-pane.c:450 src/font-manager/Categories.vala:326
 msgid "Normal"
 msgstr "Normal"
 
@@ -424,27 +424,26 @@ msgid "Family"
 msgstr "Aile"
 
 #: lib/gtk/font-manager-properties-page.c:57
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Style"
 msgstr "Tarz"
 
 #: lib/gtk/font-manager-properties-page.c:58
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:259
 msgid "Width"
 msgstr "Genişlik"
 
 #: lib/gtk/font-manager-properties-page.c:59
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:261
 msgid "Slant"
 msgstr "Eğim"
 
 #: lib/gtk/font-manager-properties-page.c:60
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:260
 msgid "Weight"
 msgstr "Ağırlık"
 
 #: lib/gtk/font-manager-properties-page.c:61
-#: src/font-manager/Categories.vala:263
+#: src/font-manager/Categories.vala:262
 msgid "Spacing"
 msgstr "Aralık"
 
@@ -454,7 +453,7 @@ msgstr "Sürüm"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/gtk/font-manager-properties-page.c:64
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:268
 msgid "Vendor"
 msgstr "Sağlayıcı"
 
@@ -467,7 +466,7 @@ msgstr "Dosya Türü"
 msgid "Filesize"
 msgstr "Dosya Boyutu"
 
-#: lib/gtk/unicode/unicode-character-map.c:829
+#: lib/gtk/unicode/unicode-character-map.c:850
 msgid "Copy"
 msgstr "Kopyala"
 
@@ -749,85 +748,85 @@ msgstr ""
 msgid "Designed by"
 msgstr ""
 
-#: src/font-manager/Categories.vala:260
+#: src/font-manager/Categories.vala:259
 msgid "Grouped by font width"
 msgstr "Yazı tipi genişliğine göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:261
+#: src/font-manager/Categories.vala:260
 msgid "Grouped by font weight"
 msgstr "Yazı tipi ağırlığına göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:262
+#: src/font-manager/Categories.vala:261
 msgid "Grouped by font angle"
 msgstr "Yazı tipi açısına göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:263
+#: src/font-manager/Categories.vala:262
 msgid "Grouped by font spacing"
 msgstr "Yazı tipi aralığına göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:267
+#: src/font-manager/Categories.vala:266
 msgid "Grouped by license type"
 msgstr "Lisans türüne göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:269
+#: src/font-manager/Categories.vala:268
 msgid "Grouped by vendor"
 msgstr "Sağlayıcıya göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:270
+#: src/font-manager/Categories.vala:269
 msgid "Filetype"
 msgstr "Dosya Türü"
 
-#: src/font-manager/Categories.vala:270
+#: src/font-manager/Categories.vala:269
 msgid "Grouped by filetype"
 msgstr "Dosya türüne göre gruplandırılmış"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:274
 msgid "All"
 msgstr "Tümü"
 
-#: src/font-manager/Categories.vala:275
+#: src/font-manager/Categories.vala:274
 msgid "All Fonts"
 msgstr "Tüm Yazı Tipleri"
 
-#: src/font-manager/Categories.vala:276
+#: src/font-manager/Categories.vala:275
 msgid "System"
 msgstr "Sistem"
 
-#: src/font-manager/Categories.vala:276
+#: src/font-manager/Categories.vala:275
 msgid "Fonts available to all users"
 msgstr "Tüm kullanıcılar için kullanılabilir yazı tipleri"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:298
 msgid "Family Kind"
 msgstr "Aile Türü"
 
-#: src/font-manager/Categories.vala:299
+#: src/font-manager/Categories.vala:298
 msgid "Only fonts which include Panose information will be grouped here."
 msgstr ""
 "Burada yalnızca Pano bilgilerini içeren yazı tipleri gruplandırılacaktır."
 
-#: src/font-manager/Categories.vala:300
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
+#: src/font-manager/Categories.vala:299
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:262
 msgid "Any"
 msgstr "Herhangi"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "No Fit"
 msgstr "Sığdırma Yok"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Text and Display"
 msgstr "Metin ve Görüntü"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Script"
 msgstr "Komut Dosyası"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Decorative"
 msgstr "Dekoratif"
 
-#: src/font-manager/Categories.vala:300
+#: src/font-manager/Categories.vala:299
 msgid "Pictorial"
 msgstr "Resimsel"
 
@@ -835,51 +834,51 @@ msgstr "Resimsel"
 msgid "Enter Collection Name"
 msgstr "Koleksiyon Adını Girin"
 
-#: src/font-manager/Collections.vala:341
+#: src/font-manager/Collections.vala:346
 msgid "Copy to…"
 msgstr "Şuraya kopyala…"
 
-#: src/font-manager/Collections.vala:342
+#: src/font-manager/Collections.vala:347
 msgid "Compress…"
 msgstr "Sıkıştır…"
 
-#: src/font-manager/Collections.vala:343
+#: src/font-manager/Collections.vala:348
 msgid "Rename…"
 msgstr "Yeniden adlandır…"
 
-#: src/font-manager/Collections.vala:388
+#: src/font-manager/Collections.vala:405
 msgid "Archive created successfully."
 msgstr ""
 
-#: src/font-manager/Collections.vala:389
+#: src/font-manager/Collections.vala:406
 msgid "The resulting file can be found in your home directory."
 msgstr ""
 
-#: src/font-manager/Collections.vala:391
+#: src/font-manager/Collections.vala:408
 msgid "Error exporting collection"
 msgstr ""
 
-#: src/font-manager/Collections.vala:392
+#: src/font-manager/Collections.vala:409
 msgid ""
 "Start the application from a terminal and try again for more information"
 msgstr ""
 
-#: src/font-manager/Collections.vala:412
+#: src/font-manager/Collections.vala:430
 #, fuzzy
 #| msgid "Remove selected collection"
 msgid "Creating archive from selected collection."
 msgstr "Seçili koleksiyonu kaldır"
 
-#: src/font-manager/Collections.vala:413
+#: src/font-manager/Collections.vala:431
 msgid "This may take some time for large collections…"
 msgstr ""
 
-#: src/font-manager/Compare.vala:338
+#: src/font-manager/Compare.vala:336
 msgid "Saved Comparison"
 msgstr "Kaydedilmiş Karşılaştırma"
 
 #. Translators : Please preserve the newline character somewhere in the middle of the string
-#: src/font-manager/Compare.vala:374
+#: src/font-manager/Compare.vala:372
 msgid ""
 "Save the current comparison\n"
 "by clicking the + button"
@@ -968,62 +967,50 @@ msgstr "Dosya Türü"
 
 #: src/font-manager/Dialogs.vala:70
 #, fuzzy
-#| msgid "New Collection"
-msgid "TrueType Collection"
-msgstr "Yeni Koleksiyon"
-
-#: src/font-manager/Dialogs.vala:72
-#, fuzzy
 #| msgid "FileType"
 msgid "OpenType"
 msgstr "Dosya Türü"
 
-#: src/font-manager/Dialogs.vala:74
-#, fuzzy
-#| msgid "FileType"
-msgid "OpenType Bitmap"
-msgstr "Dosya Türü"
-
-#: src/font-manager/Dialogs.vala:77
+#: src/font-manager/Dialogs.vala:73
 msgid "Archive Files"
 msgstr ""
 
-#: src/font-manager/Dialogs.vala:85
+#: src/font-manager/Dialogs.vala:81
 msgid "Select Files to Install"
 msgstr "Kurulacak Dosyaları Seçin"
 
-#: src/font-manager/Dialogs.vala:95
+#: src/font-manager/Dialogs.vala:91
 msgid "Select Source Directories"
 msgstr "Kaynak Dizinleri Seçin"
 
-#: src/font-manager/Dialogs.vala:129
+#: src/font-manager/Dialogs.vala:125
 msgid "Font Configuration"
 msgstr "Yazı Tipi Yapılandırması"
 
-#: src/font-manager/Dialogs.vala:130
+#: src/font-manager/Dialogs.vala:126
 msgid "Font Collections"
 msgstr "Yazı Tipi Koleksiyonları"
 
-#: src/font-manager/Dialogs.vala:131
+#: src/font-manager/Dialogs.vala:127
 #: src/font-manager/preferences/UserSources.vala:156
 msgid "Font Sources"
 msgstr "Yazı Tipi Kaynakları"
 
-#: src/font-manager/Dialogs.vala:132
+#: src/font-manager/Dialogs.vala:128
 msgid "Installed Fonts"
 msgstr "Yüklü Yazı Tipleri"
 
-#: src/font-manager/Dialogs.vala:133
+#: src/font-manager/Dialogs.vala:129
 msgid "Custom Actions"
 msgstr "Özel Eylemler"
 
-#: src/font-manager/Dialogs.vala:389
+#: src/font-manager/Dialogs.vala:385
 msgid "Fonts installed in your home directory will appear here."
 msgstr "Ev dizinine yüklenmiş yazı tipleri burada görünecek."
 
 #. FontList.vala
 #. *
-#. * Copyright (C) 2020-2026 Jerry Casiano
+#. * Copyright (C) 2020-2025 Jerry Casiano
 #. *
 #. * This program is free software: you can redistribute it and/or modify
 #. * it under the terms of the GNU General Public License as published by
@@ -1718,7 +1705,7 @@ msgstr "Kapsam"
 
 #: src/font-manager/OrthographyList.vala:137
 #: src/font-manager/filters/LanguageFilter.vala:55
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:362
 msgid "Supported Orthographies"
 msgstr "Desteklenen Yazımlar"
 
@@ -1756,7 +1743,7 @@ msgstr "Seçili takma adı kaldır"
 msgid "Edit selected item"
 msgstr "%i seçili öge"
 
-#: src/font-manager/Utils.vala:325
+#: src/font-manager/Utils.vala:295
 msgid "Copying files…"
 msgstr "Dosyalar kopyalanıyor…"
 
@@ -1944,7 +1931,7 @@ msgid "Substitutions"
 msgstr "Değişimler"
 
 #: src/font-manager/preferences/Preferences.vala:50
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:151
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:150
 msgid "Display"
 msgstr "Görünüm"
 
@@ -1997,15 +1984,15 @@ msgstr "Düzgünleştirme Tarzı"
 msgid "Use Embedded Bitmaps"
 msgstr "Gömülü Bit Eşlemleri Kullan"
 
-#: src/font-manager/preferences/Substitutions.vala:151
+#: src/font-manager/preferences/Substitutions.vala:153
 msgid "Font Substitutions"
 msgstr "Yazı Tipi Değişimleri"
 
-#: src/font-manager/preferences/Substitutions.vala:152
+#: src/font-manager/preferences/Substitutions.vala:154
 msgid "Easily substitute one font family for another."
 msgstr "Bir yazı tipi ailesini diğeriyle kolayca değiştirin."
 
-#: src/font-manager/preferences/Substitutions.vala:153
+#: src/font-manager/preferences/Substitutions.vala:155
 msgid "To add a new substitute click the add button in the toolbar."
 msgstr "Yeni bir yedek eklemek için araç çubuğundaki ekle düğmesini tıklayın."
 
@@ -2035,12 +2022,12 @@ msgid "Custom context menu entries"
 msgstr "Özel bağlam menüsü girdileri"
 
 #: src/font-manager/preferences/UserInterface.vala:78
-#: src/font-viewer/MainWindow.vala:339
+#: src/font-viewer/MainWindow.vala:337
 msgid "Selected setting requires restart to apply"
 msgstr ""
 
 #: src/font-manager/preferences/UserInterface.vala:79
-#: src/font-viewer/MainWindow.vala:340
+#: src/font-viewer/MainWindow.vala:338
 #, fuzzy
 #| msgid ""
 #| "CSD enabled. Change will take effect next time the application is started."
@@ -2067,12 +2054,12 @@ msgstr "Animasyonları Etkinleştir"
 
 #. The added margins here are due to PreviewColors widget alignment issues
 #: src/font-manager/preferences/UserInterface.vala:98
-#: src/font-viewer/MainWindow.vala:355
+#: src/font-viewer/MainWindow.vala:353
 msgid "Prefer Dark Theme"
 msgstr "Koyu Temayı Tercih Et"
 
 #: src/font-manager/preferences/UserInterface.vala:100
-#: src/font-viewer/MainWindow.vala:360
+#: src/font-viewer/MainWindow.vala:358
 msgid "Use Adwaita Stylesheet"
 msgstr ""
 
@@ -2089,19 +2076,19 @@ msgid "Titlebar Button Style"
 msgstr "Başlık Çubuğu Düğme Tarzı"
 
 #: src/font-manager/preferences/UserInterface.vala:107
-#: src/font-viewer/MainWindow.vala:378
+#: src/font-viewer/MainWindow.vala:376
 msgid "Display line size in Waterfall Preview"
 msgstr "Şelale ön izlemesinde satır boyutunu görüntüle"
 
 #: src/font-manager/preferences/UserInterface.vala:112
-#: src/font-viewer/MainWindow.vala:373
+#: src/font-viewer/MainWindow.vala:371
 #, fuzzy
 #| msgid "Waterfall Preview Size Settings"
 msgid "Waterfall Line Spacing"
 msgstr "Şelale Ön İzlemesi Boyutu Ayarları"
 
 #: src/font-manager/preferences/UserInterface.vala:114
-#: src/font-viewer/MainWindow.vala:374
+#: src/font-viewer/MainWindow.vala:372
 msgid "Padding in pixels to insert above and below rows"
 msgstr ""
 
@@ -2141,37 +2128,37 @@ msgstr ""
 "Yeni bir kaynak eklemek için bir klasörü bu alana sürüklemeniz veya araç "
 "çubuğundaki ekle düğmesini tıklamanız yeterlidir."
 
-#: src/font-manager/web/google/GoogleFonts.vala:159
+#: src/font-manager/web/google/GoogleFonts.vala:156
 msgid "Network Access Disabled"
 msgstr ""
 
-#: src/font-manager/web/google/GoogleFonts.vala:160
+#: src/font-manager/web/google/GoogleFonts.vala:157
 msgid "Contact your system administrator to request access."
 msgstr ""
 
-#: src/font-manager/web/google/GoogleFonts.vala:163
+#: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Network Offline"
 msgstr "Ağ Çevrimdışı"
 
 #. Translators : Avoid translating "Google Fonts" in this message, if possible
-#: src/font-manager/web/google/GoogleFonts.vala:165
+#: src/font-manager/web/google/GoogleFonts.vala:162
 msgid ""
 "An active internet connection is required to access the Google Fonts catalog"
 msgstr ""
 "Google Fonts kataloğuna erişmek için etkin bir internet bağlantısı gereklidir"
 
-#: src/font-manager/web/google/GoogleFonts.vala:175
+#: src/font-manager/web/google/GoogleFonts.vala:172
 msgid "Client Error"
 msgstr "İstemci Hatası"
 
-#: src/font-manager/web/google/GoogleFonts.vala:176
+#: src/font-manager/web/google/GoogleFonts.vala:173
 msgid ""
 "Try restarting the application. If the issue persists, please file a bug."
 msgstr ""
 "Uygulamayı yeniden başlatmayı deneyin. Sorun devam ederse, lütfen hatayı "
 "bildirin."
 
-#: src/font-manager/web/google/GoogleFonts.vala:179
+#: src/font-manager/web/google/GoogleFonts.vala:176
 msgid "Server Error"
 msgstr "Sunucu Hatası"
 
@@ -2592,13 +2579,13 @@ msgstr "Fazla Kalın"
 msgid "Black"
 msgstr "Çok Kalın"
 
-#: src/font-viewer/MainWindow.vala:281
+#: src/font-viewer/MainWindow.vala:279
 #, fuzzy
 #| msgid "System"
 msgid "System Font"
 msgstr "Sistem"
 
-#: src/font-viewer/MainWindow.vala:283
+#: src/font-viewer/MainWindow.vala:281
 msgid ""
 "Selected font file is either installed in a system directory or is not "
 "writable by the current user.\n"
@@ -2609,28 +2596,28 @@ msgid ""
 "to disable it."
 msgstr ""
 
-#: src/font-viewer/MainWindow.vala:286
+#: src/font-viewer/MainWindow.vala:284
 msgid "Newer version already installed"
 msgstr "Daha yeni sürüm zaten yüklü"
 
-#: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
+#: src/font-viewer/MainWindow.vala:286 src/font-viewer/MainWindow.vala:291
 msgid "Click to overwrite"
 msgstr ""
 
-#: src/font-viewer/MainWindow.vala:291
+#: src/font-viewer/MainWindow.vala:289
 msgid "Update Font"
 msgstr "Yazı Tipini Güncelle"
 
-#: src/font-viewer/MainWindow.vala:296
+#: src/font-viewer/MainWindow.vala:294
 msgid "Remove Font"
 msgstr "Yazı Tipini Kaldır"
 
-#: src/font-viewer/MainWindow.vala:300
+#: src/font-viewer/MainWindow.vala:298
 #: src/font-viewer/font-viewer-main-window.ui:109
 msgid "Install Font"
 msgstr "Yazı Tipini Yükle"
 
-#: src/font-viewer/MainWindow.vala:367
+#: src/font-viewer/MainWindow.vala:365
 msgid "Preview Area Colors"
 msgstr ""
 
@@ -2728,10 +2715,6 @@ msgid "Toggle search entry"
 msgstr ""
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
-msgid "Filter font families"
-msgstr ""
-
-#: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
 msgstr ""
 
@@ -2832,7 +2815,7 @@ msgid "Smart Collections"
 msgstr "Yazı Tipi Koleksiyonları"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:50
 msgid "Sort Order"
 msgstr "Sıralama Düzeni"
 
@@ -2888,39 +2871,39 @@ msgstr "En yeni"
 msgid "Most Popular"
 msgstr "En Popüler"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:42
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:41
 msgid "Trending"
 msgstr "Trendler"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:117
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:116
 msgid "Serif"
 msgstr "Serif"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:134
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:133
 msgid "Sans Serif"
 msgstr "Sans Serif"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:168
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:167
 msgid "Handwriting"
 msgstr "El yazısı"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:199
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:198
 msgid "Category"
 msgstr "Kategori"
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:272
 msgid "4+"
 msgstr ""
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:282
 msgid "8+"
 msgstr ""
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:292
 msgid "12+"
 msgstr ""
 
-#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
+#: src/font-manager/web/google/ui/google-fonts-sidebar.ui:305
 msgid "Variations"
 msgstr "Varyasyonlar"
 

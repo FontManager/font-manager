@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/ja/>\n"
-"Language: ja/ja\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -37,9 +37,8 @@ msgstr "カテゴリー"
 msgid ""
 "<app>Font Manager</app> automatically categorizes your fonts based on "
 "various properties."
-msgstr ""
-"<app>フォントマネージャー</app> は、様々なプロパティに基づきフォントを自動的"
-"に分類します。"
+msgstr "<app>フォントマネージャー</app> "
+"は、様々なプロパティに基づきフォントを自動的に分類します。"
 
 #. (itstool) path: item/title
 #: C/font-manager-categories.page:19
@@ -81,9 +80,8 @@ msgstr "フォントファミリーの種類"
 msgid ""
 "Sorted by Family Kind — Requires Panose information to be present in font "
 "metadata."
-msgstr ""
-"フォントファミリーの種類で並べ替え — フォントのメタデータ内にPanose（パノー"
-"ス）情報が存在する必要があります。"
+msgstr "フォントファミリーの種類で並べ替え — "
+"フォントのメタデータ内にPanose（パノース）情報が存在する必要があります。"
 
 #. (itstool) path: item/title
 #: C/font-manager-categories.page:43
@@ -135,9 +133,8 @@ msgstr "ライセンス"
 msgid ""
 "Sorted by font license — Requires license information to be present in font "
 "metadata."
-msgstr ""
-"フォントのライセンスで並べ替え — フォントのメタデータ内にライセンス情報が存在"
-"する必要があります。"
+msgstr "フォントのライセンスで並べ替え — "
+"フォントのメタデータ内にライセンス情報が存在する必要があります。"
 
 #. (itstool) path: item/title
 #: C/font-manager-categories.page:73
@@ -149,9 +146,8 @@ msgstr "作成元"
 msgid ""
 "Sorted by font vendor — Requires vendor information to be present in font "
 "metadata."
-msgstr ""
-"フォントの作成元で並べ替え — フォントのメタデータ内に作成元（Vendor）情報が存"
-"在する必要があります。"
+msgstr "フォントの作成元で並べ替え — "
+"フォントのメタデータ内に作成元（Vendor）情報が存在する必要があります。"
 
 #. (itstool) path: item/title
 #: C/font-manager-categories.page:79
@@ -196,10 +192,9 @@ msgstr "文字一覧"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Characters\"."
-msgstr ""
-"「管理」モードの間は、プレビュー画面に「収録文字」（Characters）というラベル"
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
+"\"."
+msgstr "「管理」モードの間は、プレビュー画面に「収録文字」（Characters）というラベル"
 "の付いたタブが含まれます。"
 
 #. (itstool) path: page/p
@@ -207,8 +202,7 @@ msgstr ""
 msgid ""
 "Selecting this tab allows viewing all glyphs contained in the currently "
 "selected font."
-msgstr ""
-"このタブを選択すると、現在選択されているフォントに含まれるすべてのグリフ（字"
+msgstr "このタブを選択すると、現在選択されているフォントに含まれるすべてのグリフ（字"
 "体）を表示できます。"
 
 #. (itstool) path: figure/title
@@ -246,9 +240,8 @@ msgstr "コレクション"
 #. (itstool) path: page/p
 #: C/font-manager-collections.page:12
 msgid "<app>Font Manager</app> allows you to define your own collections."
-msgstr ""
-"<app>フォントマネージャー</app> を使用すると、独自のコレクションを定義できま"
-"す。"
+msgstr "<app>フォントマネージャー</app> "
+"を使用すると、独自のコレクションを定義できます。"
 
 #. (itstool) path: page/p
 #: C/font-manager-collections.page:17
@@ -257,9 +250,9 @@ msgid ""
 "Collections allow you to organize your fonts in a way that makes sense to "
 "you and also make it easier to enable or disable many families at once."
 msgstr ""
-"コレクションを使用すると、自分にとって理にかなった方法でフォントを整理した"
-"り、一度に多くのフォントファミリーを簡単に有効または無効にしたりすることがで"
-"きます。"
+"コレクションを使用すると、自分にとって理にかなった方法でフォントを整理したり"
+"、一度に多くのフォントファミリーを簡単に有効または無効にしたりすることができ"
+"ます。"
 
 #. (itstool) path: note/p
 #: C/font-manager-collections.page:24
@@ -309,8 +302,7 @@ msgstr "新しいコレクションの名前を入力してください"
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:51
 msgid "Add fonts by dragging them from the font list to your new collection."
-msgstr ""
-"フォントの一覧から新しいコレクションにドラッグして、フォントを追加します。"
+msgstr "フォントの一覧から新しいコレクションにドラッグして、フォントを追加します。"
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:59
@@ -418,9 +410,8 @@ msgstr "アクティベーション"
 #: C/font-manager-font-activation.page:13
 msgid ""
 "<app>Font Manager</app> allows you to activate and de-activate font families."
-msgstr ""
-"<app>フォントマネージャー</app> では、フォントファミリーの有効化および無効化"
-"を行うことができます。"
+msgstr "<app>フォントマネージャー</app> "
+"では、フォントファミリーの有効化および無効化を行うことができます。"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-activation.page:18
@@ -452,8 +443,8 @@ msgid ""
 "<gui style=\"button\">Enter</gui> to toggle the selected font."
 msgstr ""
 "ダブルクリックをするか、<gui style=\"button\">Space</gui> を押すか、<gui "
-"style=\"button\">Enter</gui> を押して、選択したフォントを切り替えることもでき"
-"ます。"
+"style=\"button\">Enter</gui> "
+"を押して、選択したフォントを切り替えることもできます。"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:51
@@ -505,8 +496,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
-"ウィンドウ上部の<gui style=\"button\"> <media type=\"image\" src=\"media/"
-"list-add-symbolic.svg\"/> </gui>をクリックします"
+"ウィンドウ上部の<gui style=\"button\"> <media type=\"image\" src=\"media"
+"/list-add-symbolic.svg\"/> </gui>をクリックします"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:31
@@ -522,8 +513,7 @@ msgstr ""
 msgid ""
 "Drag and drop is also supported. Simply drag files onto the font list to "
 "install them."
-msgstr ""
-"ドラッグ＆ドロップにも対応しています。ファイルをフォント一覧にドラッグするだ"
+msgstr "ドラッグ＆ドロップにも対応しています。ファイルをフォント一覧にドラッグするだ"
 "けで、インストールできます。"
 
 #. (itstool) path: note/p
@@ -531,9 +521,8 @@ msgstr ""
 msgid ""
 "You can drag any supported filetype onto the font list. This includes font "
 "files, directories and archives."
-msgstr ""
-"対応している任意のファイル形式をフォント一覧にドラッグできます。これには、"
-"フォントファイル、ディレクトリ、アーカイブが含まれます。"
+msgstr "対応している任意のファイル形式をフォント一覧にドラッグできます。これには、フ"
+"ォントファイル、ディレクトリ、アーカイブが含まれます。"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:51
@@ -543,8 +532,8 @@ msgid ""
 "files."
 msgstr ""
 "<link action=\"install:file-roller\" href=\"https://wiki.gnome.org/Apps/"
-"FileRoller\">アーカイブマネージャ</link>をインストールし、圧縮ファイルのサ"
-"ポートを有効にします。"
+"FileRoller\">アーカイブマネージャ</link>をインストールし、圧縮ファイルのサポ"
+"ートを有効にします。"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
@@ -552,8 +541,7 @@ msgstr ""
 msgid ""
 "<app>Font Manager</app> will reload anytime changes require it. This may "
 "take a moment depending on number of changes."
-msgstr ""
-"<app>フォントマネージャー</app>は、変更が必要なときはいつでもリロードします。"
+msgstr "<app>フォントマネージャー</app>は、変更が必要なときはいつでもリロードします。"
 "変更の数によっては、少し時間がかかる場合があります。"
 
 #. (itstool) path: info/desc
@@ -571,8 +559,7 @@ msgstr "削除"
 msgid ""
 "The only fonts listed in the removal dialog will be those installed in your "
 "default font directory."
-msgstr ""
-"削除ダイアログに表示されるフォントは、デフォルトのフォントディレクトリにイン"
+msgstr "削除ダイアログに表示されるフォントは、デフォルトのフォントディレクトリにイン"
 "ストールされているフォントのみです。"
 
 #. (itstool) path: note/p
@@ -583,9 +570,10 @@ msgid ""
 "Manager</app> does not provide for removal of such files at this time."
 msgstr ""
 "システム全体にインストールされるフォントファイルは、通常、オペレーティングシ"
-"ステムの一部として、パッケージとして、またはシステム管理者によってインストー"
-"ルされます 。 <app>フォントマネージャー</app>は、現時点でオペレーティングシス"
-"テムからのフォントファイルの削除を提供していません。"
+"ステムの一部として、パッケージとして、"
+"またはシステム管理者によってインストールされます 。 <app>フォントマネージャー"
+"</app>は、現時点でオペレーティングシステムからのフォントファイルの削除を提供"
+"していません。"
 
 #. (itstool) path: item/title
 #: C/font-manager-font-removal.page:29
@@ -598,16 +586,15 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
-"ウィンドウ上部の<gui style=\"button\"> <media type=\"image\" src=\"media/"
-"list-remove-symbolic.svg\"/> </gui>をクリックします"
+"ウィンドウ上部の<gui style=\"button\"> <media type=\"image\" src=\"media"
+"/list-remove-symbolic.svg\"/> </gui>をクリックします"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:44
 msgid ""
 "Select the families or individual styles you wish to remove from the list "
 "that is displayed"
-msgstr ""
-"表示されるリストから削除するフォントファミリーまたは個々のスタイルを選択する"
+msgstr "表示されるリストから削除するフォントファミリーまたは個々のスタイルを選択する"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:50
@@ -619,8 +606,7 @@ msgstr "<gui style=\"button\">削除</gui>をクリック"
 msgid ""
 "<app>Font Manager</app> organizes and stores installed fonts in the default "
 "user font directory."
-msgstr ""
-"<app>フォントマネージャー</app>は、インストールされたフォントを整理し、デフォ"
+msgstr "<app>フォントマネージャー</app>は、インストールされたフォントを整理し、デフォ"
 "ルトのユーザフォントディレクトリに保存します。"
 
 #. (itstool) path: note/p
@@ -637,8 +623,7 @@ msgstr ""
 msgid ""
 "Files are permanently deleted. Before removing any fonts ensure you have "
 "backups if there is a chance you may need them again."
-msgstr ""
-"ファイルは完全に削除されます。フォントを削除する前に、再び必要になる可能性が"
+msgstr "ファイルは完全に削除されます。フォントを削除する前に、再び必要になる可能性が"
 "ある場合は、バックアップがあることを確認してください。"
 
 #. (itstool) path: info/desc
@@ -658,8 +643,8 @@ msgid ""
 "font files. Added directories are scanned recursively."
 msgstr ""
 "<app>フォントマネージャー</app>では、フォントファイルをスキャンするディレクト"
-"リを追加または削除できます。追加されたディレクトリは再帰的にスキャンされま"
-"す。"
+"リを追加または削除できます。追加されたディレクトリは再帰的にスキャンされます"
+"。"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:17
@@ -667,8 +652,7 @@ msgstr ""
 msgid ""
 "This allows keeping font files somewhere other than your home directory or "
 "temporarily \"installing\" a directory of fonts."
-msgstr ""
-"これにより、フォントファイルをホームディレクトリ以外の場所に保持したり、フォ"
+msgstr "これにより、フォントファイルをホームディレクトリ以外の場所に保持したり、フォ"
 "ントのディレクトリを一時的に「インストール」したりできます。"
 
 #. (itstool) path: page/p
@@ -751,9 +735,9 @@ msgstr ""
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
-"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
+"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
+"\"/> </gui> at the top of the window."
 msgstr ""
 
 #. (itstool) path: item/p
@@ -948,8 +932,8 @@ msgstr ""
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Properties\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
+"\"."
 msgstr ""
 
 #. (itstool) path: page/p

@@ -10,7 +10,7 @@ msgstr ""
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/hr/>\n"
-"Language: hr/hr\n"
+"Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -196,8 +196,8 @@ msgstr "Tablica znakova"
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:13
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Characters\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
+"\"."
 msgstr ""
 "U modusu „Upravljaj”, pregledna ploča sadrži registar „Tablica znakova”."
 
@@ -484,8 +484,8 @@ msgid ""
 "<app>Font Manager</app> supports the most common <link xref=\"supported-"
 "formats\">font formats</link>."
 msgstr ""
-"<app>Font Manager</app> podržava uobičajene <link xref=\"supported-"
-"formats\">font formate</link>."
+"<app>Font Manager</app> podržava uobičajene <link xref=\"supported-formats"
+"\">font formate</link>."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:19 C/font-manager-font-removal.page:32
@@ -535,9 +535,9 @@ msgid ""
 "Apps/FileRoller\">Archive Manager</link>. to enable support for compressed "
 "files."
 msgstr ""
-"Instaliraj <link action=\"install:file-roller\" href=\"https://"
-"wiki.gnome.org/Apps/FileRoller\">Upravljač arhiva</link> za aktiviranje "
-"podrške za komprimirane datoteke."
+"Instaliraj <link action=\"install:file-roller\" href=\"https://wiki.gnome."
+"org/Apps/FileRoller\">Upravljač arhiva</link> za aktiviranje podrške za "
+"komprimirane datoteke."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
@@ -699,8 +699,8 @@ msgid ""
 "top of the window."
 msgstr ""
 "Otvori dijaloški okvir postavki programa <app>Font Manager</app> pritiskom "
-"gumba <gui> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> u gornjem dijelu prozora."
+"gumba <gui> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
+"\"/> </gui> u gornjem dijelu prozora."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:40 C/font-manager-font-sources.page:72
@@ -750,9 +750,9 @@ msgstr "Za aktiviranje ili deaktiviranje izvora:"
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
 msgid ""
-"Open the <app>Font Manager</app> preferences dialog by clicking <gui "
-"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
-"symbolic.svg\"/> </gui> at the top of the window."
+"Open the <app>Font Manager</app> preferences dialog by clicking <gui style="
+"\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
+"\"/> </gui> at the top of the window."
 msgstr ""
 "Otvori dijaloški okvir postavki programa <app>Font Manager</app> pritiskom "
 "gumba <gui style=\"button\"> <media type=\"image\" src=\"media/preferences-"
@@ -898,8 +898,8 @@ msgid ""
 "For more information about <app>Font Manager</app>, please visit the <link "
 "href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
-"Za daljnje informacije o <app>Font Manageru</app> posjeti <link "
-"href=\"http://fontmanager.github.io/\"> web-stranicu </link>"
+"Za daljnje informacije o <app>Font Manageru</app> posjeti <link href="
+"\"http://fontmanager.github.io/\"> web-stranicu </link>"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
@@ -971,8 +971,8 @@ msgstr "Metapodaci"
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
 msgid ""
-"While in \"Manage\" mode the preview pane contains a tab labeled "
-"\"Properties\"."
+"While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
+"\"."
 msgstr "U modusu „Upravljaj”, pregledna ploča sadrži registar „Svojstva”."
 
 #. (itstool) path: page/p
