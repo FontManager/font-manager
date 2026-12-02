@@ -1,6 +1,6 @@
 /* Desktop.vala
  *
- * Copyright (C) 2009-2025 Jerry Casiano
+ * Copyright (C) 2009-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -223,7 +223,7 @@ namespace FontManager {
                                                     setting.key, null);
                     }
                 } else if (setting.type == "double") {
-                    var control = new Gtk.SpinButton.with_range(0.5, 3.0, 0.1);
+                    var control = new Gtk.SpinButton.with_range(0.50, 3.00, 0.01);
                     widget = new PreferenceRow(dgettext(null, setting.name), null, null, control);
                     interface_settings.bind(setting.key, control, "value", SettingsBindFlags.DEFAULT);
                 } else if (setting.type == "int") {
