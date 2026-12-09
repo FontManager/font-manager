@@ -1,6 +1,6 @@
 /* Sidebar.vala
  *
- * Copyright (C) 2020-2025 Jerry Casiano
+ * Copyright (C) 2020-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -67,6 +67,8 @@ namespace FontManager.GoogleFonts {
             categories = new StringSet();
             language_support = new StringSet();
             foreach (var lang in Languages) {
+                if (lang.name in InvalidSubsets)
+                    continue;
                 var label = dgettext(null, lang.label);
                 var check = new Gtk.CheckButton.with_label(label) {
                     can_focus = false,

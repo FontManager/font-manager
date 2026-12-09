@@ -75,12 +75,10 @@ namespace FontManager {
             bool prefer_dark = settings.get_boolean("prefer-dark-theme");
             var default_light_bg = Gdk.RGBA();
             var default_light_fg = Gdk.RGBA();
-            var default_dark_bg = Gdk.RGBA();
-            var default_dark_fg = Gdk.RGBA();
             default_light_bg.parse("white");
             default_light_fg.parse("black");
-            default_dark_bg.parse("black");
-            default_dark_fg.parse("white");
+            var default_dark_bg = default_light_fg;
+            var default_dark_fg = default_light_bg;
             if (prefer_dark) {
                 if (foreground_color.equal(default_light_fg) && background_color.equal(default_light_bg)) {
                     foreground_color = default_dark_fg;
@@ -167,4 +165,5 @@ namespace FontManager {
     }
 
 }
+
 

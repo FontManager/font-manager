@@ -15,7 +15,7 @@
 
 Name:       font-manager
 Version:    %{MajorVersion}.%{MinorVersion}.%{PatchVersion}.%{build_timestamp}
-Release:    6
+Release:    7
 Summary:    A simple font management application for Gtk+ Desktop Environments
 License:    GPL-3.0-or-later
 Url:        http://fontmanager.github.io/

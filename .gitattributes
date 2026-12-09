@@ -16,11 +16,4 @@ lib/data/orthographies/* linguist-generated
 help/* linguist-documentation
 
 # Don't include generated Unicode info files
-lib/data/ucd/unicode-blocks.h linguist-generated
-lib/data/ucd/unicode-categories.h linguist-generated
-lib/data/ucd/unicode-names.h linguist-generated
-lib/data/ucd/unicode-nameslist.h linguist-generated
-lib/data/ucd/unicode-scripts.h linguist-generated
-lib/data/ucd/unicode-unihan.h linguist-generated
-lib/data/ucd/unicode-versions.h linguist-generated
-
+lib/data/ucd/* linguist-generated
