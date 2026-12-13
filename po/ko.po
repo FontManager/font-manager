@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: font-manager 0.8.8\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
 "POT-Creation-Date: 2026-11-03 16:44-0500\n"
-"PO-Revision-Date: 2026-10-26 00:51+0000\n"
+"PO-Revision-Date: 2026-12-13 09:15+0000\n"
 "Last-Translator: justcontributor <kty5663@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/font-manager/font-"
 "manager/ko/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
@@ -668,24 +668,6 @@ msgid "Show line size"
 msgstr "선 크기 표시"
 
 #: src/font-manager/Application.vala:5
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "    This program is free software: you can redistribute it and/or modify\n"
-#| "    it under the terms of the GNU General Public License as published by\n"
-#| "    the Free Software Foundation, either version 3 of the License, or\n"
-#| "    (at your option) any later version.\n"
-#| "\n"
-#| "    This program is distributed in the hope that it will be useful,\n"
-#| "    but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
-#| "    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
-#| "    GNU General Public License for more details.\n"
-#| "\n"
-#| "    You should have received a copy of the GNU General Public License\n"
-#| "    along with this program.\n"
-#| "\n"
-#| "    If not, see <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
-#| "    "
 msgid ""
 "\n"
 "    This program is free software: you can redistribute it and/or modify\n"
@@ -704,18 +686,21 @@ msgid ""
 "    If not, see <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
 msgstr ""
 "\n"
-"    이 프로그램은 자유 소프트웨어입니다. 자유 소프트웨어 재단이 발행한 GNU 일"
-"반 공중 사용 허가서의 조건에 따라 라이센스 버전 3 또는 (선택 사항에 따라) 이"
-"후 버전으로 재배포 및/또는 수정할 수 있습니다.\n"
+"    이 프로그램은 자유 소프트웨어입니다. 자유 소프트웨어 재단이 발행한\n"
+"    GNU 일반 공중 사용 허가서의 조건에 따라 라이센스 버전 3 또는\n"
+"    (선택 사항에 따라) 이후 버전으로 재배포 및/또는\n"
+"    수정할 수 있습니다.\n"
 "\n"
-"이 프로그램은 유용할 것이라는 기대 하에 배포되지만, 어떤 보증도 없이, 심지어 "
-"상품성이나 특정 목적에 대한 적합성에 대한 묵시적인 보증도 없이 배포됩니다. 자"
-"세한 내용은 GNU General Public License를 참조하십시오.\n"
+"    이 프로그램은 유용할 것이라는 기대 하에 배포되지만,\n"
+"    어떤 보증도 없이, 심지어 상품성이나 특정 목적에 대한\n"
+"    적합성에 대한 묵시적인 보증도 없이 배포됩니다.\n"
+"    자세한 내용은 GNU General Public License를 참조하십시오.\n"
 "\n"
-"당신은 이 프로그램과 함께 GNU General Public License 사본을 받아야 합니다.\n"
+"    당신은 이 프로그램과 함께 GNU General Public License\n"
+"    사본을 받아야 합니다.\n"
 "\n"
-"그렇지 않은 경우 <http://www.gnu.org/licenses/gpl-3.0.txt>을 참조하십시오.\n"
-"    "
+"    그렇지 않은 경우 <http://www.gnu.org/licenses/gpl-3.0.txt>을 "
+"참조하십시오.\n"
 
 #: src/font-manager/Application.vala:133
 msgid "Installing Font Files…"
@@ -934,7 +919,7 @@ msgstr "뒤로가기"
 
 #: src/font-manager/Dialogs.vala:48 src/font-manager/Dialogs.vala:59
 msgid "_Select"
-msgstr ""
+msgstr "선택(_S)"
 
 #: src/font-manager/Dialogs.vala:49
 msgid "Select Executable"
@@ -949,20 +934,16 @@ msgid "TrueType"
 msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
-#, fuzzy
-#| msgid "New Collection"
 msgid "TrueType Collection"
-msgstr "새 컬렉션"
+msgstr "TrueType 컬렉션"
 
 #: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "OpenType"
 
 #: src/font-manager/Dialogs.vala:74
-#, fuzzy
-#| msgid "OpenType"
 msgid "OpenType Bitmap"
-msgstr "OpenType"
+msgstr "OpenType 비트맵"
 
 #: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
@@ -2069,15 +2050,6 @@ msgid "Padding in pixels to insert above and below rows"
 msgstr "행의 상하단에 삽입할 픽셀 단위의 여백"
 
 #: src/font-manager/preferences/UserSources.vala:145
-#, fuzzy
-#| msgid ""
-#| "Fonts in any folders listed here will be available within the "
-#| "application.\n"
-#| "\n"
-#| "They will not be visible to other applications until the source is "
-#| "actually enabled.\n"
-#| "\n"
-#| "Note that not all environments/applications will honor these settings."
 msgid ""
 "Fonts in any folders listed here will be available within the application.\n"
 "\n"
@@ -2086,9 +2058,7 @@ msgid ""
 msgstr ""
 "여기에 나열된 폴더의 글꼴은 응용프로그램 내에서 사용할 수 있습니다.\n"
 "\n"
-"소스가 실제로 활성화될 때까지 다른 응용프로그램에 표시되지 않습니다.\n"
-"\n"
-"모든 환경/애플리케이션이 이러한 설정을 준수하는 것은 아닙니다."
+"소스가 실제로 활성화될 때까지 다른 응용프로그램에 표시되지 않습니다."
 
 #: src/font-manager/preferences/UserSources.vala:157
 msgid "Easily add or preview fonts without actually installing them."
@@ -2141,10 +2111,8 @@ msgid "Adlam"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:34
-#, fuzzy
-#| msgid "Egyptian Hieroglyphs"
 msgid "Anatolian Hieroglyphs"
-msgstr "이집트 상형문자"
+msgstr "아나톨리아 상형문자"
 
 #: src/font-manager/web/google/LanguageData.vala:37
 msgid "Avestan"
