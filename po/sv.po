@@ -3,13 +3,15 @@
 # Jerry Casiano <JerryCasiano@gmail.com>, 2018. #zanata
 # Jerry Casiano <JerryCasiano@gmail.com>, 2019. #zanata
 # Åke Engelbrektson <eson@svenskasprakfiler.se>, 2021, 2022.
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.7.9\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
 "POT-Creation-Date: 2026-11-03 16:44-0500\n"
-"PO-Revision-Date: 2022-02-11 07:00+0000\n"
-"Last-Translator: Åke Engelbrektson <eson@svenskasprakfiler.se>\n"
+"PO-Revision-Date: 2026-12-21 08:16+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/font-manager/"
 "font-manager/sv/>\n"
 "Language: sv\n"
@@ -17,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.11-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
@@ -119,10 +121,8 @@ msgid "Font Properties"
 msgstr "Teckensnittsegenskaper"
 
 #: lib/common/font-manager-database.c:582 src/font-manager/Application.vala:146
-#, fuzzy
-#| msgid "Updating Database — Fonts"
 msgid "Updating Database…"
-msgstr "Uppdaterar databas — Teckensnitt"
+msgstr "Uppdaterar databasen…"
 
 #. Translators : For context see https://docs.microsoft.com/en-us/typography/opentype/spec/os2#achvendid
 #: lib/common/font-manager-freetype.c:750
@@ -667,30 +667,10 @@ msgid "Maximum Waterfall Preview Point Size"
 msgstr "Största punktstorlek för kaskadliknande förhandsgranskning"
 
 #: src/common/WaterfallSettings.vala:236
-#, fuzzy
-#| msgid "Show in Folder"
 msgid "Show line size"
-msgstr "Visa i mapp"
+msgstr "Visa radhöjd"
 
 #: src/font-manager/Application.vala:5
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "    This program is free software: you can redistribute it and/or modify\n"
-#| "    it under the terms of the GNU General Public License as published by\n"
-#| "    the Free Software Foundation, either version 3 of the License, or\n"
-#| "    (at your option) any later version.\n"
-#| "\n"
-#| "    This program is distributed in the hope that it will be useful,\n"
-#| "    but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
-#| "    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
-#| "    GNU General Public License for more details.\n"
-#| "\n"
-#| "    You should have received a copy of the GNU General Public License\n"
-#| "    along with this program.\n"
-#| "\n"
-#| "    If not, see <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
-#| "    "
 msgid ""
 "\n"
 "    This program is free software: you can redistribute it and/or modify\n"
@@ -709,42 +689,35 @@ msgid ""
 "    If not, see <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
 msgstr ""
 "\n"
-"    Detta program är fri mjukvara! Du kan återdistribuera det och/eller\n"
-"    modifiera det, under villkoren för GNU General Public License som\n"
-"    den publiceras av Free Software Foundation. Antingen version 3 av\n"
-"    licensen, eller valfri senare version.\n"
+"    Det här programmet är fri programvara. Du får vidaredistribuera och "
+"ändra det enligt villkoren i GNU General Public License, som publiceras av "
+"Free Software Foundation, antingen version 3 av licensen eller, om du så "
+"vill, någon senare version.\n"
 "\n"
-"    Programmet distribueras i hopp om att det skall vara användbart,\n"
-"    men UTAN NÅGRA GARANTIER. Utan ens underförstådd garanti om\n"
-"    SÄLJBARHET eller LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL. \n"
-"    See GNU General Public License för mer detaljerad info.\n"
+"    Programmet distribueras i hopp om att det ska vara till nytta, men UTAN "
+"NÅGRA GARANTIER, inte ens underförstådda garantier om SÄLJBARHET eller "
+"LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL. Se GNU General Public License för mer "
+"information.\n"
 "\n"
-"    Du bör ha fått en kopia av GNU General Public License\n"
-"    tillsammans med det här programmet. \n"
-"\n"
-"    Om inte, se <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
-"    "
+"    Du bör ha fått en kopia av GNU General Public License tillsammans med "
+"programmet. Om inte, se <http://www.gnu.org/licenses/gpl-3.0.txt>.\n"
 
 #: src/font-manager/Application.vala:133
-#, fuzzy
-#| msgid "Install Font"
 msgid "Installing Font Files…"
-msgstr "Installera teckensnitt"
+msgstr "Installerar teckensnittsfiler…"
 
 #: src/font-manager/Browse.vala:381
 #: src/font-manager/ui/font-manager-browse-preview.ui:171
-#, fuzzy
-#| msgid "Decorative"
 msgid "Active"
-msgstr "Dekorativ"
+msgstr "Aktiv"
 
 #: src/font-manager/Browse.vala:385
 msgid "Inactive"
-msgstr ""
+msgstr "Inaktiv"
 
 #: src/font-manager/Browse.vala:426
 msgid "Designed by"
-msgstr ""
+msgstr "Formgivet av"
 
 #: src/font-manager/Categories.vala:260
 msgid "Grouped by font width"
@@ -847,30 +820,28 @@ msgstr "Byt namn…"
 
 #: src/font-manager/Collections.vala:388
 msgid "Archive created successfully."
-msgstr ""
+msgstr "Arkivet har skapats."
 
 #: src/font-manager/Collections.vala:389
 msgid "The resulting file can be found in your home directory."
-msgstr ""
+msgstr "Den skapade filen finns i din hemkatalog."
 
 #: src/font-manager/Collections.vala:391
 msgid "Error exporting collection"
-msgstr ""
+msgstr "Det gick inte att exportera samlingen"
 
 #: src/font-manager/Collections.vala:392
 msgid ""
 "Start the application from a terminal and try again for more information"
-msgstr ""
+msgstr "Starta programmet från en terminal och försök igen för mer information"
 
 #: src/font-manager/Collections.vala:412
-#, fuzzy
-#| msgid "Remove selected collection"
 msgid "Creating archive from selected collection."
-msgstr "Ta bort markerad kollektion"
+msgstr "Skapar ett arkiv av den valda samlingen."
 
 #: src/font-manager/Collections.vala:413
 msgid "This may take some time for large collections…"
-msgstr ""
+msgstr "Det kan ta en stund för stora samlingar…"
 
 #: src/font-manager/Compare.vala:338
 msgid "Saved Comparison"
@@ -894,10 +865,8 @@ msgid "Help"
 msgstr "Hjälp"
 
 #: src/font-manager/Controls.vala:82
-#, fuzzy
-#| msgid "Font Manager"
 msgid "About Font Manager"
-msgstr "Font Manager"
+msgstr "Om Font Manager"
 
 #: src/font-manager/Controls.vala:88
 #: src/font-viewer/font-viewer-main-window.ui:97
@@ -926,7 +895,7 @@ msgstr "Namn"
 
 #: src/font-manager/Controls.vala:131
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 #: src/font-manager/Controls.vala:196
 msgid "Grid View"
@@ -953,56 +922,40 @@ msgid "_Select"
 msgstr "_Välj"
 
 #: src/font-manager/Dialogs.vala:49
-#, fuzzy
-#| msgid "Select executable"
 msgid "Select Executable"
-msgstr "Välj körbar"
+msgstr "Välj körbar fil"
 
 #: src/font-manager/Dialogs.vala:60
-#, fuzzy
-#| msgid "Select text color"
 msgid "Select a Directory"
-msgstr "Välj textfärg"
+msgstr "Välj en katalog"
 
 #: src/font-manager/Dialogs.vala:68
-#, fuzzy
-#| msgid "FileType"
 msgid "TrueType"
-msgstr "Filtyp"
+msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
-#, fuzzy
-#| msgid "New Collection"
 msgid "TrueType Collection"
-msgstr "Ny kollektion"
+msgstr "TrueType-samling"
 
 #: src/font-manager/Dialogs.vala:72
-#, fuzzy
-#| msgid "FileType"
 msgid "OpenType"
-msgstr "Filtyp"
+msgstr "OpenType"
 
 #: src/font-manager/Dialogs.vala:74
-#, fuzzy
-#| msgid "FileType"
 msgid "OpenType Bitmap"
-msgstr "Filtyp"
+msgstr "OpenType-bitmapp"
 
 #: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
-msgstr ""
+msgstr "Archive Files"
 
 #: src/font-manager/Dialogs.vala:85
-#, fuzzy
-#| msgid "Select files to install"
 msgid "Select Files to Install"
 msgstr "Välj filer att installera"
 
 #: src/font-manager/Dialogs.vala:95
-#, fuzzy
-#| msgid "Select source folders"
 msgid "Select Source Directories"
-msgstr "Välj källmappar"
+msgstr "Välj källkataloger"
 
 #: src/font-manager/Dialogs.vala:129
 msgid "Font Configuration"
@@ -1121,9 +1074,8 @@ msgid "Compare"
 msgstr "Jämför"
 
 #: src/font-manager/MainWindow.vala:74
-#, fuzzy
 msgid "Google Fonts"
-msgstr "Ta bort teckensnitt"
+msgstr "Google Fonts"
 
 #: src/font-manager/MainWindow.vala:77
 msgid "Manage"
@@ -1732,10 +1684,8 @@ msgid "Supported Orthographies"
 msgstr "Ortografier som stöds"
 
 #: src/font-manager/OrthographyList.vala:200
-#, fuzzy
-#| msgid "No file selected"
 msgid "No items selected"
-msgstr "Ingen fil vald"
+msgstr "Inga objekt valda"
 
 #: src/font-manager/OrthographyList.vala:205
 msgid "Update in progress"
@@ -1744,7 +1694,7 @@ msgstr "Uppdatering pågår"
 #. No error and no results means this font file is likely broken or empty
 #: src/font-manager/OrthographyList.vala:231
 msgid "No valid orthographies for selection"
-msgstr ""
+msgstr "Inga giltiga skriftsystem för urvalet"
 
 #: src/font-manager/Sidebar.vala:57
 msgid "Add new collection"
@@ -1753,17 +1703,12 @@ msgstr "Lägg till ny kollektion"
 #: src/font-manager/Sidebar.vala:61
 #: src/font-manager/ui/font-manager-font-list-controls.ui:32
 #: src/font-manager/ui/font-manager-font-list-view.ui:36
-#, fuzzy
-#| msgid "Remove selected alias"
 msgid "Remove selected item"
-msgstr "Ta bort valda alias"
+msgstr "Ta bort markerat objekt"
 
 #: src/font-manager/Sidebar.vala:67
-#, fuzzy
-#| msgid "%i selected item"
-#| msgid_plural "%i selected items"
 msgid "Edit selected item"
-msgstr "%i markerat objekt"
+msgstr "Redigera markerat objekt"
 
 #: src/font-manager/Utils.vala:325
 msgid "Copying files…"
@@ -1844,14 +1789,13 @@ msgstr ""
 "teckenstorlek."
 
 #: src/font-manager/preferences/Desktop.vala:60
-#, fuzzy
-#| msgid "Rendering"
 msgid "GTK 4 Font Rendering"
-msgstr "Rendering"
+msgstr "Teckensnittsrendering i GTK 4"
 
 #: src/font-manager/preferences/Desktop.vala:61
 msgid "Automatic option allows GTK 4 to disregard hinting settings."
 msgstr ""
+"Alternativet Automatisk låter GTK 4 bortse från inställningarna för hintning."
 
 #: src/font-manager/preferences/Desktop.vala:66
 #: src/font-manager/preferences/Desktop.vala:90
@@ -1865,6 +1809,10 @@ msgid ""
 "Note : Starting with GTK 4 RGBA is no longer used, only None and Grayscale "
 "are valid values. "
 msgstr ""
+"Typ av kantutjämning vid rendering av teckensnitt.\n"
+"\n"
+"Obs! Från GTK 4 används inte längre RGBA. Endast Ingen och Gråskala är "
+"giltiga värden. "
 
 #: src/font-manager/preferences/Desktop.vala:72
 #: src/font-manager/preferences/Desktop.vala:96
@@ -1898,6 +1846,10 @@ msgid ""
 "Note : Starting with GTK 4 RGBA is no longer used, only None and Grayscale "
 "are valid values."
 msgstr ""
+"Typ av kantutjämning vid rendering av teckensnitt.\n"
+"\n"
+"Obs! Från GTK 4 används inte längre RGBA. Endast Ingen och Gråskala är "
+"giltiga värden."
 
 #: src/font-manager/preferences/Desktop.vala:121
 msgid "GNOME desktop settings schema not found"
@@ -1905,19 +1857,19 @@ msgstr "Skrivbordsinställningsschema för GNOME hittades inte"
 
 #: src/font-manager/preferences/Desktop.vala:215
 msgid "Automatic"
-msgstr ""
+msgstr "Automatisk"
 
 #: src/font-manager/preferences/Desktop.vala:215
 msgid "Manual"
-msgstr ""
+msgstr "Manuell"
 
 #: src/font-manager/preferences/Desktop.vala:234
 msgid "Grayscale"
-msgstr ""
+msgstr "Gråskala"
 
 #: src/font-manager/preferences/Desktop.vala:234
 msgid "RGBA"
-msgstr ""
+msgstr "RGBA"
 
 #: src/font-manager/preferences/Desktop.vala:242
 #: src/font-manager/preferences/Display.vala:91
@@ -1962,15 +1914,6 @@ msgid "Rendering"
 msgstr "Rendering"
 
 #: src/font-manager/preferences/Preferences.vala:131
-#, fuzzy
-#| msgid ""
-#| "Select save to generate a fontconfig configuration file from the above "
-#| "settings.\n"
-#| "\n"
-#| "Select discard to remove the configuration file and revert to the default "
-#| "settings.\n"
-#| "\n"
-#| "Note that not all environments/applications will honor these settings."
 msgid ""
 "A Fontconfig configuration file will be generated from these settings.\n"
 "\n"
@@ -1978,17 +1921,15 @@ msgid ""
 "\n"
 "Note that not all environments/applications will honor these settings."
 msgstr ""
-"Välj Spara, för att generera en fontconfig konfigurationsfil från "
-"ovanstående inställningar.\n"
+"En Fontconfig-konfigurationsfil skapas från de här inställningarna.\n"
 "\n"
-"Välj Ignorera för att ta bort konfigurationsfilen och återgå till "
-"standardinställningarna.\n"
+"Program som körs kan behöva startas om för att ändringarna ska börja gälla.\n"
 "\n"
-"Notera att inte alla miljöer/ program kommer att hedra dessa inställningar."
+"Observera att alla miljöer och program inte följer inställningarna."
 
 #: src/font-manager/preferences/Preferences.vala:153
 msgid "Reset all values to default"
-msgstr ""
+msgstr "Återställ alla värden till standard"
 
 #: src/font-manager/preferences/Rendering.vala:77
 msgid "Antialias"
@@ -2048,15 +1989,12 @@ msgstr "Anpassade snabbmenyposter"
 #: src/font-manager/preferences/UserInterface.vala:78
 #: src/font-viewer/MainWindow.vala:339
 msgid "Selected setting requires restart to apply"
-msgstr ""
+msgstr "Den valda inställningen kräver omstart"
 
 #: src/font-manager/preferences/UserInterface.vala:79
 #: src/font-viewer/MainWindow.vala:340
-#, fuzzy
-#| msgid ""
-#| "CSD enabled. Change will take effect next time the application is started."
 msgid "Changes will take effect next time the application is started"
-msgstr "CSD är aktiverat. Ändring tillämpas nästa gång programmet startas."
+msgstr "Ändringarna börjar gälla nästa gång programmet startas"
 
 #: src/font-manager/preferences/UserInterface.vala:92
 msgid "Wide Layout"
@@ -2064,7 +2002,7 @@ msgstr "Bred layout"
 
 #: src/font-manager/preferences/UserInterface.vala:92
 msgid "Use three column layout"
-msgstr ""
+msgstr "Använd tre kolumner"
 
 #: src/font-manager/preferences/UserInterface.vala:95
 msgid "Only When Maximized"
@@ -2083,11 +2021,11 @@ msgstr "Föredra mörkt tema"
 #: src/font-manager/preferences/UserInterface.vala:100
 #: src/font-viewer/MainWindow.vala:360
 msgid "Use Adwaita Stylesheet"
-msgstr ""
+msgstr "Använd Adwaitas formatmall"
 
 #: src/font-manager/preferences/UserInterface.vala:103
 msgid "Raised"
-msgstr ""
+msgstr "Upphöjd"
 
 #: src/font-manager/preferences/UserInterface.vala:104
 msgid "Flat"
@@ -2104,39 +2042,24 @@ msgstr "Visa radstorlek i kaskadliknande förhandsgranskning"
 
 #: src/font-manager/preferences/UserInterface.vala:112
 #: src/font-viewer/MainWindow.vala:373
-#, fuzzy
-#| msgid "Waterfall Preview Size Settings"
 msgid "Waterfall Line Spacing"
-msgstr "Storleksinställning för kaskadgranskning"
+msgstr "Radavstånd i vattenfallsvyn"
 
 #: src/font-manager/preferences/UserInterface.vala:114
 #: src/font-viewer/MainWindow.vala:374
 msgid "Padding in pixels to insert above and below rows"
-msgstr ""
+msgstr "Utfyllnad i pixlar ovanför och under raderna"
 
 #: src/font-manager/preferences/UserSources.vala:145
-#, fuzzy
-#| msgid ""
-#| "Fonts in any folders listed here will be available within the "
-#| "application.\n"
-#| "\n"
-#| "They will not be visible to other applications until the source is "
-#| "actually enabled.\n"
-#| "\n"
-#| "Note that not all environments/applications will honor these settings."
 msgid ""
 "Fonts in any folders listed here will be available within the application.\n"
 "\n"
 "They will not be visible to other applications until the source is actually "
 "enabled."
 msgstr ""
-"Teckensnitt i alla mappar som anges här kommer att finnas tillgängliga i "
-"programmet.\n"
+"Teckensnitt i alla mappar som listas här är tillgängliga i programmet.\n"
 "\n"
-"De kommer inte att vara synliga för andra program förrän källan verkligen är "
-"aktiverad.\n"
-"\n"
-"Notera att inte alla miljöer/program kommer att hedra dessa inställningar."
+"De visas inte för andra program förrän källan har aktiverats."
 
 #: src/font-manager/preferences/UserSources.vala:157
 msgid "Easily add or preview fonts without actually installing them."
@@ -2152,11 +2075,11 @@ msgstr ""
 
 #: src/font-manager/web/google/GoogleFonts.vala:159
 msgid "Network Access Disabled"
-msgstr ""
+msgstr "Nätverksåtkomst inaktiverad"
 
 #: src/font-manager/web/google/GoogleFonts.vala:160
 msgid "Contact your system administrator to request access."
-msgstr ""
+msgstr "Kontakta systemadministratören för att begära åtkomst."
 
 #: src/font-manager/web/google/GoogleFonts.vala:163
 msgid "Network Offline"
@@ -2187,50 +2110,44 @@ msgstr "Serverfel"
 #. Sample strings used here should be sourced from https://fonts.google.com/
 #: src/font-manager/web/google/LanguageData.vala:33
 msgid "Adlam"
-msgstr ""
+msgstr "adlam"
 
 #: src/font-manager/web/google/LanguageData.vala:34
-#, fuzzy
-#| msgid "Egyptian Hieroglyphs"
 msgid "Anatolian Hieroglyphs"
-msgstr "Egyptiska Hieroglyfer"
+msgstr "anatoliska hieroglyfer"
 
 #: src/font-manager/web/google/LanguageData.vala:37
 msgid "Avestan"
-msgstr ""
+msgstr "avestiska"
 
 #: src/font-manager/web/google/LanguageData.vala:40
 msgid "Bassa Vah"
-msgstr ""
+msgstr "bassa vah"
 
 #: src/font-manager/web/google/LanguageData.vala:41
-#, fuzzy
-#| msgid "Surat Batak"
 msgid "Batak"
-msgstr "Surat Batak"
+msgstr "batak"
 
 #: src/font-manager/web/google/LanguageData.vala:43
 msgid "Bhaiksuki"
-msgstr ""
+msgstr "bhaiksuki"
 
 #: src/font-manager/web/google/LanguageData.vala:44
 msgid "Brahmi"
-msgstr ""
+msgstr "brahmi"
 
 #: src/font-manager/web/google/LanguageData.vala:45
 msgid "Braille"
-msgstr ""
+msgstr "punktskrift"
 
 #. { N_("Buhid"), "buhid", "" },
 #: src/font-manager/web/google/LanguageData.vala:48
 msgid "Caucasian Albanian"
-msgstr ""
+msgstr "kaukasiska albanska"
 
 #: src/font-manager/web/google/LanguageData.vala:49
-#, fuzzy
-#| msgid "Unified Canadian Aboriginal Syllabics"
 msgid "Canadian Aboriginal"
-msgstr "Unified kanadensiska aboriginal syllabics"
+msgstr "kanadensisk urfolksskrift"
 
 #: src/font-manager/web/google/LanguageData.vala:54
 msgid "Chinese (Hong Kong)"
@@ -2246,19 +2163,19 @@ msgstr "Kinesiska (Traditionell)"
 
 #: src/font-manager/web/google/LanguageData.vala:57
 msgid "Chorasmian"
-msgstr ""
+msgstr "chorasmiska"
 
 #: src/font-manager/web/google/LanguageData.vala:59
 msgid "Cuneiform"
-msgstr ""
+msgstr "kilskrift"
 
 #: src/font-manager/web/google/LanguageData.vala:60
 msgid "Cypriot"
-msgstr ""
+msgstr "kypriotiska"
 
 #: src/font-manager/web/google/LanguageData.vala:61
 msgid "Cypro Minoan"
-msgstr ""
+msgstr "cypro-minoiska"
 
 #: src/font-manager/web/google/LanguageData.vala:62
 msgid "Cyrillic"
@@ -2269,26 +2186,24 @@ msgid "Cyrillic Extended"
 msgstr "Cyrilliska Utökad"
 
 #: src/font-manager/web/google/LanguageData.vala:64
-#, fuzzy
-#| msgid "Deselect All"
 msgid "Deseret"
-msgstr "Avmarkera alla"
+msgstr "deseret"
 
 #: src/font-manager/web/google/LanguageData.vala:66
 msgid "Duployan"
-msgstr ""
+msgstr "duployé"
 
 #: src/font-manager/web/google/LanguageData.vala:68
 msgid "Elbasan"
-msgstr ""
+msgstr "elbasanska"
 
 #: src/font-manager/web/google/LanguageData.vala:69
 msgid "Elymaic"
-msgstr ""
+msgstr "elymaiska"
 
 #: src/font-manager/web/google/LanguageData.vala:74
 msgid "Grantha"
-msgstr ""
+msgstr "granthaskrift"
 
 #: src/font-manager/web/google/LanguageData.vala:75
 msgid "Greek"
@@ -2300,37 +2215,35 @@ msgstr "Grekiska Utökad"
 
 #: src/font-manager/web/google/LanguageData.vala:78
 msgid "Gunjala Gondi"
-msgstr ""
+msgstr "gunjala gondi"
 
 #: src/font-manager/web/google/LanguageData.vala:80
 msgid "Hanifi Rohingya"
-msgstr ""
+msgstr "hanifi rohingya"
 
 #: src/font-manager/web/google/LanguageData.vala:81
-#, fuzzy
-#| msgid "Hanunó'o"
 msgid "Hanunoo"
-msgstr "Hanunó'o"
+msgstr "hanunóo"
 
 #: src/font-manager/web/google/LanguageData.vala:82
 msgid "Hatran"
-msgstr ""
+msgstr "hatranska"
 
 #: src/font-manager/web/google/LanguageData.vala:84
 msgid "Imperial Aramaic"
-msgstr ""
+msgstr "imperialaraméiska"
 
 #: src/font-manager/web/google/LanguageData.vala:85
 msgid "Indic Siyaq Numbers"
-msgstr ""
+msgstr "indiska siyaq-siffror"
 
 #: src/font-manager/web/google/LanguageData.vala:86
 msgid "Inscriptional Pahlavi"
-msgstr ""
+msgstr "inskriftspehlevi"
 
 #: src/font-manager/web/google/LanguageData.vala:87
 msgid "Inscriptional Parthian"
-msgstr ""
+msgstr "inskriftspartiska"
 
 #: src/font-manager/web/google/LanguageData.vala:88
 msgid "Japanese"
@@ -2338,15 +2251,15 @@ msgstr "Japanska"
 
 #: src/font-manager/web/google/LanguageData.vala:93
 msgid "Kawi"
-msgstr ""
+msgstr "kawi"
 
 #: src/font-manager/web/google/LanguageData.vala:96
 msgid "Khojki"
-msgstr ""
+msgstr "khojki"
 
 #: src/font-manager/web/google/LanguageData.vala:97
 msgid "Khudawadi"
-msgstr ""
+msgstr "khudawadi"
 
 #: src/font-manager/web/google/LanguageData.vala:98
 msgid "Korean"
@@ -2362,210 +2275,188 @@ msgstr "Latin Utökad"
 
 #: src/font-manager/web/google/LanguageData.vala:104
 msgid "Linear A"
-msgstr ""
+msgstr "linjär A"
 
 #: src/font-manager/web/google/LanguageData.vala:105
-#, fuzzy
-#| msgid "Linear B Ideograms"
 msgid "Linear B"
-msgstr "Linjära B-Ideogram"
+msgstr "linjär B"
 
 #: src/font-manager/web/google/LanguageData.vala:106
 msgid "Lisu"
-msgstr ""
+msgstr "lisu"
 
 #: src/font-manager/web/google/LanguageData.vala:107
 msgid "Lycian"
-msgstr ""
+msgstr "lykiska"
 
 #: src/font-manager/web/google/LanguageData.vala:108
 msgid "Lydian"
-msgstr ""
+msgstr "lydiska"
 
 #: src/font-manager/web/google/LanguageData.vala:109
 msgid "Mahajani"
-msgstr ""
+msgstr "mahajani"
 
 #: src/font-manager/web/google/LanguageData.vala:111
 msgid "Mandaic"
-msgstr ""
+msgstr "mandéiska"
 
 #: src/font-manager/web/google/LanguageData.vala:112
 msgid "Manichaean"
-msgstr ""
+msgstr "manikeiska"
 
 #: src/font-manager/web/google/LanguageData.vala:113
 msgid "Math"
-msgstr ""
+msgstr "matematik"
 
 #: src/font-manager/web/google/LanguageData.vala:114
 msgid "Marchen"
-msgstr ""
+msgstr "marchen"
 
 #: src/font-manager/web/google/LanguageData.vala:115
 msgid "Masaram Gondi"
-msgstr ""
+msgstr "masaram gondi"
 
 #: src/font-manager/web/google/LanguageData.vala:116
-#, fuzzy
-#| msgid "Mathematical Numerals"
 msgid "Mayan Numerals"
-msgstr "Matematiska siffror"
+msgstr "mayasiffror"
 
 #: src/font-manager/web/google/LanguageData.vala:117
 msgid "Medefaidrin"
-msgstr ""
+msgstr "medefaidrin"
 
 #: src/font-manager/web/google/LanguageData.vala:118
-#, fuzzy
-#| msgid "Meetei Mayak"
 msgid "Meetei Mayek"
-msgstr "Meetei Mayak"
+msgstr "meetei mayek"
 
 #: src/font-manager/web/google/LanguageData.vala:120
-#, fuzzy
-#| msgid "MeroiticCursive"
 msgid "Meroitic"
-msgstr "MeroiticKursiv"
+msgstr "meroitiska"
 
 #: src/font-manager/web/google/LanguageData.vala:124
 msgid "Modi"
-msgstr ""
+msgstr "modi"
 
 #: src/font-manager/web/google/LanguageData.vala:126
 msgid "Mro"
-msgstr ""
+msgstr "mro"
 
 #: src/font-manager/web/google/LanguageData.vala:127
 msgid "Multani"
-msgstr ""
+msgstr "multani"
 
 #: src/font-manager/web/google/LanguageData.vala:128
 msgid "Music"
-msgstr ""
+msgstr "musik"
 
 #: src/font-manager/web/google/LanguageData.vala:130
 msgid "Nabataean"
-msgstr ""
+msgstr "nabateiska"
 
 #: src/font-manager/web/google/LanguageData.vala:131
 msgid "Nag Mundari"
-msgstr ""
+msgstr "nag mundari"
 
 #: src/font-manager/web/google/LanguageData.vala:132
-#, fuzzy
-#| msgid "Devanagari"
 msgid "Nandinagari"
-msgstr "Devanagari"
+msgstr "nandinagari"
 
 #: src/font-manager/web/google/LanguageData.vala:134
 msgid "Newa"
-msgstr ""
+msgstr "newa"
 
 #. { N_(""), "nko", "" },
 #: src/font-manager/web/google/LanguageData.vala:136
 msgid "Nüshu"
-msgstr ""
+msgstr "nüshu"
 
 #: src/font-manager/web/google/LanguageData.vala:139
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Hungarian"
-msgstr "Gammal Sydarabiska"
+msgstr "fornungerska"
 
 #: src/font-manager/web/google/LanguageData.vala:141
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old North Arabian"
-msgstr "Gammal Sydarabiska"
+msgstr "fornnordarabiska"
 
 #: src/font-manager/web/google/LanguageData.vala:142
-#, fuzzy
-#| msgid "Old Italic"
 msgid "Old Permic"
-msgstr "Gammal kursiv"
+msgstr "fornpermisk"
 
 #: src/font-manager/web/google/LanguageData.vala:143
 msgid "Old Persian"
-msgstr ""
+msgstr "fornpersiska"
 
 #: src/font-manager/web/google/LanguageData.vala:144
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Sogdian"
-msgstr "Gammal Sydarabiska"
+msgstr "fornsogdiska"
 
 #: src/font-manager/web/google/LanguageData.vala:146
-#, fuzzy
-#| msgid "Old Italic"
 msgid "Old Turkic"
-msgstr "Gammal kursiv"
+msgstr "fornturkiska"
 
 #: src/font-manager/web/google/LanguageData.vala:147
 msgid "Osage"
-msgstr ""
+msgstr "osage"
 
 #: src/font-manager/web/google/LanguageData.vala:150
 msgid "Pahawh Hmong"
-msgstr ""
+msgstr "pahawh hmong"
 
 #: src/font-manager/web/google/LanguageData.vala:151
 msgid "Palmyrene"
-msgstr ""
+msgstr "palmyrenska"
 
 #: src/font-manager/web/google/LanguageData.vala:152
 msgid "Pau Cin Hau"
-msgstr ""
+msgstr "pau cin hau"
 
 #: src/font-manager/web/google/LanguageData.vala:154
 msgid "Phoenician"
-msgstr ""
+msgstr "fenikiska"
 
 #: src/font-manager/web/google/LanguageData.vala:155
 msgid "Psalter Pahlavi"
-msgstr ""
+msgstr "psalterpehlevi"
 
 #: src/font-manager/web/google/LanguageData.vala:158
 msgid "Samaritan"
-msgstr ""
+msgstr "samaritanska"
 
 #: src/font-manager/web/google/LanguageData.vala:160
 msgid "Sharada"
-msgstr ""
+msgstr "sharada"
 
 #: src/font-manager/web/google/LanguageData.vala:161
 msgid "Shavian"
-msgstr ""
+msgstr "shavianska"
 
 #: src/font-manager/web/google/LanguageData.vala:162
 msgid "Siddham"
-msgstr ""
+msgstr "siddham"
 
 #: src/font-manager/web/google/LanguageData.vala:163
-#, fuzzy
-#| msgid "Hinting"
 msgid "SignWriting"
-msgstr "Hintning"
+msgstr "signwriting"
 
 #: src/font-manager/web/google/LanguageData.vala:165
 msgid "Sogdian"
-msgstr ""
+msgstr "sogdiska"
 
 #: src/font-manager/web/google/LanguageData.vala:166
 msgid "Sora Sompeng"
-msgstr ""
+msgstr "sora sompeng"
 
 #: src/font-manager/web/google/LanguageData.vala:167
 msgid "Soyombo"
-msgstr ""
+msgstr "soyombo"
 
 #: src/font-manager/web/google/LanguageData.vala:172
 msgid "Tagalog"
-msgstr ""
+msgstr "tagalog"
 
 #: src/font-manager/web/google/LanguageData.vala:173
 msgid "Tagbanwa"
-msgstr ""
+msgstr "tagbanwa"
 
 #. TRANSLATORS : The replacement character here refers to a language name.
 #: src/font-manager/web/google/LanguageData.vala:190
@@ -2602,10 +2493,8 @@ msgid "Black"
 msgstr "Svart"
 
 #: src/font-viewer/MainWindow.vala:281
-#, fuzzy
-#| msgid "System"
 msgid "System Font"
-msgstr "System"
+msgstr "Systemteckensnitt"
 
 #: src/font-viewer/MainWindow.vala:283
 msgid ""
@@ -2617,6 +2506,13 @@ msgid ""
 "the system administrator to remove it or use a font management application "
 "to disable it."
 msgstr ""
+"Den valda teckensnittsfilen finns antingen i en systemkatalog eller är inte "
+"skrivbar för den aktuella användaren.\n"
+"\n"
+"Om du vill ta bort teckensnittet från listan över tillgängliga teckensnitt "
+"använder du systemets pakethanterare för att ta bort paketet som innehåller "
+"filen, ber systemadministratören ta bort den eller inaktiverar den i ett "
+"teckensnittshanteringsprogram."
 
 #: src/font-viewer/MainWindow.vala:286
 msgid "Newer version already installed"
@@ -2624,7 +2520,7 @@ msgstr "Nyare version är redan installerad"
 
 #: src/font-viewer/MainWindow.vala:288 src/font-viewer/MainWindow.vala:293
 msgid "Click to overwrite"
-msgstr ""
+msgstr "Klicka för att skriva över"
 
 #: src/font-viewer/MainWindow.vala:291
 msgid "Update Font"
@@ -2641,7 +2537,7 @@ msgstr "Installera teckensnitt"
 
 #: src/font-viewer/MainWindow.vala:367
 msgid "Preview Area Colors"
-msgstr ""
+msgstr "Färger i förhandsvisningen"
 
 #: src/common/ui/font-manager-preview-colors.ui:9
 #: src/common/ui/font-manager-preview-colors.ui:15
@@ -2671,7 +2567,7 @@ msgstr "Återställ granskningsstorlek"
 
 #: src/font-manager/gtk/help-overlay.ui:44
 msgid "Focus search entry"
-msgstr ""
+msgstr "Fokusera sökfältet"
 
 #: src/font-manager/gtk/help-overlay.ui:51
 msgid "Reload"
@@ -2699,10 +2595,8 @@ msgid "Switch to Compare mode"
 msgstr "Växla till jämförelseläge"
 
 #: src/font-manager/gtk/help-overlay.ui:99
-#, fuzzy
-#| msgid "Switch to Manage mode"
 msgid "Switch to Google Fonts mode"
-msgstr "Växla till hanteringsläge"
+msgstr "Växla till Google Fonts-läge"
 
 #: src/font-manager/gtk/help-overlay.ui:107
 msgid "Preview Mode"
@@ -2721,28 +2615,24 @@ msgid "Switch to Body Text preview"
 msgstr "Växla till brödtextgranskning"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:100
-#, fuzzy
-#| msgid "Increase preview size"
 msgid "Increase tile size"
-msgstr "Minska förhandsgranskningsstorlek"
+msgstr "Öka rutstorleken"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:109
-#, fuzzy
-#| msgid "Decrease preview size"
 msgid "Decrease tile size"
-msgstr "Öka förhandsvisningsstorlek"
+msgstr "Minska rutstorleken"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:149
 msgid "Toggle search entry"
-msgstr ""
+msgstr "Visa eller dölj sökfältet"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
 msgid "Filter font families"
-msgstr ""
+msgstr "Filtrera teckensnittsfamiljer"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
-msgstr ""
+msgstr "Visa eller dölj förhandsvisningspanelen"
 
 #: src/font-manager/ui/font-manager-browse-preview.ui:160
 msgid ""
@@ -2751,6 +2641,9 @@ msgid ""
 "Disabling will prevent the selected family from being used by other "
 "applications."
 msgstr ""
+"Den valda familjens status.\n"
+"\n"
+"Om den inaktiveras kan andra program inte använda den."
 
 #: src/font-manager/ui/font-manager-collection-rename-popover.ui:19
 msgid "Collection Name"
@@ -2774,10 +2667,8 @@ msgstr "Fästa jämförelser"
 
 #: src/font-manager/ui/font-manager-export-dialog.ui:19
 #: src/font-manager/ui/font-manager-remove-dialog.ui:19
-#, fuzzy
-#| msgid "_Cancel"
 msgid "Cancel"
-msgstr "_Avbryt"
+msgstr "Avbryt"
 
 #: src/font-manager/ui/font-manager-font-list-controls.ui:51
 #: src/font-manager/ui/font-manager-font-list-view.ui:54
@@ -2803,10 +2694,8 @@ msgid "Clear selected filter"
 msgstr "Rensa valt filter"
 
 #: src/font-manager/ui/font-manager-pinned-comparisons-row.ui:22
-#, fuzzy
-#| msgid "Created : "
 msgid "Created :"
-msgstr "Skapad : "
+msgstr "Skapad :"
 
 #: src/font-manager/ui/font-manager-pinned-comparisons.ui:23
 msgid "Save current comparison"
@@ -2825,20 +2714,16 @@ msgid "Select fonts to remove"
 msgstr "Välj teckensnitt att ta bort"
 
 #: src/font-manager/ui/font-manager-remove-dialog.ui:25
-#, fuzzy
-#| msgid "_Delete"
 msgid "Delete"
-msgstr "_Ta bort"
+msgstr "Ta bort"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:35
 msgid "Categories"
 msgstr "Kategorier"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:86
-#, fuzzy
-#| msgid "Font Collections"
 msgid "Smart Collections"
-msgstr "Teckensnittskollektioner"
+msgstr "Smarta samlingar"
 
 #: src/font-manager/ui/font-manager-sidebar.ui:142
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:51
@@ -2919,15 +2804,15 @@ msgstr "Kategori"
 
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:273
 msgid "4+"
-msgstr ""
+msgstr "4+"
 
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:283
 msgid "8+"
-msgstr ""
+msgstr "8+"
 
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:293
 msgid "12+"
-msgstr ""
+msgstr "12+"
 
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:306
 msgid "Variations"

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: font-manager 0.8.8\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
 "POT-Creation-Date: 2026-11-03 16:44-0500\n"
-"PO-Revision-Date: 2026-12-13 09:15+0000\n"
+"PO-Revision-Date: 2026-12-20 19:51+0000\n"
 "Last-Translator: justcontributor <kty5663@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/font-manager/font-"
 "manager/ko/>\n"
@@ -33,7 +33,7 @@ msgstr "글꼴 관리자"
 
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:15
 msgid "A simple font management application for Gtk+ Desktop Environments"
-msgstr "GTK+ 데스크톱 환경에서 동작하는 간단한 글꼴 관리 응용 프로그램"
+msgstr "Gtk+ 데스크톱 환경에서 동작하는 간단한 글꼴 관리 응용 프로그램"
 
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:18
 msgid ""
@@ -81,7 +81,7 @@ msgstr "글꼴 뷰어"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:15
 msgid "A font viewer application for Gtk+ Desktop Environments"
-msgstr "GTK+ 데스크톱 환경에서 동작하는 간단한 글꼴 뷰어 프로그램"
+msgstr "Gtk+ 데스크톱 환경에서 동작하는 간단한 글꼴 뷰어 프로그램"
 
 #: data/com.github.FontManager.FontViewer.appdata.xml.in.in:18
 msgid ""
@@ -717,7 +717,7 @@ msgstr "비활성"
 
 #: src/font-manager/Browse.vala:426
 msgid "Designed by"
-msgstr ""
+msgstr "디자이너"
 
 #: src/font-manager/Categories.vala:260
 msgid "Grouped by font width"
@@ -778,7 +778,7 @@ msgstr "Panose 정보가 포함된 글꼴만 여기에 그룹화됩니다."
 #: src/font-manager/Categories.vala:300
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:263
 msgid "Any"
-msgstr ""
+msgstr "모두"
 
 #: src/font-manager/Categories.vala:300
 msgid "No Fit"
@@ -790,15 +790,15 @@ msgstr "텍스트 및 표시"
 
 #: src/font-manager/Categories.vala:300
 msgid "Script"
-msgstr ""
+msgstr "필기체"
 
 #: src/font-manager/Categories.vala:300
 msgid "Decorative"
-msgstr ""
+msgstr "장식체"
 
 #: src/font-manager/Categories.vala:300
 msgid "Pictorial"
-msgstr ""
+msgstr "그림문자"
 
 #: src/font-manager/Collections.vala:23
 msgid "Enter Collection Name"
@@ -818,7 +818,7 @@ msgstr "이름 바꾸기…"
 
 #: src/font-manager/Collections.vala:388
 msgid "Archive created successfully."
-msgstr ""
+msgstr "아카이브를 성공적으로 만들었습니다."
 
 #: src/font-manager/Collections.vala:389
 msgid "The resulting file can be found in your home directory."
@@ -826,22 +826,20 @@ msgstr "홈 경로에서 결과 파일을 찾을 수 있습니다."
 
 #: src/font-manager/Collections.vala:391
 msgid "Error exporting collection"
-msgstr ""
+msgstr "컬렉션 내보내기 오류"
 
 #: src/font-manager/Collections.vala:392
 msgid ""
 "Start the application from a terminal and try again for more information"
-msgstr ""
+msgstr "터미널에서 애플리케이션을 시작하거나 다시 시도해서 더 많은 정보를 확인하세요"
 
 #: src/font-manager/Collections.vala:412
-#, fuzzy
-#| msgid "Remove selected collection"
 msgid "Creating archive from selected collection."
-msgstr "선택한 컬렉션 제거"
+msgstr "선택한 컬렉션에서 아카이브를 만드는 중입니다."
 
 #: src/font-manager/Collections.vala:413
 msgid "This may take some time for large collections…"
-msgstr ""
+msgstr "컬렉션이 크면 시간이 다소 걸릴 수 있습니다…"
 
 #: src/font-manager/Compare.vala:338
 msgid "Saved Comparison"
@@ -947,7 +945,7 @@ msgstr "OpenType 비트맵"
 
 #: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
-msgstr ""
+msgstr "아카이브 파일"
 
 #: src/font-manager/Dialogs.vala:85
 msgid "Select Files to Install"
@@ -1089,11 +1087,11 @@ msgstr "아홈어"
 
 #: src/font-manager/Orthographies.vala:33
 msgid "Aleut Cyrillic"
-msgstr ""
+msgstr "알류트어 키릴"
 
 #: src/font-manager/Orthographies.vala:34
 msgid "Aleut Latin"
-msgstr ""
+msgstr "알류트어 라틴"
 
 #: src/font-manager/Orthographies.vala:35
 #: src/font-manager/web/google/LanguageData.vala:35
@@ -1102,7 +1100,7 @@ msgstr "아랍어"
 
 #: src/font-manager/Orthographies.vala:36
 msgid "Archaic Greek Letters"
-msgstr ""
+msgstr "고대 그리스 문자"
 
 #: src/font-manager/Orthographies.vala:37
 #: src/font-manager/web/google/LanguageData.vala:36
@@ -1111,7 +1109,7 @@ msgstr "아르메니아어"
 
 #: src/font-manager/Orthographies.vala:38
 msgid "Astronomy"
-msgstr ""
+msgstr "천문"
 
 #: src/font-manager/Orthographies.vala:39
 #: src/font-manager/web/google/LanguageData.vala:38
@@ -1141,7 +1139,7 @@ msgstr "기본 라틴어"
 
 #: src/font-manager/Orthographies.vala:45
 msgid "Surat Batak"
-msgstr ""
+msgstr "바탁 문자"
 
 #: src/font-manager/Orthographies.vala:46
 #: src/font-manager/web/google/LanguageData.vala:42
@@ -1159,7 +1157,7 @@ msgstr "부기어"
 
 #: src/font-manager/Orthographies.vala:49
 msgid "Unified Canadian Aboriginal Syllabics"
-msgstr ""
+msgstr "통합 캐나다 원주민 음절문자"
 
 #: src/font-manager/Orthographies.vala:50
 #: src/font-manager/web/google/LanguageData.vala:50
@@ -1191,7 +1189,7 @@ msgstr "체로키 문자"
 
 #: src/font-manager/Orthographies.vala:56
 msgid "Chess Symbols"
-msgstr ""
+msgstr "체스 기호"
 
 #. CJK entries added manually
 #: src/font-manager/Orthographies.vala:59
@@ -1279,7 +1277,7 @@ msgstr "음식과 음료"
 
 #: src/font-manager/Orthographies.vala:84
 msgid "Full Cyrillic"
-msgstr ""
+msgstr "전체 키릴"
 
 #: src/font-manager/Orthographies.vala:85
 #: src/font-manager/web/google/LanguageData.vala:71
@@ -1326,7 +1324,7 @@ msgstr "국제 음성 알파벳"
 
 #: src/font-manager/Orthographies.vala:94
 msgid "Igbo Onwu"
-msgstr ""
+msgstr "이그보어 온우"
 
 #: src/font-manager/Orthographies.vala:96
 msgid "Korean Jamo"
@@ -1348,7 +1346,7 @@ msgstr "일본어 조요 한자"
 #: src/font-manager/Orthographies.vala:100
 #: src/font-manager/web/google/LanguageData.vala:90
 msgid "Kaithi"
-msgstr ""
+msgstr "카이티 문자"
 
 #: src/font-manager/Orthographies.vala:101
 msgid "Japanese Kana"
@@ -1470,7 +1468,7 @@ msgstr "미얀마 언어"
 #: src/font-manager/Orthographies.vala:131
 #: src/font-manager/web/google/LanguageData.vala:133
 msgid "New Tai Lue"
-msgstr ""
+msgstr "신 타이루"
 
 #: src/font-manager/Orthographies.vala:132
 msgid "N’Ko"
@@ -1594,7 +1592,7 @@ msgstr "타이탐 문자 (란나 문자)"
 
 #: src/font-manager/Orthographies.vala:158
 msgid "Tai Viet"
-msgstr ""
+msgstr "타이비엣"
 
 #: src/font-manager/Orthographies.vala:159
 #: src/font-manager/web/google/LanguageData.vala:175
@@ -1642,7 +1640,7 @@ msgstr "우르두어"
 
 #: src/font-manager/Orthographies.vala:169
 msgid "Vai"
-msgstr ""
+msgstr "바이"
 
 #: src/font-manager/Orthographies.vala:170
 msgid "Vedic Extensions"
@@ -1663,11 +1661,11 @@ msgstr "서유럽"
 
 #: src/font-manager/Orthographies.vala:174
 msgid "Yi"
-msgstr ""
+msgstr "이"
 
 #: src/font-manager/Orthographies.vala:175
 msgid "Chinese Zhuyin Fuhao"
-msgstr ""
+msgstr "중국어 주음부호"
 
 #. Translators : Coverage refers to the amount of support the font provides for
 #. an orthography. This will be displayed as "Coverage : XXX%" in the interface.
@@ -1679,13 +1677,11 @@ msgstr "적용 범위"
 #: src/font-manager/filters/LanguageFilter.vala:55
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:363
 msgid "Supported Orthographies"
-msgstr "지원되는 맞춤법"
+msgstr "지원 표기 체계"
 
 #: src/font-manager/OrthographyList.vala:200
-#, fuzzy
-#| msgid "No file selected"
 msgid "No items selected"
-msgstr "선택한 파일이 없습니다"
+msgstr "선택한 항목이 없습니다"
 
 #: src/font-manager/OrthographyList.vala:205
 msgid "Update in progress"
@@ -1694,7 +1690,7 @@ msgstr "업데이트 진행중"
 #. No error and no results means this font file is likely broken or empty
 #: src/font-manager/OrthographyList.vala:231
 msgid "No valid orthographies for selection"
-msgstr ""
+msgstr "선택한 항목에 유효한 표기 체계 없음"
 
 #: src/font-manager/Sidebar.vala:57
 msgid "Add new collection"
@@ -1733,7 +1729,7 @@ msgstr "비활성화된 글꼴"
 
 #: src/font-manager/filters/LanguageFilter.vala:28
 msgid "Filter based on supported orthographies"
-msgstr "지원되는 맞춤법을 기준으로 필터링"
+msgstr "지원 표기 체계를 기준으로 필터링"
 
 #: src/font-manager/filters/Unsorted.vala:34
 msgid "Unsorted"
@@ -1805,6 +1801,9 @@ msgid ""
 "Note : Starting with GTK 4 RGBA is no longer used, only None and Grayscale "
 "are valid values. "
 msgstr ""
+"글꼴을 렌더링할 때 적용할 안티에일리어싱 방식입니다.\n"
+"\n"
+"참고: GTK 4부터 RGBA는 쓰이지 않으며, 없음과 회색조만 유효한 값입니다. "
 
 #: src/font-manager/preferences/Desktop.vala:72
 #: src/font-manager/preferences/Desktop.vala:96
@@ -1838,6 +1837,9 @@ msgid ""
 "Note : Starting with GTK 4 RGBA is no longer used, only None and Grayscale "
 "are valid values."
 msgstr ""
+"글꼴을 렌더링할 때 적용할 안티에일리어싱 방식입니다.\n"
+"\n"
+"참고: GTK 4부터 RGBA는 쓰이지 않으며, 없음과 회색조만 유효한 값입니다."
 
 #: src/font-manager/preferences/Desktop.vala:121
 msgid "GNOME desktop settings schema not found"
@@ -1902,15 +1904,6 @@ msgid "Rendering"
 msgstr "렌더링"
 
 #: src/font-manager/preferences/Preferences.vala:131
-#, fuzzy
-#| msgid ""
-#| "Select save to generate a fontconfig configuration file from the above "
-#| "settings.\n"
-#| "\n"
-#| "Select discard to remove the configuration file and revert to the default "
-#| "settings.\n"
-#| "\n"
-#| "Note that not all environments/applications will honor these settings."
 msgid ""
 "A Fontconfig configuration file will be generated from these settings.\n"
 "\n"
@@ -1918,9 +1911,10 @@ msgid ""
 "\n"
 "Note that not all environments/applications will honor these settings."
 msgstr ""
-"위의 설정에서 글꼴 구성 구성 파일을 생성하려면 저장을 선택하십시오.\n"
+"이 설정에서 Fontconfig 구성 파일이 생성됩니다.\n"
 "\n"
-"구성 파일을 제거하고 기본 설정으로 되돌리려면 삭제를 선택합니다.\n"
+"변경 사항을 적용하려면 실행 중인 응용프로그램을 다시 시작해야 할 수 "
+"있습니다.\n"
 "\n"
 "모든 환경/애플리케이션이 이러한 설정을 준수하는 것은 아닙니다."
 
@@ -1934,7 +1928,7 @@ msgstr "안티앨리어스"
 
 #: src/font-manager/preferences/Rendering.vala:81
 msgid "Enable Autohinter"
-msgstr ""
+msgstr "자동 힌터 활성화"
 
 #: src/font-manager/preferences/Rendering.vala:88
 msgid "Hinting Style"
@@ -1978,22 +1972,17 @@ msgstr "사용자 작업"
 
 #: src/font-manager/preferences/UserActions.vala:248
 msgid "Custom context menu entries"
-msgstr ""
+msgstr "사용자 지정 콘텍스트 메뉴 항목"
 
 #: src/font-manager/preferences/UserInterface.vala:78
 #: src/font-viewer/MainWindow.vala:339
 msgid "Selected setting requires restart to apply"
-msgstr ""
+msgstr "선택한 설정을 적용하려면 재시작해야 합니다"
 
 #: src/font-manager/preferences/UserInterface.vala:79
 #: src/font-viewer/MainWindow.vala:340
-#, fuzzy
-#| msgid ""
-#| "CSD enabled. Change will take effect next time the application is started."
 msgid "Changes will take effect next time the application is started"
-msgstr ""
-"CSD가 활성화되었습니다. 다음에 응용프로그램을 시작할 때 변경사항이 적용됩니"
-"다."
+msgstr "다음에 응용프로그램을 시작할 때 변경사항이 적용됩니다"
 
 #: src/font-manager/preferences/UserInterface.vala:92
 msgid "Wide Layout"
@@ -2020,15 +2009,15 @@ msgstr "어두운 테마 선호"
 #: src/font-manager/preferences/UserInterface.vala:100
 #: src/font-viewer/MainWindow.vala:360
 msgid "Use Adwaita Stylesheet"
-msgstr ""
+msgstr "Adwaita 스타일시트 사용"
 
 #: src/font-manager/preferences/UserInterface.vala:103
 msgid "Raised"
-msgstr ""
+msgstr "돌출"
 
 #: src/font-manager/preferences/UserInterface.vala:104
 msgid "Flat"
-msgstr ""
+msgstr "평면"
 
 #: src/font-manager/preferences/UserInterface.vala:106
 msgid "Titlebar Button Style"
@@ -2222,10 +2211,8 @@ msgid "Hanifi Rohingya"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:81
-#, fuzzy
-#| msgid "Hanunó'o"
 msgid "Hanunoo"
-msgstr "하누누 언어"
+msgstr "하누누"
 
 #: src/font-manager/web/google/LanguageData.vala:82
 msgid "Hatran"
@@ -2280,10 +2267,8 @@ msgid "Linear A"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:105
-#, fuzzy
-#| msgid "Linear B Ideograms"
 msgid "Linear B"
-msgstr "선형 B 표의 문자"
+msgstr "선형 B"
 
 #: src/font-manager/web/google/LanguageData.vala:106
 msgid "Lisu"
@@ -2322,26 +2307,20 @@ msgid "Masaram Gondi"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:116
-#, fuzzy
-#| msgid "Mathematical Numerals"
 msgid "Mayan Numerals"
-msgstr "수학적 숫자"
+msgstr "마야 숫자"
 
 #: src/font-manager/web/google/LanguageData.vala:117
 msgid "Medefaidrin"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:118
-#, fuzzy
-#| msgid "Meetei Mayak"
 msgid "Meetei Mayek"
-msgstr "미테이 마예크 문자"
+msgstr "미테이 마예크"
 
 #: src/font-manager/web/google/LanguageData.vala:120
-#, fuzzy
-#| msgid "MeroiticCursive"
 msgid "Meroitic"
-msgstr "메로이틱필기체"
+msgstr "메로이틱"
 
 #: src/font-manager/web/google/LanguageData.vala:124
 msgid "Modi"
@@ -2368,10 +2347,8 @@ msgid "Nag Mundari"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:132
-#, fuzzy
-#| msgid "Devanagari"
 msgid "Nandinagari"
-msgstr "데바나가리 문자"
+msgstr "난디나가리 문자"
 
 #: src/font-manager/web/google/LanguageData.vala:134
 msgid "Newa"
@@ -2383,38 +2360,28 @@ msgid "Nüshu"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:139
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Hungarian"
-msgstr "고대 남아라비아어"
+msgstr "고대 헝가리어"
 
 #: src/font-manager/web/google/LanguageData.vala:141
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old North Arabian"
-msgstr "고대 남아라비아어"
+msgstr "고대 북아라비아어"
 
 #: src/font-manager/web/google/LanguageData.vala:142
-#, fuzzy
-#| msgid "Old Italic"
 msgid "Old Permic"
-msgstr "고대 이탈리아어"
+msgstr "고대 페름어"
 
 #: src/font-manager/web/google/LanguageData.vala:143
 msgid "Old Persian"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:144
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Sogdian"
-msgstr "고대 남아라비아어"
+msgstr "고대 소그디아어"
 
 #: src/font-manager/web/google/LanguageData.vala:146
-#, fuzzy
-#| msgid "Old Italic"
 msgid "Old Turkic"
-msgstr "고대 이탈리아어"
+msgstr "고대 터키어"
 
 #: src/font-manager/web/google/LanguageData.vala:147
 msgid "Osage"
@@ -2457,10 +2424,8 @@ msgid "Siddham"
 msgstr ""
 
 #: src/font-manager/web/google/LanguageData.vala:163
-#, fuzzy
-#| msgid "Hinting"
 msgid "SignWriting"
-msgstr "힌트"
+msgstr "수어문자"
 
 #: src/font-manager/web/google/LanguageData.vala:165
 msgid "Sogdian"
@@ -2500,19 +2465,19 @@ msgstr[0] "%i 언어 샘플 사용 가능"
 
 #: src/font-manager/web/google/WebFont.vala:174
 msgid "ExtraLight"
-msgstr ""
+msgstr "더 가는체"
 
 #: src/font-manager/web/google/WebFont.vala:182
 msgid "SemiBold"
-msgstr ""
+msgstr "약간 굵은체"
 
 #: src/font-manager/web/google/WebFont.vala:186
 msgid "ExtraBold"
-msgstr ""
+msgstr "더 굵은체"
 
 #: src/font-manager/web/google/WebFont.vala:188
 msgid "Black"
-msgstr ""
+msgstr "아주 굵은체"
 
 #: src/font-viewer/MainWindow.vala:281
 msgid "System Font"
@@ -2582,7 +2547,7 @@ msgstr "미리보기 크기 재설정"
 
 #: src/font-manager/gtk/help-overlay.ui:44
 msgid "Focus search entry"
-msgstr ""
+msgstr "검색 항목 포커스"
 
 #: src/font-manager/gtk/help-overlay.ui:51
 msgid "Reload"
@@ -2639,15 +2604,15 @@ msgstr "타일 크기 감소"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:149
 msgid "Toggle search entry"
-msgstr ""
+msgstr "검색 항목 토글"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
 msgid "Filter font families"
-msgstr ""
+msgstr "글꼴 패밀리 필터"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
-msgstr ""
+msgstr "미리보기 패널 토글"
 
 #: src/font-manager/ui/font-manager-browse-preview.ui:160
 msgid ""
@@ -2656,6 +2621,9 @@ msgid ""
 "Disabling will prevent the selected family from being used by other "
 "applications."
 msgstr ""
+"선택한 글꼴 패밀리의 상태입니다.\n"
+"\n"
+"비활성화하면 선택한 글꼴 패밀리가 다른 응용프로그램에서 쓰이지 않게 됩니다."
 
 #: src/font-manager/ui/font-manager-collection-rename-popover.ui:19
 msgid "Collection Name"
@@ -2663,7 +2631,7 @@ msgstr "컬렉션 이름"
 
 #: src/font-manager/ui/font-manager-collection-rename-popover.ui:45
 msgid "_Rename"
-msgstr ""
+msgstr "이름 변경(_R)"
 
 #: src/font-manager/ui/font-manager-compare-view.ui:20
 msgid "Add selected font to comparison"
@@ -2691,7 +2659,7 @@ msgstr "글꼴 모음 검색…"
 
 #: src/font-manager/ui/font-manager-language-filter-settings.ui:29
 msgid "Search Orthographies…"
-msgstr "맞춤법 검색…"
+msgstr "표기 체계 검색…"
 
 #: src/font-manager/ui/font-manager-language-filter-settings.ui:72
 msgid "Minimum Coverage"
@@ -2764,11 +2732,11 @@ msgstr "대체 글꼴 집합 입력하기"
 
 #: src/font-manager/ui/font-manager-substitute.ui:51
 msgid "prefer"
-msgstr ""
+msgstr "선호"
 
 #: src/font-manager/ui/font-manager-substitute.ui:52
 msgid "accept"
-msgstr ""
+msgstr "승인"
 
 #: src/font-manager/ui/font-manager-substitute.ui:53
 msgid "default"
@@ -2780,11 +2748,11 @@ msgstr "댓글"
 
 #: src/font-manager/ui/font-manager-user-action-row.ui:42
 msgid "Executable"
-msgstr ""
+msgstr "실행 파일"
 
 #: src/font-manager/ui/font-manager-user-action-row.ui:57
 msgid "Arguments"
-msgstr ""
+msgstr "인수"
 
 #: src/font-manager/web/google/ui/google-fonts-sidebar.ui:39
 msgid "Newest"
