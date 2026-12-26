@@ -1,10 +1,12 @@
 # Åke Engelbrektson <eson@svenskasprakfiler.se>, 2022.
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2021-07-26 21:37-0400\n"
-"PO-Revision-Date: 2022-01-08 11:53+0000\n"
-"Last-Translator: Åke Engelbrektson <eson@svenskasprakfiler.se>\n"
+"PO-Revision-Date: 2026-12-21 08:19+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/font-manager/"
 "font-manager-help-docs/sv/>\n"
 "Language: sv\n"
@@ -12,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.10.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -196,18 +198,20 @@ msgid ""
 "While in \"Manage\" mode the preview pane contains a tab labeled \"Characters"
 "\"."
 msgstr ""
+"Medan du är i läget ”Hantera” innehåller förhandsvisningspanelen en flik med "
+"namnet ”Tecken”."
 
 #. (itstool) path: page/p
 #: C/font-manager-character-map.page:17
 msgid ""
 "Selecting this tab allows viewing all glyphs contained in the currently "
 "selected font."
-msgstr ""
+msgstr "På den fliken kan du visa alla glyfer i det valda teckensnittet."
 
 #. (itstool) path: figure/title
 #: C/font-manager-character-map.page:23
 msgid "<app>Character Map tab</app>"
-msgstr ""
+msgstr "<app>Fliken Teckenkarta</app>"
 
 #. (itstool) path: figure/media
 #. This is a reference to an external file such as an image or video. When
@@ -219,16 +223,17 @@ msgctxt "_"
 msgid ""
 "external ref='media/character-map.png' md5='a1ada8b4b96568f37c86137fe1fc6565'"
 msgstr ""
+"external ref='media/character-map.png' md5='a1ada8b4b96568f37c86137fe1fc6565'"
 
 #. (itstool) path: note/p
 #: C/font-manager-character-map.page:28
 msgid "Drag characters onto other applications to use them."
-msgstr ""
+msgstr "Dra tecken till andra program för att använda dem."
 
 #. (itstool) path: info/desc
 #: C/font-manager-collections.page:7
 msgid "Organizing Your Fonts"
-msgstr ""
+msgstr "Ordna dina teckensnitt"
 
 #. (itstool) path: page/title
 #: C/font-manager-collections.page:10
@@ -238,7 +243,7 @@ msgstr "Samlingar"
 #. (itstool) path: page/p
 #: C/font-manager-collections.page:12
 msgid "<app>Font Manager</app> allows you to define your own collections."
-msgstr ""
+msgstr "<app>Font Manager</app> låter dig skapa egna samlingar."
 
 #. (itstool) path: page/p
 #: C/font-manager-collections.page:17
@@ -246,21 +251,23 @@ msgid ""
 "Collections allow you to organize your fonts in a way that makes sense to "
 "you and also make it easier to enable or disable many families at once."
 msgstr ""
+"Samlingar hjälper dig att ordna teckensnitten på ett sätt som passar dig och "
+"gör det lättare att aktivera eller inaktivera flera familjer samtidigt."
 
 #. (itstool) path: note/p
 #: C/font-manager-collections.page:24
 msgid "Collections do not modify your files in any way."
-msgstr ""
+msgstr "Samlingar ändrar inte dina filer på något sätt."
 
 #. (itstool) path: note/p
 #: C/font-manager-collections.page:27
 msgid "Feel free to create or delete as many as you like."
-msgstr ""
+msgstr "Skapa eller ta bort så många du vill."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:34
 msgid "To create a new collection:"
-msgstr ""
+msgstr "Så här skapar du en ny samling:"
 
 #. (itstool) path: gui/media
 #. This is a reference to an external file such as an image or video. When
@@ -275,6 +282,8 @@ msgid ""
 "external ref='media/list-add-symbolic.svg' "
 "md5='6fdfd8f68e525f86d3eb943ee14fed32'"
 msgstr ""
+"external ref='media/list-add-symbolic.svg' "
+"md5='6fdfd8f68e525f86d3eb943ee14fed32'"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:37
@@ -282,27 +291,31 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui> at the bottom of the Collection view."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> "
+"</gui> längst ned i samlingsvyn."
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:46
 msgid "Enter a name for your new collection"
-msgstr ""
+msgstr "Ange ett namn för den nya samlingen"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:51
 msgid "Add fonts by dragging them from the font list to your new collection."
 msgstr ""
+"Lägg till teckensnitt genom att dra dem från teckensnittslistan till den nya "
+"samlingen."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:59
 msgid "To delete a collection:"
-msgstr ""
+msgstr "Så här tar du bort en samling:"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:62 C/font-manager-collections.page:81
 #: C/font-manager-collections.page:99 C/font-manager-collections.page:117
 msgid "Select the collection"
-msgstr ""
+msgstr "Välj samlingen"
 
 #. (itstool) path: gui/media
 #. This is a reference to an external file such as an image or video. When
@@ -317,6 +330,8 @@ msgid ""
 "external ref='media/list-remove-symbolic.svg' "
 "md5='19b0f1ea55aaa9af1cc99e749fef2a25'"
 msgstr ""
+"external ref='media/list-remove-symbolic.svg' "
+"md5='19b0f1ea55aaa9af1cc99e749fef2a25'"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:67
@@ -324,32 +339,34 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
 "gui> at the bottom of the Collection view."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> längst ned i samlingsvyn."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:78
 msgid "To enable a collection:"
-msgstr ""
+msgstr "Så här aktiverar du en samling:"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:86 C/font-manager-collections.page:104
 #: C/font-manager-font-activation.page:35
 msgid "Click the <gui style=\"checkbox\"> checkbox </gui>"
-msgstr ""
+msgstr "Klicka på <gui style=\"checkbox\"> kryssrutan </gui>"
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:96
 msgid "To disable a collection:"
-msgstr ""
+msgstr "Så här inaktiverar du en samling:"
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:114
 msgid "To remove families from a collection:"
-msgstr ""
+msgstr "Så här tar du bort familjer från en samling:"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:122
 msgid "Select the family or families you wish to remove"
-msgstr ""
+msgstr "Välj den eller de familjer du vill ta bort"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:127
@@ -357,42 +374,46 @@ msgid ""
 "Click the <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/"
 "> </gui> at the top of the font list."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> högst upp i teckensnittslistan."
 
 #. (itstool) path: item/title
 #: C/font-manager-collections.page:138
 msgid "To rename a collection:"
-msgstr ""
+msgstr "Så här byter du namn på en samling:"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:141
 msgid "Select a collection, click it again"
-msgstr ""
+msgstr "Välj en samling och klicka på den igen"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:146
 msgid "Enter a new name"
-msgstr ""
+msgstr "Ange ett nytt namn"
 
 #. (itstool) path: item/p
 #: C/font-manager-collections.page:151
 msgid "Press <gui style=\"button\">Enter</gui>"
-msgstr ""
+msgstr "Tryck på <gui style=\"button\">Retur</gui>"
 
 #. (itstool) path: info/desc
 #: C/font-manager-font-activation.page:8
 msgid "Activating and De-activating font families"
-msgstr ""
+msgstr "Aktivera och inaktivera teckensnittsfamiljer"
 
 #. (itstool) path: page/title
 #: C/font-manager-font-activation.page:11
 msgid "Activation"
-msgstr ""
+msgstr "Aktivering"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-activation.page:13
 msgid ""
 "<app>Font Manager</app> allows you to activate and de-activate font families."
 msgstr ""
+"<app>Font Manager</app> låter dig aktivera och inaktivera "
+"teckensnittsfamiljer."
 
 #. (itstool) path: page/p
 #: C/font-manager-font-activation.page:18
@@ -402,16 +423,20 @@ msgid ""
 "use, disabling fonts you do not use very often or do not need at the moment "
 "helps keep these at a reasonable size."
 msgstr ""
+"Om du har många teckensnitt installerade kan programmens "
+"teckensnittsdialoger och listor bli otympligt långa. Genom att inaktivera "
+"teckensnitt som du sällan eller för tillfället inte använder håller du "
+"listorna på en rimlig längd."
 
 #. (itstool) path: item/title
 #: C/font-manager-font-activation.page:27
 msgid "To enable or disable a font family:"
-msgstr ""
+msgstr "Så här aktiverar eller inaktiverar du en teckensnittsfamilj:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-activation.page:30
 msgid "Select the family you wish to enable/disable in the font list"
-msgstr ""
+msgstr "Välj den familj du vill aktivera eller inaktivera i teckensnittslistan"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:47
@@ -419,6 +444,9 @@ msgid ""
 "You can also double-click, press <gui style=\"button\">Space</gui> or press "
 "<gui style=\"button\">Enter</gui> to toggle the selected font."
 msgstr ""
+"Du kan också dubbelklicka eller trycka på <gui style=\"button\">Blanksteg</"
+"gui> eller <gui style=\"button\">Retur</gui> för att växla läge för det "
+"valda teckensnittet."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:51
@@ -426,6 +454,8 @@ msgid ""
 "<link xref=\"organize#user-collections\">Collections</link> make it easy to "
 "enable or disable multiple families at once."
 msgstr ""
+"<link xref=\"organize#user-collections\">Samlingar</link> gör det lätt att "
+"aktivera eller inaktivera flera familjer samtidigt."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-activation.page:58
@@ -434,16 +464,18 @@ msgid ""
 "immediately, open applications may need to be restarted in order to reflect "
 "those changes."
 msgstr ""
+"Ändringar i <app>Font Manager</app> tillämpas omedelbart, men öppna program "
+"kan behöva startas om för att ändringarna ska synas."
 
 #. (itstool) path: info/desc
 #: C/font-manager-font-installation.page:7
 msgid "Adding fonts for your use"
-msgstr ""
+msgstr "Lägg till teckensnitt för eget bruk"
 
 #. (itstool) path: page/title
 #: C/font-manager-font-installation.page:10
 msgid "Installation"
-msgstr ""
+msgstr "Installation"
 
 #. (itstool) path: page/p
 #: C/font-manager-font-installation.page:12
@@ -451,11 +483,13 @@ msgid ""
 "<app>Font Manager</app> supports the most common <link xref=\"supported-"
 "formats\">font formats</link>."
 msgstr ""
+"<app>Font Manager</app> stöder de vanligaste <link xref=\"supported-"
+"formats\">teckensnittsformaten</link>."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:19 C/font-manager-font-removal.page:32
 msgid "While in <gui style=\"button\">Manage</gui> mode"
-msgstr ""
+msgstr "Medan du är i läget <gui style=\"button\">Hantera</gui>"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:22
@@ -463,6 +497,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
+"Klicka på <gui style=\"button\"> <media type=\"image\" src=\"media/list-add-"
+"symbolic.svg\"/> </gui> högst upp i fönstret"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-installation.page:31
@@ -470,6 +506,8 @@ msgid ""
 "Select the files you wish to install from the file selector dialog that is "
 "displayed and click <gui style=\"button\">Open</gui>"
 msgstr ""
+"Välj filerna du vill installera i filväljaren som visas och klicka på <gui "
+"style=\"button\">Öppna</gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:40
@@ -477,6 +515,8 @@ msgid ""
 "Drag and drop is also supported. Simply drag files onto the font list to "
 "install them."
 msgstr ""
+"Du kan också dra och släppa filer direkt på teckensnittslistan för att "
+"installera dem."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:44
@@ -484,6 +524,8 @@ msgid ""
 "You can drag any supported filetype onto the font list. This includes font "
 "files, directories and archives."
 msgstr ""
+"Du kan dra alla filtyper som stöds till teckensnittslistan, inklusive "
+"teckensnittsfiler, kataloger och arkiv."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:51
@@ -492,6 +534,9 @@ msgid ""
 "Apps/FileRoller\">Archive Manager</link>. to enable support for compressed "
 "files."
 msgstr ""
+"Installera <link action=\"install:file-roller\" href=\"https://"
+"wiki.gnome.org/Apps/FileRoller\">Arkivhanteraren</link> för stöd för "
+"komprimerade filer."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-installation.page:59 C/font-manager-font-removal.page:76
@@ -500,16 +545,18 @@ msgid ""
 "<app>Font Manager</app> will reload anytime changes require it. This may "
 "take a moment depending on number of changes."
 msgstr ""
+"<app>Font Manager</app> läser in på nytt när ändringar kräver det. Det kan "
+"ta en stund beroende på antalet ändringar."
 
 #. (itstool) path: info/desc
 #: C/font-manager-font-removal.page:8
 msgid "Getting rid of unwanted fonts"
-msgstr ""
+msgstr "Ta bort teckensnitt du inte vill ha"
 
 #. (itstool) path: page/title
 #: C/font-manager-font-removal.page:11
 msgid "Removal"
-msgstr ""
+msgstr "Borttagning"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:14
@@ -517,6 +564,8 @@ msgid ""
 "The only fonts listed in the removal dialog will be those installed in your "
 "default font directory."
 msgstr ""
+"I dialogrutan för borttagning listas bara teckensnitt som installerats i din "
+"förvalda teckensnittskatalog."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:18
@@ -525,11 +574,15 @@ msgid ""
 "operating system, as packages or by the system administrator. <app>Font "
 "Manager</app> does not provide for removal of such files at this time."
 msgstr ""
+"Teckensnittsfiler som installerats systemomfattande ingår vanligtvis i "
+"operativsystemet eller paket, eller har installerats av "
+"systemadministratören. <app>Font Manager</app> kan för närvarande inte ta "
+"bort sådana filer."
 
 #. (itstool) path: item/title
 #: C/font-manager-font-removal.page:29
 msgid "To remove fonts you no longer need:"
-msgstr ""
+msgstr "Så här tar du bort teckensnitt du inte längre behöver:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:35
@@ -537,6 +590,8 @@ msgid ""
 "Click <gui style=\"button\"> <media type=\"image\" src=\"media/list-remove-"
 "symbolic.svg\"/> </gui> at the top of the window"
 msgstr ""
+"Klicka på <gui style=\"button\"> <media type=\"image\" src=\"media/list-"
+"remove-symbolic.svg\"/> </gui> högst upp i fönstret"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:44
@@ -544,11 +599,12 @@ msgid ""
 "Select the families or individual styles you wish to remove from the list "
 "that is displayed"
 msgstr ""
+"Välj de familjer eller enskilda stilar du vill ta bort i listan som visas"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-removal.page:50
 msgid "Click <gui style=\"button\">Delete</gui>"
-msgstr ""
+msgstr "Klicka på <gui style=\"button\">Ta bort</gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:60
@@ -556,6 +612,8 @@ msgid ""
 "<app>Font Manager</app> organizes and stores installed fonts in the default "
 "user font directory."
 msgstr ""
+"<app>Font Manager</app> ordnar och lagrar installerade teckensnitt i "
+"användarens förvalda teckensnittskatalog."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:63
@@ -563,6 +621,8 @@ msgid ""
 "Current default user font directory is located at <code><file>~/.local/share/"
 "fonts</file></code>"
 msgstr ""
+"Användarens förvalda teckensnittskatalog finns på <code><file>~/.local/share/"
+"fonts</file></code>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-removal.page:69
@@ -570,11 +630,13 @@ msgid ""
 "Files are permanently deleted. Before removing any fonts ensure you have "
 "backups if there is a chance you may need them again."
 msgstr ""
+"Filerna raderas permanent. Säkerhetskopiera teckensnitten innan du tar bort "
+"dem om du kan behöva dem igen."
 
 #. (itstool) path: info/desc
 #: C/font-manager-font-sources.page:7
 msgid "Adding and removing font directories"
-msgstr ""
+msgstr "Lägg till och ta bort teckensnittskataloger"
 
 #. (itstool) path: page/title
 #: C/font-manager-font-sources.page:10
@@ -587,6 +649,8 @@ msgid ""
 "<app>Font Manager</app> allows you to add or remove directories to scan for "
 "font files. Added directories are scanned recursively."
 msgstr ""
+"<app>Font Manager</app> låter dig lägga till eller ta bort kataloger som "
+"genomsöks efter teckensnittsfiler. Tillagda kataloger genomsöks rekursivt."
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:17
@@ -594,16 +658,18 @@ msgid ""
 "This allows keeping font files somewhere other than your home directory or "
 "temporarily \"installing\" a directory of fonts."
 msgstr ""
+"På så sätt kan du förvara teckensnittsfiler utanför hemkatalogen eller "
+"tillfälligt ”installera” en katalog med teckensnitt."
 
 #. (itstool) path: page/p
 #: C/font-manager-font-sources.page:21
 msgid "It also allows you to organize your font files anyway you like."
-msgstr ""
+msgstr "Du kan också ordna teckensnittsfilerna som du vill."
 
 #. (itstool) path: item/title
 #: C/font-manager-font-sources.page:27
 msgid "To add a source:"
-msgstr ""
+msgstr "Så här lägger du till en källa:"
 
 #. (itstool) path: gui/media
 #. This is a reference to an external file such as an image or video. When
@@ -618,6 +684,8 @@ msgid ""
 "external ref='media/preferences-system-symbolic.svg' "
 "md5='63ed081f78639fc6ec234a9351cf52e6'"
 msgstr ""
+"external ref='media/preferences-system-symbolic.svg' "
+"md5='63ed081f78639fc6ec234a9351cf52e6'"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:30 C/font-manager-font-sources.page:62
@@ -628,12 +696,15 @@ msgid ""
 "type=\"image\" src=\"media/preferences-system-symbolic.svg\"/> </gui> at the "
 "top of the window."
 msgstr ""
+"Öppna inställningarna för <app>Font Manager</app> genom att klicka på <gui> "
+"<media type=\"image\" src=\"media/preferences-system-symbolic.svg\"/> </gui> "
+"högst upp i fönstret."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:40 C/font-manager-font-sources.page:72
 #: C/font-manager-font-sources.page:104
 msgid "Select \"Sources\" from the sidebar"
-msgstr ""
+msgstr "Välj ”Källor” i sidofältet"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:43
@@ -641,22 +712,24 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui>"
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> "
+"</gui>"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:51
 msgid ""
 "Select the directory you wish to add from the file selector that is displayed"
-msgstr ""
+msgstr "Välj katalogen du vill lägga till i filväljaren som visas"
 
 #. (itstool) path: item/title
 #: C/font-manager-font-sources.page:59
 msgid "To remove a source:"
-msgstr ""
+msgstr "Så här tar du bort en källa:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:75
 msgid "Select the directory you wish to remove from the list that is displayed"
-msgstr ""
+msgstr "Välj katalogen du vill ta bort i listan som visas"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:81
@@ -664,11 +737,13 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
 "gui>"
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui>"
 
 #. (itstool) path: item/title
 #: C/font-manager-font-sources.page:91
 msgid "To enable or disable a source:"
-msgstr ""
+msgstr "Så här aktiverar eller inaktiverar du en källa:"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:94
@@ -677,16 +752,19 @@ msgid ""
 "\"button\"> <media type=\"image\" src=\"media/preferences-system-symbolic.svg"
 "\"/> </gui> at the top of the window."
 msgstr ""
+"Öppna inställningarna för <app>Font Manager</app> genom att klicka på <gui "
+"style=\"button\"> <media type=\"image\" src=\"media/preferences-system-"
+"symbolic.svg\"/> </gui> högst upp i fönstret."
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:107
 msgid "Select the source you want to enable or disable"
-msgstr ""
+msgstr "Välj källan du vill aktivera eller inaktivera"
 
 #. (itstool) path: item/p
 #: C/font-manager-font-sources.page:112
 msgid "Click the <gui> toggle switch </gui>"
-msgstr ""
+msgstr "Klicka på <gui> växlingsknappen </gui>"
 
 #. (itstool) path: note/p
 #: C/font-manager-font-sources.page:124
@@ -694,6 +772,8 @@ msgid ""
 "While sources are always available within the application they are not "
 "available to other applications until they are enabled."
 msgstr ""
+"Källorna är alltid tillgängliga i programmet, men andra program får bara "
+"tillgång till dem när de är aktiverade."
 
 #. (itstool) path: note/p
 #: C/font-manager-font-sources.page:131
@@ -701,16 +781,18 @@ msgid ""
 "You can avoid having multiple copies of the same files by adding directories "
 "from other filesystems."
 msgstr ""
+"Du kan undvika flera kopior av samma filer genom att lägga till kataloger "
+"från andra filsystem."
 
 #. (itstool) path: info/desc
 #: C/font-manager-fontconfig.page:7
 msgid "Generate fontconfig configuration files"
-msgstr ""
+msgstr "Skapa konfigurationsfiler för fontconfig"
 
 #. (itstool) path: page/title
 #: C/font-manager-fontconfig.page:10
 msgid "Display and Rendering Preferences"
-msgstr ""
+msgstr "Inställningar för visning och rendering"
 
 #. (itstool) path: page/p
 #: C/font-manager-fontconfig.page:12
@@ -718,6 +800,8 @@ msgid ""
 "The \"Display\" and \"Rendering\" panes in the preferences dialog generate "
 "valid fontconfig configuration files for the exposed properties."
 msgstr ""
+"Panelerna ”Visning” och ”Rendering” i inställningsdialogen skapar giltiga "
+"fontconfig-konfigurationsfiler för de egenskaper som visas."
 
 #. (itstool) path: page/p
 #: C/font-manager-fontconfig.page:17
@@ -725,6 +809,8 @@ msgid ""
 "See <link href=\"https://www.freedesktop.org/software/fontconfig/fontconfig-"
 "user.html\">fonts-conf</link> for more details."
 msgstr ""
+"Se <link href=\"https://www.freedesktop.org/software/fontconfig/fontconfig-"
+"user.html\">fonts-conf</link> för mer information."
 
 #. (itstool) path: note/p
 #: C/font-manager-fontconfig.page:22
@@ -732,61 +818,63 @@ msgid ""
 "Desktop environments and applications may rely on their own configuration "
 "mechanism."
 msgstr ""
+"Skrivbordsmiljöer och program kan använda egna konfigurationsmekanismer."
 
 #. (itstool) path: info/desc
 #: C/font-manager-introduction.page:5
 msgid "Introduction to <app>Font Manager</app>."
-msgstr ""
+msgstr "Introduktion till <app>Font Manager</app>."
 
 #. (itstool) path: page/p
 #: C/font-manager-introduction.page:10
 msgid "<app>Font Manager</app> allows you to :"
-msgstr ""
+msgstr "<app>Font Manager</app> låter dig :"
 
 #. (itstool) path: page/title
 #: C/font-manager-introduction.page:12
 msgid "Introduction"
-msgstr ""
+msgstr "Introduktion"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:18
 msgid "Preview font files in various ways"
-msgstr ""
+msgstr "Förhandsgranska teckensnittsfiler på olika sätt"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:23
 msgid "View available font metadata"
-msgstr ""
+msgstr "Visa tillgängliga metadata om teckensnitt"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:28
 msgid "Install or remove fonts for your use"
-msgstr ""
+msgstr "Installera eller ta bort teckensnitt för eget bruk"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:33
 msgid "Group fonts into \"Collections\""
-msgstr ""
+msgstr "Gruppera teckensnitt i ”samlingar”"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:38
 msgid "Enable or disable individual font families or entire collections"
 msgstr ""
+"Aktivera eller inaktivera enskilda teckensnittsfamiljer eller hela samlingar"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:43
 msgid "Specify different directories to use for fonts"
-msgstr ""
+msgstr "Ange olika kataloger för teckensnitt"
 
 #. (itstool) path: item/p
 #: C/font-manager-introduction.page:48
 msgid "Perform font substitution"
-msgstr ""
+msgstr "Ersätta teckensnitt"
 
 #. (itstool) path: figure/title
 #: C/font-manager-introduction.page:55
 msgid "<app>Font Manager</app>"
-msgstr ""
+msgstr "<app>Font Manager</app>"
 
 #. (itstool) path: figure/media
 #. This is a reference to an external file such as an image or video. When
@@ -798,6 +886,7 @@ msgctxt "_"
 msgid ""
 "external ref='media/main-window.png' md5='f845a783f120d087c8a70a949d0caba0'"
 msgstr ""
+"external ref='media/main-window.png' md5='f845a783f120d087c8a70a949d0caba0'"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:61
@@ -805,6 +894,8 @@ msgid ""
 "For more information about <app>Font Manager</app>, please visit the <link "
 "href=\"http://fontmanager.github.io/\"> Homepage </link>"
 msgstr ""
+"Mer information om <app>Font Manager</app> finns på <link href=\"http://"
+"fontmanager.github.io/\"> startsidan </link>"
 
 #. (itstool) path: note/p
 #: C/font-manager-introduction.page:67
@@ -813,22 +904,27 @@ msgid ""
 "application or this manual, please use the projects <link href=\"https://"
 "github.com/FontManager/master/issues\"> Issue Tracker </link>"
 msgstr ""
+"Rapportera fel eller lämna förslag om <app>Font Manager</app> eller "
+"handboken i projektets <link href=\"https://github.com/FontManager/master/"
+"issues\"> ärendehanterare </link>"
 
 #. (itstool) path: info/desc
 #: C/font-manager-license.page:7
 msgid "View license information contained in font files"
-msgstr ""
+msgstr "Visa licensinformation i teckensnittsfiler"
 
 #. (itstool) path: page/title
 #: C/font-manager-license.page:10
 msgid "Licensing"
-msgstr ""
+msgstr "Licensiering"
 
 #. (itstool) path: page/p
 #: C/font-manager-license.page:12
 msgid ""
 "While in \"Manage\" mode the preview pane contains a tab labeled \"License\"."
 msgstr ""
+"Medan du är i läget ”Hantera” innehåller förhandsvisningspanelen en flik med "
+"namnet ”Licens”."
 
 #. (itstool) path: page/p
 #: C/font-manager-license.page:16
@@ -836,11 +932,13 @@ msgid ""
 "Selecting this tab allows viewing any licensing information contained in the "
 "currently selected font."
 msgstr ""
+"På den fliken kan du visa eventuell licensinformation i det valda "
+"teckensnittet."
 
 #. (itstool) path: figure/title
 #: C/font-manager-license.page:22
 msgid "<app>Font License tab</app>"
-msgstr ""
+msgstr "<app>Fliken Teckensnittslicens</app>"
 
 #. (itstool) path: figure/media
 #. This is a reference to an external file such as an image or video. When
@@ -850,22 +948,22 @@ msgstr ""
 #: C/font-manager-license.page:23
 msgctxt "_"
 msgid "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
-msgstr ""
+msgstr "external ref='media/license.png' md5='8024acb1a2fcc1a995d09400c6469a32'"
 
 #. (itstool) path: note/p
 #: C/font-manager-license.page:27
 msgid "Not all font files contain licensing information."
-msgstr ""
+msgstr "Alla teckensnittsfiler innehåller inte licensinformation."
 
 #. (itstool) path: info/desc
 #: C/font-manager-metadata.page:7
 msgid "View metadata embedded in your font files"
-msgstr ""
+msgstr "Visa metadata som är inbäddade i teckensnittsfilerna"
 
 #. (itstool) path: page/title
 #: C/font-manager-metadata.page:10
 msgid "Metadata"
-msgstr ""
+msgstr "Metadata"
 
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:12
@@ -873,18 +971,20 @@ msgid ""
 "While in \"Manage\" mode the preview pane contains a tab labeled \"Properties"
 "\"."
 msgstr ""
+"Medan du är i läget ”Hantera” innehåller förhandsvisningspanelen en flik med "
+"namnet ”Egenskaper”."
 
 #. (itstool) path: page/p
 #: C/font-manager-metadata.page:16
 msgid ""
 "Selecting this tab allows viewing metadata contained in the currently "
 "selected font."
-msgstr ""
+msgstr "På den fliken kan du visa metadata i det valda teckensnittet."
 
 #. (itstool) path: figure/title
 #: C/font-manager-metadata.page:22
 msgid "<app>Font Properties tab</app>"
-msgstr ""
+msgstr "<app>Fliken Teckensnittsegenskaper</app>"
 
 #. (itstool) path: figure/media
 #. This is a reference to an external file such as an image or video. When
@@ -896,21 +996,22 @@ msgctxt "_"
 msgid ""
 "external ref='media/metadata.png' md5='3de5a0e94b4f9ef74e1de91ef8b92027'"
 msgstr ""
+"external ref='media/metadata.png' md5='3de5a0e94b4f9ef74e1de91ef8b92027'"
 
 #. (itstool) path: note/p
 #: C/font-manager-metadata.page:27
 msgid "Some properties are optional and may not be present in all font files."
-msgstr ""
+msgstr "Vissa egenskaper är valfria och saknas i en del teckensnittsfiler."
 
 #. (itstool) path: info/desc
 #: C/font-manager-orthographies.page:8
 msgid "View languages supported and their coverage"
-msgstr ""
+msgstr "Visa vilka språk som stöds och deras teckentäckning"
 
 #. (itstool) path: page/title
 #: C/font-manager-orthographies.page:11
 msgid "Language Support"
-msgstr ""
+msgstr "Språkstöd"
 
 #. (itstool) path: page/p
 #: C/font-manager-orthographies.page:13
@@ -918,6 +1019,8 @@ msgid ""
 "While the character map is in use the sidebar will switch to displaying the "
 "orthographies supported by the currently selected font."
 msgstr ""
+"När teckenkartan används visar sidofältet de skriftsystem som det valda "
+"teckensnittet stöder."
 
 #. (itstool) path: page/p
 #: C/font-manager-orthographies.page:18
@@ -925,11 +1028,13 @@ msgid ""
 "Selecting an orthography from the list will filter the character map so that "
 "it only displays relevant characters"
 msgstr ""
+"Om du väljer ett skriftsystem i listan filtreras teckenkartan så att bara "
+"relevanta tecken visas"
 
 #. (itstool) path: figure/title
 #: C/font-manager-orthographies.page:28
 msgid "<app>Supported Orthographies</app>"
-msgstr ""
+msgstr "<app>Teckensnitt som stöds</app>"
 
 #. (itstool) path: figure/media
 #. This is a reference to an external file such as an image or video. When
@@ -941,33 +1046,35 @@ msgctxt "_"
 msgid ""
 "external ref='media/orthographies.png' md5='734d54fac27862dbf32edef0fae4c51c'"
 msgstr ""
+"external ref='media/orthographies.png' md5='734d54fac27862dbf32edef0fae4c51c'"
 
 #. (itstool) path: info/desc
 #: C/font-manager-substitutions.page:7
 msgid "Substitute one font family for another"
-msgstr ""
+msgstr "Ersätt en teckensnittsfamilj med en annan"
 
 #. (itstool) path: page/title
 #: C/font-manager-substitutions.page:10
 msgid "Substitution"
-msgstr ""
+msgstr "Ersättning"
 
 #. (itstool) path: page/p
 #: C/font-manager-substitutions.page:12
 msgid ""
 "<app>Font Manager</app> allows you to substitute one font family for another."
 msgstr ""
+"<app>Font Manager</app> låter dig ersätta en teckensnittsfamilj med en annan."
 
 #. (itstool) path: item/title
 #: C/font-manager-substitutions.page:18
 msgid "To add a substitute:"
-msgstr ""
+msgstr "Så här lägger du till en ersättning:"
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:31 C/font-manager-substitutions.page:88
 #: C/font-manager-substitutions.page:126
 msgid "Select \"Substitutions\" from the sidebar"
-msgstr ""
+msgstr "Välj ”Ersättningar” i sidofältet"
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:34
@@ -975,11 +1082,13 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui> in the substitutions pane."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> "
+"</gui> i ersättningspanelen."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:43
 msgid "Enter the name of the font family you wish to set up a substitute for."
-msgstr ""
+msgstr "Ange namnet på teckensnittsfamiljen du vill ersätta."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:48
@@ -987,16 +1096,18 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> </"
 "gui> on the right."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-add-symbolic.svg\"/> "
+"</gui> till höger."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:57
 msgid "Enter the name of the substitute family and select the priority level."
-msgstr ""
+msgstr "Ange namnet på ersättningsfamiljen och välj prioritetsnivå."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:62
 msgid "Repeat steps 3 – 6 as needed."
-msgstr ""
+msgstr "Upprepa steg 3–6 vid behov."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:67 C/font-manager-substitutions.page:105
@@ -1004,16 +1115,18 @@ msgid ""
 "Click <gui style=\"button\">Save</gui> to write the configuration file when "
 "done."
 msgstr ""
+"Klicka på <gui style=\"button\">Spara</gui> för att skriva "
+"konfigurationsfilen när du är klar."
 
 #. (itstool) path: item/title
 #: C/font-manager-substitutions.page:75
 msgid "To remove a substitute:"
-msgstr ""
+msgstr "Så här tar du bort en ersättning:"
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:91
 msgid "Select the entry you wish to remove from the list."
-msgstr ""
+msgstr "Välj posten du vill ta bort i listan."
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:96
@@ -1021,16 +1134,18 @@ msgid ""
 "Click <gui> <media type=\"image\" src=\"media/list-remove-symbolic.svg\"/> </"
 "gui> in the substitutions pane."
 msgstr ""
+"Klicka på <gui> <media type=\"image\" src=\"media/list-remove-"
+"symbolic.svg\"/> </gui> i ersättningspanelen."
 
 #. (itstool) path: item/title
 #: C/font-manager-substitutions.page:113
 msgid "To remove all substitutes:"
-msgstr ""
+msgstr "Så här tar du bort alla ersättningar:"
 
 #. (itstool) path: item/p
 #: C/font-manager-substitutions.page:129
 msgid "Click <gui style=\"button\"> Discard </gui> in the substitutions pane."
-msgstr ""
+msgstr "Klicka på <gui style=\"button\"> Förkasta </gui> i ersättningspanelen."
 
 #. (itstool) path: note/p
 #: C/font-manager-substitutions.page:142
@@ -1040,6 +1155,9 @@ msgid ""
 "the matching family and append the default families to the end of the family "
 "list."
 msgstr ""
+"För teckensnitt som matchar målfamiljen läggs föredragna familjer före den "
+"matchande familjen, godtagbara familjer efter den och standardfamiljer sist "
+"i familjelistan."
 
 #. (itstool) path: note/p
 #: C/font-manager-substitutions.page:148
@@ -1047,31 +1165,32 @@ msgid ""
 "While changes are applied immediately open applications may need to be "
 "restarted."
 msgstr ""
+"Ändringar tillämpas omedelbart, men öppna program kan behöva startas om."
 
 #. (itstool) path: info/desc
 #: C/font-manager-supported-formats.page:5
 msgid "Font formats supported by <app>Font Manager</app>."
-msgstr ""
+msgstr "Teckensnittsformat som stöds av <app>Font Manager</app>."
 
 #. (itstool) path: page/title
 #: C/font-manager-supported-formats.page:10
 msgid "Supported File Formats"
-msgstr ""
+msgstr "Filformat som stöds"
 
 #. (itstool) path: item/title
 #: C/font-manager-supported-formats.page:14
 msgid "<link href=\"http://wikipedia.org/wiki/TrueType\"> TrueType </link>"
-msgstr ""
+msgstr "<link href=\"http://wikipedia.org/wiki/TrueType\"> TrueType </link>"
 
 #. (itstool) path: item/title
 #: C/font-manager-supported-formats.page:21
 msgid "<link href=\"http://wikipedia.org/wiki/OpenType\"> OpenType </link>"
-msgstr ""
+msgstr "<link href=\"http://wikipedia.org/wiki/OpenType\"> OpenType </link>"
 
 #. (itstool) path: info/desc
 #: C/index.page:6
 msgid "Getting started with Font Manager."
-msgstr ""
+msgstr "Kom igång med Font Manager."
 
 #. (itstool) path: title/media
 #. This is a reference to an external file such as an image or video. When
@@ -1084,38 +1203,40 @@ msgid ""
 "external ref='media/preferences-desktop-font-16.png' "
 "md5='4903102ad113c096aa95ef8a5ccaf0c2'"
 msgstr ""
+"external ref='media/preferences-desktop-font-16.png' "
+"md5='4903102ad113c096aa95ef8a5ccaf0c2'"
 
 #. (itstool) path: info/title
 #: C/index.page:10
 msgctxt "link"
 msgid "Font Manager"
-msgstr ""
+msgstr "Font Manager"
 
 #. (itstool) path: info/title
 #: C/index.page:11
 msgctxt "text"
 msgid "Font Manager"
-msgstr ""
+msgstr "Font Manager"
 
 #. (itstool) path: credit/name
 #: C/index.page:14
 msgid "Jerry Casiano"
-msgstr ""
+msgstr "Jerry Casiano"
 
 #. (itstool) path: credit/years
 #: C/index.page:16
 msgid "2009–2020"
-msgstr ""
+msgstr "2009–2020"
 
 #. (itstool) path: credit/name
 #: C/index.page:20
 msgid "Weblate"
-msgstr ""
+msgstr "Weblate"
 
 #. (itstool) path: license/p
 #: C/index.page:24
 msgid "GNU General Public License Version 3"
-msgstr ""
+msgstr "GNU General Public License version 3"
 
 #. (itstool) path: title/media
 #. This is a reference to an external file such as an image or video. When
@@ -1128,6 +1249,8 @@ msgid ""
 "external ref='media/preferences-desktop-font.png' "
 "md5='f9108efe15fb60827b402b9a3a936589'"
 msgstr ""
+"external ref='media/preferences-desktop-font.png' "
+"md5='f9108efe15fb60827b402b9a3a936589'"
 
 #. (itstool) path: page/title
 #: C/index.page:29
@@ -1135,18 +1258,20 @@ msgid ""
 "<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
 "font.png\"> Font Manager logo </media> Font Manager"
 msgstr ""
+"<media type=\"image\" mime=\"image/png\" src=\"media/preferences-desktop-"
+"font.png\"> Font Managers logotyp </media> Font Manager"
 
 #. (itstool) path: section/title
 #: C/index.page:37
 msgid "Managing Your Fonts"
-msgstr ""
+msgstr "Hantera dina teckensnitt"
 
 #. (itstool) path: section/title
 #: C/index.page:41
 msgid "Getting to Know Your Fonts"
-msgstr ""
+msgstr "Lär känna dina teckensnitt"
 
 #. (itstool) path: section/title
 #: C/index.page:45
 msgid "Advanced Features"
-msgstr ""
+msgstr "Avancerade funktioner"
