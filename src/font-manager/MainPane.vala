@@ -1,6 +1,6 @@
 /* MainPane.vala
  *
- * Copyright (C) 2009-2025 Jerry Casiano
+ * Copyright (C) 2009-2026 Jerry Casiano
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -120,6 +120,7 @@ namespace FontManager {
             preview.realize.connect_after(() => {
                 preview.add_action_widget(preview_colors, Gtk.PackType.END);
                 preview_colors.set_visible(preview.page == FontManager.PreviewPanePage.PREVIEW);
+                preview.restore_state(settings);
             });
             compare.realize.connect_after(() => { compare.restore_state(settings); });
         }
