@@ -2,13 +2,14 @@
 # Copyright (C) YEAR Jerry Casiano
 # This file is distributed under the same license as the font-manager package.
 # BoneNI <bounkirdni@gmail.com>, 2026.
+# Bone NI <bounkirdni@users.noreply.hosted.weblate.org>, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: font-manager 0.9.4\n"
 "Report-Msgid-Bugs-To: https://github.com/FontManager/master/issues\n"
 "POT-Creation-Date: 2026-11-03 16:44-0500\n"
-"PO-Revision-Date: 2026-08-06 11:02+0000\n"
-"Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
+"PO-Revision-Date: 2027-01-01 09:52+0000\n"
+"Last-Translator: Bone NI <bounkirdni@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/font-manager/font-"
 "manager/lo/>\n"
 "Language: lo\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Application.vala
 #: data/com.github.FontManager.FontManager.appdata.xml.in.in:14
@@ -925,20 +926,16 @@ msgid "TrueType"
 msgstr "TrueType"
 
 #: src/font-manager/Dialogs.vala:70
-#, fuzzy
-#| msgid "New Collection"
 msgid "TrueType Collection"
-msgstr "ຊຸດສະສົມໃໝ່"
+msgstr "ຊຸດ TrueType"
 
 #: src/font-manager/Dialogs.vala:72
 msgid "OpenType"
 msgstr "OpenType"
 
 #: src/font-manager/Dialogs.vala:74
-#, fuzzy
-#| msgid "OpenType"
 msgid "OpenType Bitmap"
-msgstr "OpenType"
+msgstr "OpenType ບິດແມັບ"
 
 #: src/font-manager/Dialogs.vala:77
 msgid "Archive Files"
@@ -2604,7 +2601,7 @@ msgstr "ເປີດ/ປິດ ຊ່ອງຄົ້ນຫາ"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:158
 msgid "Filter font families"
-msgstr ""
+msgstr "ກັ່ນຕອງຕະກູນຟອນ"
 
 #: src/font-manager/ui/font-manager-browse-pane.ui:167
 msgid "Toggle preview panel"
